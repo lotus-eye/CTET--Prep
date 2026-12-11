@@ -122,16 +122,6 @@
             "type": "string",
             "minLength": 1
           },
-          "optionNotes": {
-            "type": "object",
-            "propertyNames": {
-              "type": "string",
-              "pattern": "^[A-E]$"
-            },
-            "additionalProperties": {
-              "type": "string"
-            }
-          },
           "topic": {
             "type": "string",
             "minLength": 1

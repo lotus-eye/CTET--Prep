@@ -1,5 +1,6 @@
 import { registerSW } from 'virtual:pwa-register'
 
+let registration: ServiceWorkerRegistration | undefined
 let ready = false
 let update: ((reload?: boolean) => Promise<void>) | null = null
 const listeners = new Set<() => void>()
@@ -13,8 +14,15 @@ export function initPwa() {
         listeners.forEach((l) => l())
       },
       onRegisteredSW(_url, reg) {
-        // Look for a new version every hour while the app stays open.
-        if (reg) setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000)
+        if (!reg) return
+        registration = reg
+        // Look for a new version every hour, and whenever the app is brought back to the front
+        // (an installed app can stay in memory for days without a fresh page load).
+        const look = () => void reg.update().catch(() => {})
+        setInterval(look, 60 * 60 * 1000)
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible') look()
+        })
       },
     })
   } catch {
@@ -31,6 +39,23 @@ export function subscribeUpdate(cb: () => void) {
 
 export function updateReady() {
   return ready
+}
+
+/** Ask now whether a newer version of the app has been published. */
+export async function checkForUpdate(): Promise<'ready' | 'current' | 'offline' | 'unsupported'> {
+  if (ready) return 'ready'
+  if (!navigator.onLine) return 'offline'
+  if (!registration) return 'unsupported'
+  try {
+    await registration.update()
+  } catch {
+    return 'offline'
+  }
+  return registration.installing || registration.waiting ? 'ready' : 'current'
+}
+
+export function isInstalled() {
+  return matchMedia('(display-mode: standalone)').matches
 }
 
 export function applyUpdate() {

@@ -1,32 +1,29 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useRef, useState } from 'react'
 import { db } from '../db/db'
-import { IconDownload, IconPlay, IconTrash, IconUpload } from '../components/icons'
-import { ReportCard, TopBar } from '../components/ui'
-import {
-  downloadCatalogPack,
-  drainShareInbox,
-  fetchCatalog,
-  importPackFile,
-  type CatalogEntry,
-  type ImportReport,
-} from '../lib/importPack'
+import { IconDownload, IconRefresh, IconUpload } from '../components/icons'
+import { ProgressBar, ReportCard, TopBar, pct, plural } from '../components/ui'
+import { checkCatalog, downloadPack, useCatalog, usePendingPacks, type CatalogEntry } from '../lib/catalog'
+import { drainShareInbox, importPackFile, type ImportReport } from '../lib/importPack'
 import { navigate, useRoute } from '../lib/router'
-import { useSettings } from '../lib/settings'
-import { startPackSession } from '../lib/study'
+import { progressMap, tallyBy } from '../lib/study'
 
 export default function PacksScreen() {
-  const settings = useSettings()
   const route = useRoute()
-  const packs = useLiveQuery(() => db.packs.orderBy('packId').toArray(), [])
+  const catalog = useCatalog()
+  const pending = usePendingPacks()
   const [reports, setReports] = useState<ImportReport[]>([])
-  const [catalog, setCatalog] = useState<{ base: string; packs: CatalogEntry[] } | null>(null)
-  const [catalogError, setCatalogError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
-  const [confirmDelete, setConfirmDelete] = useState<string | null>(null)
   const fileInput = useRef<HTMLInputElement>(null)
 
-  // Files shared from WhatsApp arrive via the service worker; import them as soon as we land here.
+  const data = useLiveQuery(async () => {
+    const totals = tallyBy(await db.questions.toArray(), await progressMap(), (q) => q.packId)
+    return (await db.packs.toArray())
+      .map((p) => ({ ...p, t: totals.get(p.packId) }))
+      .sort((a, b) => a.title.localeCompare(b.title))
+  }, [])
+
+  // Files shared from other apps arrive via the service worker; import them as soon as we land here.
   useEffect(() => {
     if (route.query.get('import') !== 'inbox') return
     drainShareInbox().then((r) => {
@@ -45,146 +42,108 @@ export default function PacksScreen() {
     if (fileInput.current) fileInput.current.value = ''
   }
 
-  const checkCatalog = async () => {
+  const get = async (entries: CatalogEntry[]) => {
     setBusy(true)
-    setCatalogError(null)
-    try {
-      setCatalog(await fetchCatalog(settings.catalogUrl))
-    } catch (e) {
-      setCatalogError(
-        navigator.onLine ? (e as Error).message : 'You are offline. Connect to the internet to get new packs.',
-      )
-    } finally {
-      setBusy(false)
+    for (const e of entries) {
+      const r = await downloadPack(e)
+      setReports((old) => [r, ...old])
     }
+    setBusy(false)
   }
-
-  const installed = new Map((packs ?? []).map((p) => [p.packId, p]))
 
   return (
     <main className="screen">
-      <TopBar title="Packs" sub={packs ? `${packs.length} installed` : undefined} />
-
-      <div className="stack">
-        <button className="btn primary block" disabled={busy} onClick={() => fileInput.current?.click()}>
-          <IconUpload size={20} /> Import pack file
-        </button>
-        <input
-          ref={fileInput}
-          type="file"
-          accept=".json,application/json,text/plain"
-          multiple
-          hidden
-          onChange={(e) => onFiles(e.target.files)}
-          data-testid="file-input"
-        />
-        <button className="btn block" disabled={busy} onClick={checkCatalog}>
-          <IconDownload size={20} /> Get new packs
-        </button>
-      </div>
-
-      <p className="muted small hint">
-        Tip: in WhatsApp, long-press a pack file, tap Share, and choose CTET Prep.
-      </p>
+      <TopBar
+        title="Packs"
+        sub={data ? `${plural(data.length, 'pack')} installed` : undefined}
+        right={
+          <button
+            className="icon-btn"
+            aria-label="Check for new packs"
+            disabled={catalog.status === 'loading'}
+            onClick={() => checkCatalog()}
+          >
+            <IconRefresh />
+          </button>
+        }
+      />
 
       {reports.map((r, i) => (
         <ReportCard key={i} r={r} onClose={() => setReports((old) => old.filter((_, j) => j !== i))} />
       ))}
 
-      {catalogError && <p className="report bad">{catalogError}</p>}
-
-      {catalog && (
-        <section className="card">
-          <h2>Available packs</h2>
-          {catalog.packs.length === 0 && <p className="muted">No packs listed yet.</p>}
+      <section className="card">
+        <div className="row between">
+          <h2>Available to download</h2>
+          {pending.length > 1 && (
+            <button className="btn small-btn primary" disabled={busy} onClick={() => get(pending)}>
+              Get all {pending.length}
+            </button>
+          )}
+        </div>
+        {catalog.status === 'error' && <p className="muted">{catalog.error}</p>}
+        {catalog.status === 'loading' && <p className="muted">Checking…</p>}
+        {catalog.status === 'ready' && pending.length === 0 && <p className="muted">You have every pack.</p>}
+        {pending.length > 0 && (
           <ul className="catalog">
-            {catalog.packs.map((c) => {
-              const have = installed.get(c.packId)
-              const state = !have ? 'new' : have.version < c.version ? 'update' : 'have'
-              return (
-                <li key={c.packId}>
-                  <div>
-                    <b>{c.title}</b>
-                    <p className="muted small">
-                      v{c.version}
-                      {c.questionCount ? ` · ${c.questionCount} questions` : ''}
-                      {c.updatedAt ? ` · ${c.updatedAt}` : ''}
-                    </p>
-                  </div>
-                  {state === 'have' ? (
-                    <span className="pill">Installed</span>
-                  ) : (
-                    <button
-                      className="btn small-btn primary"
-                      disabled={busy}
-                      onClick={async () => {
-                        setBusy(true)
-                        const r = await downloadCatalogPack(c, catalog.base)
-                        setReports((old) => [r, ...old])
-                        setBusy(false)
-                      }}
-                    >
-                      {state === 'new' ? 'Download' : 'Update'}
-                    </button>
-                  )}
-                </li>
-              )
-            })}
+            {pending.map((c) => (
+              <li key={c.packId}>
+                <div>
+                  <b>{c.title}</b>
+                  <p className="muted small">
+                    {[
+                      c.kind === 'update' ? 'New version' : null,
+                      c.questionCount ? plural(c.questionCount, 'question') : null,
+                    ]
+                      .filter(Boolean)
+                      .join(' · ')}
+                  </p>
+                </div>
+                <button className="btn small-btn" disabled={busy} onClick={() => get([c])} aria-label={`Get ${c.title}`}>
+                  <IconDownload size={18} /> {c.kind === 'new' ? 'Get' : 'Update'}
+                </button>
+              </li>
+            ))}
           </ul>
-        </section>
-      )}
+        )}
+      </section>
 
-      <h2 className="section-title">Installed</h2>
-      {packs && packs.length === 0 && <p className="card muted">No packs yet. Import one above.</p>}
+      <h2 className="section-title">Your packs</h2>
+      {data?.length === 0 && <p className="card muted">No packs yet. Get one above, or add a pack file below.</p>}
       <ul className="pack-list">
-        {(packs ?? []).map((p) => (
-          <li key={p.packId} className="card pack">
-            <div className="pack-head">
-              <b>{p.title}</b>
-              <span className="pill">{p.paper === 'both' ? 'Paper I & II' : `Paper ${p.paper}`}</span>
-            </div>
-            <p className="muted small">
-              {p.questionCount} questions · version {p.version} · {p.source === 'pyq' ? 'past paper' : 'practice'}
-            </p>
-            {p.description && <p className="small">{p.description}</p>}
-            {confirmDelete === p.packId ? (
-              <div className="row confirm">
-                <span className="small">Delete this pack? Your progress on it is kept.</span>
-                <button
-                  className="btn small-btn danger"
-                  onClick={async () => {
-                    await db.transaction('rw', db.packs, db.questions, async () => {
-                      await db.questions.where('packId').equals(p.packId).delete()
-                      await db.packs.delete(p.packId)
-                    })
-                    setConfirmDelete(null)
-                  }}
-                >
-                  Delete
-                </button>
-                <button className="btn small-btn" onClick={() => setConfirmDelete(null)}>
-                  Cancel
-                </button>
-              </div>
-            ) : (
-              <div className="row">
-                <button
-                  className="btn small-btn"
-                  onClick={async () => {
-                    const id = await startPackSession(p.packId)
-                    if (id) navigate(`/session/${id}`)
-                  }}
-                >
-                  <IconPlay size={18} /> Practise in order
-                </button>
-                <button className="icon-btn" aria-label={`Delete ${p.title}`} onClick={() => setConfirmDelete(p.packId)}>
-                  <IconTrash size={20} />
-                </button>
-              </div>
-            )}
+        {(data ?? []).map((p) => (
+          <li key={p.packId}>
+            <button className="card pack" onClick={() => navigate(`/pack/${p.packId}`)}>
+              <span className="pack-head">
+                <b>{p.title}</b>
+                <span className="pill">{p.paper === 'both' ? 'Paper I & II' : `Paper ${p.paper}`}</span>
+              </span>
+              <ProgressBar value={p.t ? p.t.seen / p.t.total : 0} label={`${p.title} done`} />
+              <span className="row between small muted">
+                <span>
+                  {p.t?.seen ?? 0} of {p.questionCount} done
+                  {p.t?.attempts ? ` · ${pct(p.t.correct, p.t.attempts)}% right` : ''}
+                </span>
+                {!!p.t?.mistakes && <span className="count">{plural(p.t.mistakes, 'mistake')}</span>}
+              </span>
+            </button>
           </li>
         ))}
       </ul>
+
+      <button className="btn block" disabled={busy} onClick={() => fileInput.current?.click()}>
+        <IconUpload size={20} /> Add a pack file
+      </button>
+      <input
+        ref={fileInput}
+        type="file"
+        accept=".json,.txt,application/json,text/plain"
+        multiple
+        hidden
+        onChange={(e) => onFiles(e.target.files)}
+        data-testid="file-input"
+      />
+      <p className="muted small">On Android you can also share a pack file to CTET Prep from WhatsApp or Files.</p>
     </main>
   )
 }

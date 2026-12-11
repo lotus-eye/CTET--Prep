@@ -8,12 +8,17 @@ import '@fontsource/noto-sans-devanagari/devanagari-400.css'
 import '@fontsource/noto-sans-devanagari/devanagari-600.css'
 import './styles.css'
 import App from './App'
+import { ErrorBoundary } from './components/ErrorBoundary'
+import { initCatalog } from './lib/catalog'
 import { initPwa } from './lib/pwa'
 
 initPwa()
+initCatalog()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <ErrorBoundary>
+      <App />
+    </ErrorBoundary>
   </StrictMode>,
 )

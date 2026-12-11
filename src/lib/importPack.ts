@@ -1,4 +1,5 @@
 import { db, requestPersistence, type PackRow, type QuestionRow } from '../db/db'
+import { isBackup, restoreBackup } from './backup'
 import { describeIssues, packHeaderSchema, questionSchema, SCHEMA_VERSION } from '../schema/pack'
 
 export interface SkippedQuestion {
@@ -8,7 +9,7 @@ export interface SkippedQuestion {
 }
 
 export interface ImportReport {
-  status: 'imported' | 'updated' | 'ignored' | 'failed'
+  status: 'imported' | 'updated' | 'ignored' | 'failed' | 'restored'
   fileName?: string
   packId?: string
   title?: string
@@ -35,7 +36,11 @@ export async function importPackText(text: string, fileName?: string): Promise<I
   } catch (e) {
     return failed(`This is not a valid JSON file (${(e as Error).message}).`, fileName)
   }
+  return importPack(raw, fileName)
+}
 
+/** Same as importPackText, for a pack that is already parsed. */
+export async function importPack(raw: unknown, fileName?: string): Promise<ImportReport> {
   if (raw && typeof raw === 'object' && 'schemaVersion' in raw) {
     const v = (raw as { schemaVersion: unknown }).schemaVersion
     if (typeof v === 'number' && v > SCHEMA_VERSION) {
@@ -166,9 +171,19 @@ export async function importPackText(text: string, fileName?: string): Promise<I
   }
 }
 
+/** A file from the person: usually a pack, but a progress backup works too. */
+async function importAny(text: string, fileName: string): Promise<ImportReport> {
+  if (!isBackup(text)) return importPackText(text, fileName)
+  try {
+    return { ...failed(await restoreBackup(text), fileName), status: 'restored' }
+  } catch (e) {
+    return failed((e as Error).message, fileName)
+  }
+}
+
 export async function importPackFile(file: File): Promise<ImportReport> {
   if (file.size > 20 * 1024 * 1024) return failed('File is larger than 20 MB.', file.name)
-  return importPackText(await file.text(), file.name)
+  return importAny(await file.text(), file.name)
 }
 
 /** Files shared into the app from WhatsApp etc. are parked by the service worker in this cache. */
@@ -183,36 +198,9 @@ export async function drainShareInbox(): Promise<ImportReport[]> {
     const res = await cache.match(req)
     if (res) {
       const name = decodeURIComponent(res.headers.get('X-File-Name') || 'shared file')
-      reports.push(await importPackText(await res.text(), name))
+      reports.push(await importAny(await res.text(), name))
     }
     await cache.delete(req)
   }
   return reports
-}
-
-export interface CatalogEntry {
-  packId: string
-  version: number
-  title: string
-  url: string
-  questionCount?: number
-  updatedAt?: string
-  description?: string
-}
-
-export async function fetchCatalog(catalogUrl: string): Promise<{ base: string; packs: CatalogEntry[] }> {
-  const url = new URL(catalogUrl, location.href)
-  url.searchParams.set('t', String(Date.now()))
-  const res = await fetch(url, { cache: 'no-store' })
-  if (!res.ok) throw new Error(`Could not load the pack list (HTTP ${res.status}).`)
-  const data = await res.json()
-  const packs: CatalogEntry[] = Array.isArray(data) ? data : data.packs
-  if (!Array.isArray(packs)) throw new Error('The pack list has an unexpected format.')
-  return { base: url.href, packs }
-}
-
-export async function downloadCatalogPack(entry: CatalogEntry, base: string): Promise<ImportReport> {
-  const res = await fetch(new URL(entry.url, base), { cache: 'no-store' })
-  if (!res.ok) return failed(`Download failed (HTTP ${res.status}).`, entry.url)
-  return importPackText(await res.text(), entry.url)
 }

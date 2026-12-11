@@ -1,42 +1,50 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { db } from '../db/db'
-import { Segmented, TopBar, pct } from '../components/ui'
+import { Segmented, TopBar, pct, plural } from '../components/ui'
 import { navigate } from '../lib/router'
 import { sectionInfo } from '../lib/sections'
 import { useSettings } from '../lib/settings'
-import { RANDOM_SET_SIZE, sectionPool, startSectionSession, type KindFilter, type Which } from '../lib/study'
+import {
+  RANDOM_SET_SIZE,
+  matchesFilter,
+  progressMap,
+  startSectionSession,
+  tally,
+  visibleQuestions,
+  type KindFilter,
+  type SectionFilter,
+  type Which,
+} from '../lib/study'
+import { openMistakes } from './MistakesScreen'
 
 export default function SectionSetup({ code }: { code: string }) {
   const info = sectionInfo(code)
   const settings = useSettings()
   const [kind, setKind] = useState<KindFilter>('all')
   const [topic, setTopic] = useState<string | null>(null)
+  const [packId, setPackId] = useState<string | null>(null)
 
   const data = useLiveQuery(async () => {
-    const all = await sectionPool({ section: code, kind: 'all', topic: null })
-    const prog = await db.progress.bulkGet(all.map((q) => q.id))
-    const seen = new Set(all.filter((_, i) => prog[i] && prog[i]!.attempts > 0).map((q) => q.id))
-    const attempts = prog.reduce((a, p) => a + (p?.attempts ?? 0), 0)
-    const correct = prog.reduce((a, p) => a + (p?.correct ?? 0), 0)
-    return { all, seen, attempts, correct }
+    const all = (await visibleQuestions()).filter((q) => q.section === code)
+    const inUse = new Set(all.map((q) => q.packId))
+    const packs = (await db.packs.toArray()).filter((p) => inUse.has(p.packId))
+    return { all, packs, progress: await progressMap() }
   }, [code, settings.paper])
 
   if (!data) return <main className="screen" />
 
-  const kindPool = data.all.filter((q) => kind === 'all' || q.kind === kind)
-  const topics = [...new Set(kindPool.map((q) => q.topic).filter((t): t is string => !!t))].sort()
-  const activeTopic = topic && topics.includes(topic) ? topic : null
-  const pool = kindPool.filter((q) => !activeTopic || q.topic === activeTopic)
-  const unseen = pool.filter((q) => !data.seen.has(q.id)).length
-  const counts = {
-    all: data.all.length,
-    content: data.all.filter((q) => q.kind === 'content').length,
-    pedagogy: data.all.filter((q) => q.kind === 'pedagogy').length,
-  }
+  const totals = tally(data.all, data.progress)
+  const inPack = data.all.filter((q) => !packId || q.packId === packId)
+  const ofKind = (k: KindFilter) => inPack.filter((q) => k === 'all' || q.kind === k)
+  const topics = [...new Set(ofKind(kind).map((q) => q.topic).filter((t): t is string => !!t))].sort()
+  const filter: SectionFilter = { section: code, kind, topic: topic && topics.includes(topic) ? topic : null, packId }
+  const pool = data.all.filter((q) => matchesFilter(q, filter))
+  const now = tally(pool, data.progress)
+  const unseen = now.total - now.seen
 
   const start = async (which: Which) => {
-    const id = await startSectionSession({ section: code, kind, topic: activeTopic }, which)
+    const id = await startSectionSession(filter, which)
     if (id) navigate(`/session/${id}`)
   }
 
@@ -44,56 +52,92 @@ export default function SectionSetup({ code }: { code: string }) {
     <main className="screen">
       <TopBar
         title={info.name}
-        sub={`${data.all.length} questions${data.attempts ? ` · ${pct(data.correct, data.attempts)}% right so far` : ''}`}
+        sub={`${totals.seen} of ${plural(totals.total, 'question')} done${
+          totals.attempts ? ` · ${pct(totals.correct, totals.attempts)}% right` : ''
+        }`}
         back="/"
       />
 
       {data.all.length === 0 ? (
-        <p className="card muted">No questions for this section yet. Import a pack that includes it.</p>
+        <section className="card empty">
+          <h2>No questions yet</h2>
+          <p className="muted">None of your packs has questions for this section.</p>
+          <button className="btn primary" onClick={() => navigate('/packs')}>
+            Get packs
+          </button>
+        </section>
       ) : (
         <>
-          <h2 className="label">Question type</h2>
+          <div className="stack">
+            <button className="btn primary big" disabled={!unseen} onClick={() => start('unseen')}>
+              <span>New questions</span>
+              <small>{unseen ? `${unseen} you have not tried` : 'You have tried them all'}</small>
+            </button>
+            <div className="pair">
+              <button className="btn big" disabled={!pool.length} onClick={() => start('random')}>
+                <span>Quick set</span>
+                <small>{Math.min(RANDOM_SET_SIZE, pool.length)} at random</small>
+              </button>
+              <button className="btn big" disabled={!pool.length} onClick={() => start('all')}>
+                <span>All questions</span>
+                <small>{pool.length}, shuffled</small>
+              </button>
+            </div>
+            {now.mistakes > 0 && (
+              <button className="btn big bad" onClick={() => start('mistakes')}>
+                <span>Fix mistakes</span>
+                <small>{plural(now.mistakes, 'question')} you got wrong</small>
+              </button>
+            )}
+          </div>
+
+          <h2 className="section-title">Narrow it down</h2>
           <Segmented
             label="Question type"
             value={kind}
             onChange={setKind}
             options={[
-              { value: 'all', label: 'All', sub: String(counts.all) },
-              { value: 'content', label: 'Content', sub: String(counts.content) },
-              { value: 'pedagogy', label: 'Pedagogy', sub: String(counts.pedagogy) },
+              { value: 'all', label: 'All', sub: String(ofKind('all').length) },
+              { value: 'content', label: 'Content', sub: String(ofKind('content').length) },
+              { value: 'pedagogy', label: 'Pedagogy', sub: String(ofKind('pedagogy').length) },
             ]}
           />
 
-          {topics.length > 0 && (
-            <>
-              <h2 className="label">Topic</h2>
+          {data.packs.length > 1 && (
+            <label className="field">
+              <span>Pack</span>
+              <select className="text-input" value={packId ?? ''} onChange={(e) => setPackId(e.target.value || null)}>
+                <option value="">All packs</option>
+                {data.packs.map((p) => (
+                  <option key={p.packId} value={p.packId}>
+                    {p.title}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+
+          {topics.length > 1 && (
+            <div>
+              <h3 className="label">Topic</h3>
               <div className="chips">
-                <button className={'chip' + (!activeTopic ? ' on' : '')} onClick={() => setTopic(null)}>
+                <button className={'chip' + (!filter.topic ? ' on' : '')} onClick={() => setTopic(null)}>
                   All topics
                 </button>
                 {topics.map((t) => (
-                  <button key={t} className={'chip' + (activeTopic === t ? ' on' : '')} onClick={() => setTopic(t)}>
+                  <button key={t} className={'chip' + (filter.topic === t ? ' on' : '')} onClick={() => setTopic(t)}>
                     {t}
                   </button>
                 ))}
               </div>
-            </>
+            </div>
           )}
 
-          <div className="stack start-buttons">
-            <button className="btn primary big" disabled={!unseen} onClick={() => start('unseen')}>
-              <span>New questions</span>
-              <small>{unseen ? `${unseen} you have not tried` : 'You have tried them all'}</small>
+          {totals.mistakes > 0 && (
+            <button className="link-btn" onClick={() => openMistakes('section', code)}>
+              See the mistakes in this section ({totals.mistakes})
             </button>
-            <button className="btn big" disabled={!pool.length} onClick={() => start('all')}>
-              <span>All questions</span>
-              <small>{pool.length} in random order</small>
-            </button>
-            <button className="btn big" disabled={!pool.length} onClick={() => start('random')}>
-              <span>Quick set</span>
-              <small>{Math.min(RANDOM_SET_SIZE, pool.length)} random questions</small>
-            </button>
-          </div>
+          )}
         </>
       )}
     </main>

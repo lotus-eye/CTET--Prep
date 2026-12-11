@@ -1,78 +1,72 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useRef, useState } from 'react'
 import { db, todayKey } from '../db/db'
-import { IconDownload, IconFlame, IconUpload } from '../components/icons'
-import { ProgressBar, TopBar, pct } from '../components/ui'
-import { exportBackup, restoreBackup } from '../lib/backup'
+import { IconFlame } from '../components/icons'
+import { ProgressBar, Segmented, TopBar, pct, plural } from '../components/ui'
+import { navigate } from '../lib/router'
 import { sectionInfo, sortSections } from '../lib/sections'
-import { useSettings } from '../lib/settings'
-import { currentStreak, visibleQuestions } from '../lib/study'
+import { updateSettings, useSettings } from '../lib/settings'
+import { currentStreak, progressMap, tally, tallyBy, visibleQuestions } from '../lib/study'
 
 const WEAK_MIN_ATTEMPTS = 3
 const WEAK_BELOW = 60
+const RECENT = 8
 
 export default function ProgressScreen() {
   const settings = useSettings()
-  const [msg, setMsg] = useState<string | null>(null)
-  const restoreInput = useRef<HTMLInputElement>(null)
+  const by = settings.groupBy
 
   const data = useLiveQuery(async () => {
     const qs = await visibleQuestions()
-    const prog = new Map((await db.progress.toArray()).map((p) => [p.questionId, p]))
-    const sec = new Map<string, { total: number; seen: number; att: number; ok: number }>()
-    const topic = new Map<string, { section: string; att: number; ok: number }>()
-    let seen = 0
-    let att = 0
-    let ok = 0
-    for (const q of qs) {
-      const s = sec.get(q.section) ?? { total: 0, seen: 0, att: 0, ok: 0 }
-      s.total++
-      const p = prog.get(q.id)
-      if (p && p.attempts) {
-        s.seen++
-        s.att += p.attempts
-        s.ok += p.correct
-        seen++
-        att += p.attempts
-        ok += p.correct
-        if (q.topic) {
-          const key = `${q.section}|${q.topic}`
-          const t = topic.get(key) ?? { section: q.section, att: 0, ok: 0 }
-          t.att += p.attempts
-          t.ok += p.correct
-          topic.set(key, t)
-        }
-      }
-      sec.set(q.section, s)
-    }
-    const weak = [...topic.entries()]
-      .map(([k, t]) => ({ name: k.split('|')[1], ...t, acc: pct(t.ok, t.att) }))
-      .filter((t) => t.att >= WEAK_MIN_ATTEMPTS && t.acc < WEAK_BELOW)
+    const progress = await progressMap()
+    const packs = new Map((await db.packs.toArray()).map((p) => [p.packId, p.title]))
+
+    const weak = [...tallyBy(qs, progress, (q) => (q.topic ? `${q.section}|${q.topic}` : undefined))]
+      .map(([k, t]) => ({ section: k.split('|')[0], name: k.slice(k.indexOf('|') + 1), acc: pct(t.correct, t.attempts), ...t }))
+      .filter((t) => t.attempts >= WEAK_MIN_ATTEMPTS && t.acc < WEAK_BELOW)
       .sort((a, b) => a.acc - b.acc)
-    const days = (await db.daily.toArray()).sort((a, b) => a.date.localeCompare(b.date))
+
+    const days = new Map((await db.daily.toArray()).map((d) => [d.date, d.answered]))
     const last7: { date: string; answered: number }[] = []
     for (let i = 6; i >= 0; i--) {
       const d = new Date()
       d.setDate(d.getDate() - i)
       const key = todayKey(d)
-      last7.push({ date: key, answered: days.find((x) => x.date === key)?.answered ?? 0 })
+      last7.push({ date: key, answered: days.get(key) ?? 0 })
     }
+
+    const finished = await db.sessions
+      .orderBy('updatedAt')
+      .reverse()
+      .filter((s) => !!s.finished)
+      .limit(RECENT)
+      .toArray()
+    const answerOf = new Map((await db.questions.toArray()).map((q) => [q.id, q.answer]))
+    const recent = finished
+      .map((s) => {
+        const ids = s.questionIds.filter((id) => answerOf.has(id))
+        const counted = s.mode === 'test' ? ids : ids.filter((id) => s.answers[id])
+        return { ...s, right: counted.filter((id) => s.answers[id] === answerOf.get(id)).length, outOf: counted.length }
+      })
+      .filter((s) => s.outOf > 0)
+
+    const bySection = tallyBy(qs, progress, (q) => q.section)
+    const byPack = tallyBy(qs, progress, (q) => q.packId)
     return {
-      total: qs.length,
-      seen,
-      att,
-      ok,
-      sections: sortSections([...sec.keys()]).map((c) => ({ code: c, ...sec.get(c)! })),
+      all: tally(qs, progress),
+      section: sortSections([...bySection.keys()]).map((k) => ({ key: k, name: sectionInfo(k).name, to: `/section/${k}`, ...bySection.get(k)! })),
+      pack: [...byPack]
+        .map(([k, t]) => ({ key: k, name: packs.get(k) ?? k, to: `/pack/${k}`, ...t }))
+        .sort((a, b) => a.name.localeCompare(b.name)),
       weak,
       last7,
+      recent,
       streak: await currentStreak(),
-      flags: await db.flags.count(),
     }
   }, [settings.paper])
 
   if (!data) return <main className="screen" />
   const maxDay = Math.max(1, ...data.last7.map((d) => d.answered))
-  const backupDue = Date.now() - settings.lastBackupAt > 14 * 864e5 && data.att > 0
+  const backupDue = Date.now() - settings.lastBackupAt > 14 * 864e5 && data.all.seen >= 20
 
   return (
     <main className="screen">
@@ -80,11 +74,11 @@ export default function ProgressScreen() {
 
       <div className="stat-row">
         <div className="stat">
-          <b>{data.seen}</b>
-          <span>of {data.total} done</span>
+          <b>{data.all.seen}</b>
+          <span>of {data.all.total} done</span>
         </div>
         <div className="stat">
-          <b>{data.att ? pct(data.ok, data.att) + '%' : '–'}</b>
+          <b>{data.all.attempts ? pct(data.all.correct, data.all.attempts) + '%' : '–'}</b>
           <span>answers right</span>
         </div>
         <div className="stat">
@@ -94,6 +88,20 @@ export default function ProgressScreen() {
           <span>day streak</span>
         </div>
       </div>
+
+      {backupDue && (
+        <section className="card new-packs">
+          <div>
+            <b>Back up your progress</b>
+            <span className="muted small">
+              {settings.lastBackupAt ? 'It has been more than two weeks.' : 'It is only on this device so far.'}
+            </span>
+          </div>
+          <button className="btn small-btn" onClick={() => navigate('/data')}>
+            Back up
+          </button>
+        </section>
+      )}
 
       <section className="card">
         <h2>Last 7 days</h2>
@@ -111,19 +119,32 @@ export default function ProgressScreen() {
       </section>
 
       <section className="card">
-        <h2>By section</h2>
-        {data.sections.length === 0 && <p className="muted">Import a pack to see your progress.</p>}
+        <Segmented
+          label="Break down by"
+          value={by}
+          onChange={(v) => updateSettings({ groupBy: v })}
+          options={[
+            { value: 'section', label: 'By section' },
+            { value: 'pack', label: 'By pack' },
+          ]}
+        />
+        {data[by].length === 0 && <p className="muted">Add a question pack to see your progress.</p>}
         <ul className="sec-progress">
-          {data.sections.map((s) => (
-            <li key={s.code}>
-              <div className="row between">
-                <span>{sectionInfo(s.code).name}</span>
-                <b>{s.att ? `${pct(s.ok, s.att)}%` : '–'}</b>
-              </div>
-              <ProgressBar value={s.total ? s.seen / s.total : 0} label={`${sectionInfo(s.code).name} done`} />
-              <span className="muted small">
-                {s.seen} of {s.total} done
-              </span>
+          {data[by].map((s) => (
+            <li key={s.key}>
+              <button onClick={() => navigate(s.to)}>
+                <span className="row between">
+                  <span>{s.name}</span>
+                  <b>{s.attempts ? `${pct(s.correct, s.attempts)}% right` : '–'}</b>
+                </span>
+                <ProgressBar value={s.total ? s.seen / s.total : 0} label={`${s.name} done`} />
+                <span className="row between small muted">
+                  <span>
+                    {s.seen} of {s.total} done
+                  </span>
+                  {s.mistakes > 0 && <span className="sc-bad">{plural(s.mistakes, 'mistake')} to fix</span>}
+                </span>
+              </button>
             </li>
           ))}
         </ul>
@@ -132,7 +153,9 @@ export default function ProgressScreen() {
       {data.weak.length > 0 && (
         <section className="card">
           <h2>Topics to revise</h2>
-          <p className="muted small">Below {WEAK_BELOW}% right (at least {WEAK_MIN_ATTEMPTS} answers)</p>
+          <p className="muted small">
+            Below {WEAK_BELOW}% right, after at least {WEAK_MIN_ATTEMPTS} answers
+          </p>
           <ul className="weak">
             {data.weak.map((t) => (
               <li key={t.section + t.name}>
@@ -146,49 +169,27 @@ export default function ProgressScreen() {
         </section>
       )}
 
-      <section className="card">
-        <h2>Backup</h2>
-        <p className="muted small">
-          Saves your progress, mistakes, stars and reports to one file. Keep it in WhatsApp or Drive.
-          {data.flags > 0 && ` Includes ${data.flags} question report${data.flags > 1 ? 's' : ''}.`}
-        </p>
-        {backupDue && <p className="note">It has been a while since your last backup.</p>}
-        {settings.lastBackupAt > 0 && (
-          <p className="muted small">Last backup: {new Date(settings.lastBackupAt).toLocaleDateString('en-IN')}</p>
-        )}
-        <div className="stack">
-          <button
-            className="btn primary block"
-            onClick={async () => {
-              const how = await exportBackup()
-              setMsg(how === 'shared' ? 'Backup ready.' : 'Backup file downloaded.')
-            }}
-          >
-            <IconDownload size={20} /> Export backup
-          </button>
-          <button className="btn block" onClick={() => restoreInput.current?.click()}>
-            <IconUpload size={20} /> Restore from backup
-          </button>
-          <input
-            ref={restoreInput}
-            type="file"
-            accept=".json,application/json"
-            hidden
-            data-testid="restore-input"
-            onChange={async (e) => {
-              const f = e.target.files?.[0]
-              if (!f) return
-              try {
-                setMsg(await restoreBackup(await f.text()))
-              } catch (err) {
-                setMsg((err as Error).message)
-              }
-              e.target.value = ''
-            }}
-          />
-        </div>
-        {msg && <p className="report neutral">{msg}</p>}
-      </section>
+      {data.recent.length > 0 && (
+        <>
+          <h2 className="section-title">Recent sessions</h2>
+          <div className="list">
+            {data.recent.map((s) => (
+              <button key={s.id} className="list-row" onClick={() => navigate(`/session/${s.id}`)}>
+                <span className="row-text">
+                  {s.title}
+                  <small className="muted">
+                    {new Date(s.updatedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}
+                    {s.subtitle ? ` · ${s.subtitle}` : ''}
+                  </small>
+                </span>
+                <b>
+                  {s.right}/{s.outOf}
+                </b>
+              </button>
+            ))}
+          </div>
+        </>
+      )}
     </main>
   )
 }

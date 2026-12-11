@@ -13,12 +13,17 @@ import MistakesScreen from './screens/MistakesScreen'
 import PacksScreen from './screens/PacksScreen'
 import ProgressScreen from './screens/ProgressScreen'
 import SettingsScreen from './screens/SettingsScreen'
+import PackDetail from './screens/PackDetail'
+import DataScreen from './screens/DataScreen'
+import TestSetup from './screens/TestSetup'
+import { usePendingPacks } from './lib/catalog'
 
 export default function App() {
   const route = useRoute()
   const settings = useSettings()
   const [first, second] = route.path
   const needRefresh = useSyncExternalStore(subscribeUpdate, updateReady)
+  const pendingPacks = usePendingPacks().length
   const mistakes = useLiveQuery(async () => {
     const ids = await visiblePackIds()
     const rows = await db.progress.where('inMistakes').equals(1).primaryKeys()
@@ -36,6 +41,13 @@ export default function App() {
       screen = <SessionScreen key={second} id={second ?? ''} />
       tab = ''
       break
+    case 'test':
+      screen = <TestSetup />
+      break
+    case 'pack':
+      screen = <PackDetail key={second} packId={second ?? ''} />
+      tab = 'packs'
+      break
     case 'mistakes':
       screen = <MistakesScreen />
       tab = 'mistakes'
@@ -47,6 +59,10 @@ export default function App() {
     case 'progress':
       screen = <ProgressScreen />
       tab = 'progress'
+      break
+    case 'data':
+      screen = <DataScreen />
+      tab = 'settings'
       break
     case 'settings':
       screen = <SettingsScreen />
@@ -67,7 +83,7 @@ export default function App() {
         </div>
       )}
       {screen}
-      {tab && <TabBar active={tab} badge={mistakes} />}
+      {tab && <TabBar active={tab} mistakes={mistakes} packs={pendingPacks} />}
     </div>
   )
 }

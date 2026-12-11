@@ -1,7 +1,7 @@
-import type { ReactNode } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 import { navigate } from '../lib/router'
 import type { ImportReport } from '../lib/importPack'
-import { IconBook, IconBox, IconChart, IconGear, IconLeft, IconRedo } from './icons'
+import { IconBook, IconBox, IconChart, IconClose, IconGear, IconLeft, IconRedo } from './icons'
 
 export function TopBar({ title, sub, back, right }: { title: string; sub?: string; back?: string; right?: ReactNode }) {
   return (
@@ -28,7 +28,8 @@ const TABS = [
   { key: 'settings', label: 'Settings', Icon: IconGear, to: '/settings' },
 ]
 
-export function TabBar({ active, badge }: { active: string; badge?: number }) {
+export function TabBar({ active, mistakes, packs }: { active: string; mistakes?: number; packs?: number }) {
+  const badges: Record<string, number | undefined> = { mistakes, packs }
   return (
     <nav className="tabbar" aria-label="Main">
       {TABS.map(({ key, label, Icon, to }) => (
@@ -40,7 +41,7 @@ export function TabBar({ active, badge }: { active: string; badge?: number }) {
         >
           <span className="tab-icon">
             <Icon size={24} />
-            {key === 'mistakes' && !!badge && <span className="badge">{badge > 99 ? '99+' : badge}</span>}
+            {!!badges[key] && <span className={'badge ' + key}>{badges[key]! > 99 ? '99+' : badges[key]}</span>}
           </span>
           <span className="tab-label">{label}</span>
         </button>
@@ -87,14 +88,20 @@ export function ProgressBar({ value, label }: { value: number; label?: string })
   )
 }
 
+const REPORT_TITLES: Record<ImportReport['status'], string> = {
+  imported: 'Pack added',
+  updated: 'Pack updated',
+  ignored: 'Already installed',
+  failed: 'Could not add this file',
+  restored: 'Progress restored',
+}
+
 export function ReportCard({ r, onClose }: { r: ImportReport; onClose?: () => void }) {
   const tone = r.status === 'failed' ? 'bad' : r.status === 'ignored' ? 'neutral' : 'good'
   return (
     <div className={`report ${tone}`} role="status">
       <div className="report-head">
-        <strong>
-          {r.status === 'failed' ? 'Import failed' : r.status === 'ignored' ? 'Already installed' : 'Pack imported'}
-        </strong>
+        <strong>{REPORT_TITLES[r.status]}</strong>
         {onClose && (
           <button className="link-btn" onClick={onClose}>
             Dismiss
@@ -103,9 +110,9 @@ export function ReportCard({ r, onClose }: { r: ImportReport; onClose?: () => vo
       </div>
       {r.fileName && <p className="muted small">{r.fileName}</p>}
       <p>{r.message}</p>
-      {(r.status === 'imported' || r.status === 'updated') && (
+      {r.status === 'updated' && (
         <p className="small">
-          {r.added} added · {r.updated} updated · {r.removed} removed · {r.skipped.length} skipped
+          {r.added} added · {r.updated} updated · {r.removed} removed
         </p>
       )}
       {r.skipped.length > 0 && (
@@ -126,6 +133,39 @@ export function ReportCard({ r, onClose }: { r: ImportReport; onClose?: () => vo
     </div>
   )
 }
+
+/** Bottom sheet. Tapping outside, Escape or Close dismisses it. */
+export function Sheet({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
+  const ref = useRef<HTMLDialogElement>(null)
+  useEffect(() => {
+    const el = ref.current
+    if (el && !el.open) el.showModal()
+  }, [])
+  return (
+    <dialog
+      ref={ref}
+      className="sheet"
+      aria-label={title}
+      onCancel={(e) => {
+        e.preventDefault()
+        onClose()
+      }}
+      onClick={(e) => e.target === ref.current && onClose()}
+    >
+      <div className="sheet-body">
+        <div className="sheet-head">
+          <h2>{title}</h2>
+          <button className="icon-btn" aria-label="Close" onClick={onClose}>
+            <IconClose />
+          </button>
+        </div>
+        {children}
+      </div>
+    </dialog>
+  )
+}
+
+export const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`
 
 export function pct(n: number, d: number) {
   return d ? Math.round((n / d) * 100) : 0

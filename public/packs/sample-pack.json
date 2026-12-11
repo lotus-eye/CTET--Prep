@@ -29,9 +29,6 @@
       },
       "answer": "D",
       "explanation": "The formal operational stage begins around 11–12 years. Children can now think abstractly, reason about hypotheses and use logic beyond concrete objects.",
-      "optionNotes": {
-        "C": "Concrete operational (about 7–11 years) is logical thinking tied to concrete, real objects."
-      },
       "difficulty": 1,
       "hi": {
         "question": "पियाजे के अनुसार, लगभग 11 वर्ष की आयु से बच्चे संज्ञानात्मक विकास की किस अवस्था में होते हैं?",
@@ -58,10 +55,6 @@
       },
       "answer": "B",
       "explanation": "Vygotsky called this gap the Zone of Proximal Development (ZPD). Teaching is most effective when it targets this zone.",
-      "optionNotes": {
-        "A": "Scaffolding is the support given inside the ZPD, not the gap itself.",
-        "C": "Assimilation is Piaget's term for fitting new information into existing schemas."
-      },
       "difficulty": 1
     },
     {
@@ -78,10 +71,6 @@
       },
       "answer": "A",
       "explanation": "At the pre-conventional level, right and wrong are judged by consequences to oneself, such as punishment or reward.",
-      "optionNotes": {
-        "B": "Conventional reasoning is about rules, approval of others and social order.",
-        "D": "Formal operational is a Piaget stage, not a Kohlberg level."
-      },
       "difficulty": 1
     },
     {
@@ -98,9 +87,6 @@
       },
       "answer": "B",
       "explanation": "Formative assessment is assessment for learning: it happens during teaching and helps both teacher and learner adjust.",
-      "optionNotes": {
-        "A": "Ranking at the end of a term is a use of summative assessment."
-      },
       "difficulty": 1
     },
     {
@@ -133,11 +119,11 @@
       },
       "answer": "B",
       "explanation": "Chloroplasts contain chlorophyll, which traps light energy to make glucose from carbon dioxide and water.",
-      "optionNotes": {
-        "A": "Mitochondria release energy from food during respiration; they do not make food."
-      },
       "difficulty": 1,
-      "tags": ["cell", "photosynthesis"],
+      "tags": [
+        "cell",
+        "photosynthesis"
+      ],
       "hi": {
         "question": "पत्ती की कोशिका में प्रकाश-संश्लेषण कौन-सा कोशिकांग करता है?",
         "options": {
@@ -179,9 +165,6 @@
       },
       "answer": "B",
       "explanation": "Graphite, a form of carbon, has free-moving electrons between its layers, so it conducts electricity. That is why it is used in electrodes.",
-      "optionNotes": {
-        "C": "Iodine is lustrous like a metal but does not conduct electricity well."
-      },
       "difficulty": 2
     },
     {
@@ -198,11 +181,6 @@
       },
       "answer": "C",
       "explanation": "Lack of vitamin C causes scurvy, whose signs include bleeding gums and slow wound healing. Citrus fruits and amla are rich sources.",
-      "optionNotes": {
-        "A": "Vitamin A deficiency causes night blindness.",
-        "B": "Vitamin B1 deficiency causes beri-beri.",
-        "D": "Vitamin D deficiency causes rickets."
-      },
       "difficulty": 1
     },
     {
@@ -251,9 +229,6 @@
       },
       "answer": "B",
       "explanation": "Add 7 to both sides: 3x = 18. Divide by 3: x = 6.",
-      "optionNotes": {
-        "D": "18 is the value of 3x, not x."
-      },
       "difficulty": 1
     },
     {
@@ -270,9 +245,6 @@
       },
       "answer": "B",
       "explanation": "Area = πr² = 22/7 × 7 × 7 = 154 cm².",
-      "optionNotes": {
-        "A": "44 cm is the circumference (2πr), not the area."
-      },
       "difficulty": 1
     },
     {
@@ -289,9 +261,6 @@
       },
       "answer": "B",
       "explanation": "Sum of interior angles = (n − 2) × 180°. For a hexagon, n = 6, so (6 − 2) × 180° = 720°.",
-      "optionNotes": {
-        "A": "540° is the sum for a pentagon (n = 5)."
-      },
       "difficulty": 1
     },
     {
@@ -324,9 +293,6 @@
       },
       "answer": "B",
       "explanation": "The weaver bird (baya) knots and weaves strips of grass into a hanging nest, often over water.",
-      "optionNotes": {
-        "C": "The koel does not build a nest; it lays its eggs in a crow's nest."
-      },
       "difficulty": 1
     },
     {
@@ -343,9 +309,6 @@
       },
       "answer": "B",
       "explanation": "A potato is a tuber, a swollen underground stem that stores food. Its 'eyes' are buds, which roots never have.",
-      "optionNotes": {
-        "A": "Carrot and radish are roots; potato is not, because it has buds (eyes)."
-      },
       "difficulty": 1
     },
     {
@@ -378,10 +341,6 @@
       },
       "answer": "B",
       "explanation": "Kalbelia is performed by the Kalbelia community of Rajasthan, traditionally snake charmers.",
-      "optionNotes": {
-        "C": "Bhangra and Giddha are folk dances of Punjab.",
-        "D": "Bihu is the folk dance of Assam."
-      },
       "difficulty": 1
     },
     {
@@ -414,11 +373,6 @@
       },
       "answer": "B",
       "explanation": "Article 17 abolishes untouchability and forbids its practice in any form.",
-      "optionNotes": {
-        "A": "Article 14 guarantees equality before the law.",
-        "C": "Article 21 protects life and personal liberty.",
-        "D": "Article 32 is the right to constitutional remedies."
-      },
       "difficulty": 1
     },
     {
@@ -451,10 +405,6 @@
       },
       "answer": "A",
       "explanation": "In 1757 Robert Clive's East India Company forces defeated Siraj-ud-Daulah, the Nawab of Bengal, at Plassey.",
-      "optionNotes": {
-        "B": "1764 is the Battle of Buxar.",
-        "D": "1761 is the Third Battle of Panipat."
-      },
       "difficulty": 1
     },
     {
@@ -471,9 +421,6 @@
       },
       "answer": "B",
       "explanation": "The ozone layer is in the stratosphere and absorbs most of the Sun's harmful ultraviolet rays.",
-      "optionNotes": {
-        "A": "The troposphere is the lowest layer, where weather happens."
-      },
       "difficulty": 1
     },
     {
@@ -541,9 +488,6 @@
       },
       "answer": "C",
       "explanation": "'Quietly' tells us how people prepare, so it describes the verb 'prepare'. Words that modify verbs are adverbs.",
-      "optionNotes": {
-        "B": "'Quiet' is the adjective; adding -ly makes the adverb."
-      },
       "difficulty": 1
     },
     {
@@ -593,9 +537,6 @@
       },
       "answer": "B",
       "explanation": "'दिनकर' का अर्थ है दिन करने वाला, अर्थात् सूर्य। सूर्य के अन्य पर्यायवाची हैं: रवि, भानु, दिवाकर।",
-      "optionNotes": {
-        "A": "चंद्रमा के पर्यायवाची हैं: शशि, इंदु, राकेश।"
-      },
       "difficulty": 1
     },
     {
@@ -628,11 +569,6 @@
       },
       "answer": "C",
       "explanation": "जिस शब्द से किसी काम के करने या होने का बोध हो, उसे क्रिया कहते हैं। यहाँ 'खाया' काम को बताता है।",
-      "optionNotes": {
-        "A": "'राम' कर्ता है।",
-        "B": "'फल' कर्म है।",
-        "D": "'ने' कर्ता कारक का चिह्न (परसर्ग) है।"
-      },
       "difficulty": 1
     },
     {

@@ -27,7 +27,6 @@ export const questionSchema = z
     options: optionsSchema,
     answer: optionKey,
     explanation: nonEmpty,
-    optionNotes: z.record(optionKey, z.string()).optional(),
     topic: z.string().trim().min(1).optional(),
     difficulty: z.number().int().min(1).max(3).optional(),
     source: z
@@ -55,11 +54,6 @@ export const questionSchema = z
   .superRefine((q, ctx) => {
     if (!(q.answer in q.options)) {
       ctx.addIssue({ code: 'custom', path: ['answer'], message: `answer '${q.answer}' is not one of the options` })
-    }
-    for (const k of Object.keys(q.optionNotes ?? {})) {
-      if (!(k in q.options)) {
-        ctx.addIssue({ code: 'custom', path: ['optionNotes', k], message: `note for option '${k}' that does not exist` })
-      }
     }
   })
 

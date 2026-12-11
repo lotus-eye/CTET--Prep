@@ -5,7 +5,9 @@
       "version": 1,
       "title": "Sample pack: 5 questions per section",
       "url": "sample-pack.json",
+      "paper": "both",
       "questionCount": 35,
+      "description": "Original practice questions covering CDP, Science, Maths, EVS, Social Studies, English and Hindi.",
       "updatedAt": "2026-12-11"
     }
   ]

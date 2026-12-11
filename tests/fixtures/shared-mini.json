@@ -36,9 +36,6 @@
    },
    "answer": "B",
    "explanation": "Add 7 to both sides: 3x = 18. Divide by 3: x = 6.",
-   "optionNotes": {
-    "D": "18 is the value of 3x, not x."
-   },
    "difficulty": 1
   }
  ]

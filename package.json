@@ -1,13 +1,14 @@
 {
   "name": "ctet-prep",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run catalog && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview --host",
+    "catalog": "node scripts/build-catalog.ts",
     "validate": "node scripts/validate-packs.ts",
     "schema": "node scripts/make-json-schema.ts"
   },

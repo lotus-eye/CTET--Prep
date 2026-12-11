@@ -29,13 +29,15 @@ export interface ProgressRow {
   wrongCount: number
   correctStreak: number
   lastResult: 'right' | 'wrong'
+  /** Option picked most recently. Missing on answers saved by older app versions. */
+  lastChosen?: string
   lastAnsweredAt: number
   /** 0 / 1 because IndexedDB cannot index booleans. */
   inMistakes: 0 | 1
   starred: 0 | 1
 }
 
-export type SessionMode = 'section' | 'mistakes' | 'starred' | 'pack'
+export type SessionMode = 'section' | 'mistakes' | 'starred' | 'pack' | 'mix' | 'test'
 
 export interface SessionRow {
   id: string
@@ -47,6 +49,10 @@ export interface SessionRow {
   /** questionId -> chosen option key */
   answers: Record<string, string>
   finished: 0 | 1
+  /** Mock tests only: when the clock runs out (ms since epoch). Missing = untimed. */
+  endsAt?: number
+  /** Screen to go back to when the session is closed. */
+  returnTo?: string
   createdAt: number
   updatedAt: number
 }
