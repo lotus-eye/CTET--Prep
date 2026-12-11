@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0F766E" />
+    <meta name="description" content="CTET practice: MCQs with instant answers, explanations and a mistakes list. Works offline." />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>CTET Prep</title>
+    <script>
+      // Apply saved text size and theme before first paint to avoid a flash.
+      try {
+        var s = JSON.parse(localStorage.getItem('ctet-ui') || '{}');
+        document.documentElement.dataset.size = s.size || 'M';
+        document.documentElement.dataset.theme = s.theme || 'system';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
