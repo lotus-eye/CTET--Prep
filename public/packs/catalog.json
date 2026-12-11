@@ -1,6 +1,16 @@
 {
   "packs": [
     {
+      "packId": "ctet-feb-2026-p2-model",
+      "version": 1,
+      "title": "CTET Feb 2026 Paper II model set (Maths & Science)",
+      "url": "ctet-feb-2026-p2-model.json",
+      "paper": "II",
+      "questionCount": 150,
+      "description": "Full-length set modelled on the paper of 8 February 2026: the same topics and level, with new questions. CDP, Maths, Science, English and Hindi, 30 each.",
+      "updatedAt": "2026-12-11"
+    },
+    {
       "packId": "sample-all-sections",
       "version": 1,
       "title": "Sample pack: 5 questions per section",

@@ -82,6 +82,10 @@ with sync_playwright() as p:
         accept_downloads=True,
         user_agent="Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36",
     )
+    # The test offers only the sample pack, whatever else is published.
+    with open(os.path.join(ROOT, "public", "packs", "catalog.json"), encoding="utf-8") as f:
+        listed = [p for p in json.load(f)["packs"] if p["url"] == "sample-pack.json"]
+    ctx.route("**/packs/catalog.json*", lambda r: r.fulfill(json={"packs": listed}))
     page = ctx.new_page()
     page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
     page.on("pageerror", lambda e: errors.append(str(e)))

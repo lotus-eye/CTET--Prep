@@ -1,0 +1,2312 @@
+{
+  "schemaVersion": 1,
+  "packId": "ctet-feb-2026-p2-model",
+  "version": 1,
+  "title": "CTET Feb 2026 Paper II model set (Maths & Science)",
+  "paper": "II",
+  "source": "practice",
+  "exam": "CTET",
+  "description": "Full-length set modelled on the paper of 8 February 2026: the same topics and level, with new questions. CDP, Maths, Science, English and Hindi, 30 each.",
+  "createdAt": "2026-12-11",
+  "language": "en",
+  "passages": {
+    "eng-p1": {
+      "title": "Passage: The weaver bird",
+      "text": "The baya weaver is a small bird, yet it is one of the finest builders in nature. Soon after the monsoon begins, the male tears long strips from grasses and palm leaves and knots them around a twig. Working with only his beak and feet, he weaves a hanging nest shaped like an upturned flask, with a long tunnel for an entrance. Many nests hang from the same tree, often above water, where snakes and crows find it hard to reach the eggs.\n\nA male does not finish his nest at once. He stops when it is half built and flutters his wings to invite females to inspect it. If a female approves, he completes the tunnel and she lines the chamber with soft material. If every visitor rejects it, he may abandon the nest and begin another. Young males build untidy nests at first; they improve with practice."
+    },
+    "eng-p2": {
+      "title": "Poem: The banyan",
+      "text": "The banyan stands beside the lane\nAnd drinks the long, grey gift of rain;\nIts hundred arms reach down to ground\nTo hold the evening's quiet sound.\n\nA squirrel stitches branch to bough,\nThe parrots hold their parliament now;\nOld men with stories, boys with kites\nShare its shade on summer nights.\n\nIt asks for nothing, keeps no score,\nIt simply grows, and shelters more."
+    },
+    "hin-p1": {
+      "title": "गद्यांश: गाँव का पुस्तकालय",
+      "text": "गाँव के पुस्तकालय में पहले कोई नहीं आता था। किताबें अलमारियों में बंद रहतीं और उन पर धूल जमती जाती। जब मीनाक्षी ने वहाँ काम सँभाला, तो उसने सबसे पहले अलमारियों के ताले खोल दिए। लोगों ने टोका, \"बच्चे किताबें फाड़ देंगे।\" मीनाक्षी मुस्कराकर बोली, \"फटी हुई किताब कम-से-कम पढ़ी तो गई होगी।\"\n\nउसने बरामदे में दरी बिछाई और हर शाम एक कहानी ज़ोर से पढ़नी शुरू की। पहले दिन तीन बच्चे आए, महीने भर में तीस हो गए। फिर उसने बुज़ुर्गों से कहा कि वे अपने बचपन के क़िस्से सुनाएँ। बच्चों ने उन क़िस्सों को लिखा और हाथ से सिलकर एक किताब बनाई। आज पुस्तकालय की सबसे अधिक पढ़ी जाने वाली किताब वही है। मीनाक्षी कहती है कि पाठक केवल किताबों से नहीं, अपनेपन से बनते हैं।"
+    },
+    "hin-p2": {
+      "title": "काव्यांश: बीज",
+      "text": "बीज ने मिट्टी से पूछा, \"अँधेरा क्यों इतना गहरा है?\"\nमिट्टी बोली, \"ठहर ज़रा, भीतर ही तेरा सवेरा है।\"\nबूँदों ने द्वार खटखटाया, धूप ने नाम पुकारा,\nएक हरी-सी अँगड़ाई ने ढेलों का घमंड उतारा।\nजो दबकर भी टूट न जाए, वही वृक्ष बन पाता है,\nझुककर फल देने वाला ही सबसे ऊँचा कहलाता है।"
+    }
+  },
+  "questions": [
+    {
+      "id": "ctet26m-001",
+      "section": "CDP",
+      "topic": "Principles of Development",
+      "kind": "content",
+      "question": "Assertion: A child who is often unwell may also fall behind in making friends and handling feelings.\nReason: The physical, social and emotional sides of development affect one another.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "A",
+      "explanation": "Development is interrelated: a delay in one area touches the others, which is exactly why the illness affects social growth."
+    },
+    {
+      "id": "ctet26m-002",
+      "section": "CDP",
+      "topic": "Piaget",
+      "kind": "content",
+      "question": "Anu calls every four-legged animal a dog. After seeing cows up close, she forms a separate idea of \"cow\". In Piaget's terms, she has:",
+      "options": {
+        "A": "Accommodated, by changing her schema",
+        "B": "Assimilated, by fitting cows into her old schema",
+        "C": "Conserved quantity",
+        "D": "Reached object permanence"
+      },
+      "answer": "A",
+      "explanation": "Accommodation means altering or creating a schema when the old one no longer fits."
+    },
+    {
+      "id": "ctet26m-003",
+      "section": "CDP",
+      "topic": "Learning",
+      "kind": "pedagogy",
+      "question": "Assertion: Children understand best when they sit silently and copy from the board.\nReason: Knowledge passes ready-made from the teacher to the learner.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "D",
+      "explanation": "Learners build understanding through activity and interaction, so neither statement holds."
+    },
+    {
+      "id": "ctet26m-004",
+      "section": "CDP",
+      "topic": "Growth and Development",
+      "kind": "content",
+      "question": "A Class VII student grows several centimetres in a few months, shortly before other signs of puberty are complete. This is called:",
+      "options": {
+        "A": "Menarche",
+        "B": "The growth spurt",
+        "C": "Cephalocaudal growth",
+        "D": "Maturation lag"
+      },
+      "answer": "B",
+      "explanation": "The rapid gain in height and weight in early adolescence is the growth spurt."
+    },
+    {
+      "id": "ctet26m-005",
+      "section": "CDP",
+      "topic": "Inclusive Education",
+      "kind": "content",
+      "question": "Which sentence uses person-first language?",
+      "options": {
+        "A": "Meera is a student who has a hearing impairment",
+        "B": "Meera is a hearing-impaired case",
+        "C": "The deaf girl, Meera, is in my class",
+        "D": "Meera is one of the deaf students"
+      },
+      "answer": "A",
+      "explanation": "Person-first language names the person before the difference, which shapes a respectful attitude."
+    },
+    {
+      "id": "ctet26m-006",
+      "section": "CDP",
+      "topic": "Emotion and Cognition",
+      "kind": "pedagogy",
+      "question": "A teacher asks Class VI students to write each week about a strong feeling and what they did about it. The main purpose is to help them:",
+      "options": {
+        "A": "Rank classmates by behaviour",
+        "B": "Improve their handwriting",
+        "C": "Recognise and regulate their emotions",
+        "D": "Hide negative feelings from others"
+      },
+      "answer": "C",
+      "explanation": "Understanding an emotion is a thinking process that helps a person choose how to act on it."
+    },
+    {
+      "id": "ctet26m-007",
+      "section": "CDP",
+      "topic": "Problem Solving",
+      "kind": "content",
+      "question": "Which habit is most likely to stop a student from solving an unfamiliar problem?",
+      "options": {
+        "A": "Repeating a familiar method even when it is not working",
+        "B": "Looking for a pattern",
+        "C": "Checking which information matters",
+        "D": "Breaking the problem into parts"
+      },
+      "answer": "A",
+      "explanation": "Sticking rigidly to one method is a response set; it blocks new approaches."
+    },
+    {
+      "id": "ctet26m-008",
+      "section": "CDP",
+      "topic": "Piaget",
+      "kind": "content",
+      "question": "To find what makes a pendulum swing faster, Farhan thinks of several possible causes and plans to test them one at a time. He is in Piaget's:",
+      "options": {
+        "A": "Sensorimotor stage",
+        "B": "Pre-operational stage",
+        "C": "Concrete operational stage",
+        "D": "Formal operational stage"
+      },
+      "answer": "D",
+      "explanation": "Forming and systematically testing hypotheses in the mind marks formal operations."
+    },
+    {
+      "id": "ctet26m-009",
+      "section": "CDP",
+      "topic": "Learning",
+      "kind": "pedagogy",
+      "question": "Learning is most meaningful when:",
+      "options": {
+        "A": "Content is given as separate facts",
+        "B": "New ideas are linked to what students already know and feel",
+        "C": "Students' own responses are kept out of the lesson",
+        "D": "Students mainly try to avoid failing"
+      },
+      "answer": "B",
+      "explanation": "Meaning grows when prior knowledge and personal experience are valued and connected to the new idea."
+    },
+    {
+      "id": "ctet26m-010",
+      "section": "CDP",
+      "topic": "Kohlberg",
+      "kind": "content",
+      "question": "A five-year-old says, \"I won't take the toy, because I will get scolded.\" According to Kohlberg, this reasoning is centred on:",
+      "options": {
+        "A": "Approval of the group",
+        "B": "Social law and order",
+        "C": "Universal principles",
+        "D": "Consequences for oneself"
+      },
+      "answer": "D",
+      "explanation": "At the preconventional level, right and wrong depend on what happens to the child."
+    },
+    {
+      "id": "ctet26m-011",
+      "section": "CDP",
+      "topic": "Diversity",
+      "kind": "pedagogy",
+      "question": "Assertion: Having learners from many backgrounds enriches a classroom.\nReason: Talking with people who think differently weakens a student's critical thinking.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "C",
+      "explanation": "Diversity does enrich learning; discussion across differences strengthens critical thinking rather than weakening it."
+    },
+    {
+      "id": "ctet26m-012",
+      "section": "CDP",
+      "topic": "Inclusive Education",
+      "kind": "pedagogy",
+      "question": "Which set of practices best meets the needs of diverse learners?\n(i) Tasks at different levels\n(ii) One worksheet at one pace for all\n(iii) Individualised education plans",
+      "options": {
+        "A": "(ii) and (iii)",
+        "B": "(ii) only",
+        "C": "(i) and (iii)",
+        "D": "(i) and (ii)"
+      },
+      "answer": "C",
+      "explanation": "Differentiated tasks and individual plans respond to differences; a single uniform worksheet ignores them."
+    },
+    {
+      "id": "ctet26m-013",
+      "section": "CDP",
+      "topic": "Constructivism",
+      "kind": "content",
+      "question": "Constructivists see a young child mainly as:",
+      "options": {
+        "A": "Someone who learns only for rewards",
+        "B": "An empty vessel to be filled",
+        "C": "Someone whose natural impulses must be corrected",
+        "D": "Someone who actively tries to make sense of the world"
+      },
+      "answer": "D",
+      "explanation": "Constructivism holds that children naturally build their own understanding."
+    },
+    {
+      "id": "ctet26m-014",
+      "section": "CDP",
+      "topic": "Problem Solving",
+      "kind": "content",
+      "question": "A student follows fixed steps that are certain to give the correct answer. The student is using:",
+      "options": {
+        "A": "A heuristic",
+        "B": "An algorithm",
+        "C": "Functional fixedness",
+        "D": "Insight"
+      },
+      "answer": "B",
+      "explanation": "An algorithm is a step-by-step procedure that guarantees a solution; a heuristic is a helpful shortcut that may not."
+    },
+    {
+      "id": "ctet26m-015",
+      "section": "CDP",
+      "topic": "Vygotsky",
+      "kind": "pedagogy",
+      "question": "Students in a class understand a topic to very different degrees. Following Vygotsky, the teacher should:",
+      "options": {
+        "A": "Let each student work alone throughout",
+        "B": "Find each student's current level and give support to reach the next",
+        "C": "Give everyone the same difficult task",
+        "D": "Plan mainly for the advanced students"
+      },
+      "answer": "B",
+      "explanation": "Teaching works best in the zone of proximal development, just beyond what a learner can do alone."
+    },
+    {
+      "id": "ctet26m-016",
+      "section": "CDP",
+      "topic": "Learning Difficulties",
+      "kind": "content",
+      "question": "A bright student reads slowly, confuses \"was\" with \"saw\" and loses track of lines. These signs suggest:",
+      "options": {
+        "A": "Dementia",
+        "B": "Dyscalculia",
+        "C": "Autism",
+        "D": "Dyslexia"
+      },
+      "answer": "D",
+      "explanation": "Poor reading fluency and word reversals are typical of dyslexia, a reading-related difficulty."
+    },
+    {
+      "id": "ctet26m-017",
+      "section": "CDP",
+      "topic": "Motivation",
+      "kind": "pedagogy",
+      "question": "In which classroom are students most likely to attempt hard tasks?",
+      "options": {
+        "A": "Mistakes are treated as part of learning and everyone feels they belong",
+        "B": "Only toppers are praised",
+        "C": "Wrong answers are read out to the class",
+        "D": "Students who fail are seated apart"
+      },
+      "answer": "A",
+      "explanation": "Safety and belonging raise motivation; fear and rejection lower it."
+    },
+    {
+      "id": "ctet26m-018",
+      "section": "CDP",
+      "topic": "Progressive Education",
+      "kind": "pedagogy",
+      "question": "Moving to progressive education means shifting the focus from:",
+      "options": {
+        "A": "Activities to lectures",
+        "B": "Integrated learning to a fixed syllabus",
+        "C": "Scoring higher than others to mastering the idea",
+        "D": "Feedback to final exams"
+      },
+      "answer": "C",
+      "explanation": "Progressive education values mastery goals over performance goals."
+    },
+    {
+      "id": "ctet26m-019",
+      "section": "CDP",
+      "topic": "Metacognition",
+      "kind": "pedagogy",
+      "question": "Which strategy best helps students check whether they have understood a new chapter?",
+      "options": {
+        "A": "Guessing the meaning of new terms and moving ahead",
+        "B": "Underlining every line",
+        "C": "Explaining it in their own words and asking about unclear parts",
+        "D": "Nodding so the class can move on"
+      },
+      "answer": "C",
+      "explanation": "Self-explanation and questioning reveal gaps in understanding."
+    },
+    {
+      "id": "ctet26m-020",
+      "section": "CDP",
+      "topic": "Motivation",
+      "kind": "pedagogy",
+      "question": "A teacher wants a mastery-oriented classroom. She should encourage students to:",
+      "options": {
+        "A": "Beat their classmates",
+        "B": "Prove their worth through marks",
+        "C": "Enjoy and value the process of learning",
+        "D": "Avoid looking ignorant"
+      },
+      "answer": "C",
+      "explanation": "Mastery orientation is about understanding and growth, not comparison or fear of shame."
+    },
+    {
+      "id": "ctet26m-021",
+      "section": "CDP",
+      "topic": "Gender",
+      "kind": "content",
+      "question": "Assertion: Children who see only male scientists in textbooks may come to think science is for boys.\nReason: School materials are agents of socialisation and shape ideas about gender roles.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "A",
+      "explanation": "School books help socialise children, and that is why one-sided pictures lead to stereotypes."
+    },
+    {
+      "id": "ctet26m-022",
+      "section": "CDP",
+      "topic": "Learning Difficulties",
+      "kind": "content",
+      "question": "Assertion: Children with dyslexia often find it hard to link letters with sounds.\nReason: All children gain when encouraged in their areas of interest.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "B",
+      "explanation": "Both are true, but the difficulty comes from phonological processing, not from interests."
+    },
+    {
+      "id": "ctet26m-023",
+      "section": "CDP",
+      "topic": "Socialisation",
+      "kind": "content",
+      "question": "Compared with early childhood, the influence of peers during adolescence is usually:",
+      "options": {
+        "A": "Smaller",
+        "B": "Unchanged",
+        "C": "Greater",
+        "D": "Absent"
+      },
+      "answer": "C",
+      "explanation": "Adolescents turn more to friends for approval and identity, so peer influence grows."
+    },
+    {
+      "id": "ctet26m-024",
+      "section": "CDP",
+      "topic": "Learning",
+      "kind": "content",
+      "question": "Which statement about learning is NOT correct?",
+      "options": {
+        "A": "Real-life tasks make learning more meaningful",
+        "B": "New learning rests on existing understanding",
+        "C": "Learners build knowledge that makes sense to them",
+        "D": "Discussing with others gets in the way of learning"
+      },
+      "answer": "D",
+      "explanation": "Social interaction supports learning, so this statement is the incorrect one."
+    },
+    {
+      "id": "ctet26m-025",
+      "section": "CDP",
+      "topic": "Constructivism",
+      "kind": "pedagogy",
+      "question": "From a constructivist view, which activity supports learning most?",
+      "options": {
+        "A": "The teacher lectures on bridges with no questions",
+        "B": "Students memorise names of bridges",
+        "C": "A group designs and tests a paper bridge, then discusses why it held",
+        "D": "Students copy notes on bridges"
+      },
+      "answer": "C",
+      "explanation": "Interactive, collaborative tasks let learners build and test ideas."
+    },
+    {
+      "id": "ctet26m-026",
+      "section": "CDP",
+      "topic": "Heredity and Environment",
+      "kind": "content",
+      "question": "Assertion: Two children with tall parents may differ in height if one is poorly nourished.\nReason: Heredity and environment act together in development.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "A",
+      "explanation": "Genes set a range and nutrition affects where in it a child ends up, so the reason explains the assertion."
+    },
+    {
+      "id": "ctet26m-027",
+      "section": "CDP",
+      "topic": "Inclusive Education",
+      "kind": "pedagogy",
+      "question": "In an inclusive classroom, which of these may be adapted for a learner?",
+      "options": {
+        "A": "Teaching methods only",
+        "B": "Goals, teaching methods, support and assessment",
+        "C": "Support and seating only",
+        "D": "Assessment only"
+      },
+      "answer": "B",
+      "explanation": "Inclusion adapts the whole learning process to the learner, not just one part."
+    },
+    {
+      "id": "ctet26m-028",
+      "section": "CDP",
+      "topic": "Inclusive Education",
+      "kind": "content",
+      "question": "Which of these is NOT a sensory impairment?",
+      "options": {
+        "A": "Colour blindness",
+        "B": "Hearing loss",
+        "C": "Low vision",
+        "D": "Dyscalculia"
+      },
+      "answer": "D",
+      "explanation": "Dyscalculia is a learning disability with numbers; the others affect a sense organ."
+    },
+    {
+      "id": "ctet26m-029",
+      "section": "CDP",
+      "topic": "Assessment",
+      "kind": "pedagogy",
+      "question": "In line with NEP 2020, a holistic progress card should include:",
+      "options": {
+        "A": "A single score for intelligence",
+        "B": "Only marks from the final exam",
+        "C": "Self-assessment and peer assessment along with the teacher's",
+        "D": "Only a class rank"
+      },
+      "answer": "C",
+      "explanation": "NEP 2020 calls for a multidimensional report that includes self and peer assessment."
+    },
+    {
+      "id": "ctet26m-030",
+      "section": "CDP",
+      "topic": "Vygotsky",
+      "kind": "pedagogy",
+      "question": "A teacher gives a stuck student a hint, waits, and slowly withdraws help as the student copes. This is:",
+      "options": {
+        "A": "Scaffolding",
+        "B": "Conditioning",
+        "C": "Egocentric speech",
+        "D": "Assimilation"
+      },
+      "answer": "A",
+      "explanation": "Scaffolding is temporary support adjusted to the learner and removed when no longer needed."
+    },
+    {
+      "id": "ctet26m-031",
+      "section": "MATH",
+      "topic": "Rational Numbers",
+      "kind": "content",
+      "question": "The product of two rational numbers is −35/6. One of them is −7/3. What is the reciprocal of the other?",
+      "options": {
+        "A": "2/5",
+        "B": "−2/5",
+        "C": "5/2",
+        "D": "−5/2"
+      },
+      "answer": "A",
+      "explanation": "Other number = (−35/6) ÷ (−7/3) = 5/2, so its reciprocal is 2/5."
+    },
+    {
+      "id": "ctet26m-032",
+      "section": "MATH",
+      "topic": "Factorisation",
+      "kind": "content",
+      "question": "Which is a factor of 9x² + 4y² + 12xy − 3(3x + 2y) − 10?",
+      "options": {
+        "A": "3x + 2y − 5",
+        "B": "3x + 2y + 5",
+        "C": "3x + 2y − 2",
+        "D": "3x + 2y + 10"
+      },
+      "answer": "A",
+      "explanation": "Put u = 3x + 2y. Then u² − 3u − 10 = (u − 5)(u + 2), so 3x + 2y − 5 is a factor."
+    },
+    {
+      "id": "ctet26m-033",
+      "section": "MATH",
+      "topic": "Assessment",
+      "kind": "pedagogy",
+      "question": "A test shows whether each student can add fractions, without comparing students with each other. It is:",
+      "options": {
+        "A": "Norm-referenced",
+        "B": "Criterion-referenced",
+        "C": "A placement ranking",
+        "D": "An aptitude test"
+      },
+      "answer": "B",
+      "explanation": "A criterion-referenced test compares a learner with a fixed standard; a norm-referenced test compares learners."
+    },
+    {
+      "id": "ctet26m-034",
+      "section": "MATH",
+      "topic": "Number System",
+      "kind": "content",
+      "question": "Which statement is always true?",
+      "options": {
+        "A": "The square root of a prime number is irrational",
+        "B": "The sum of two irrational numbers is irrational",
+        "C": "The square of a number is greater than the number",
+        "D": "The cube of a negative number is smaller than the number"
+      },
+      "answer": "A",
+      "explanation": "A prime is never a perfect square, so its root is irrational. The others fail for ½, −½, and √2 + (−√2)."
+    },
+    {
+      "id": "ctet26m-035",
+      "section": "MATH",
+      "topic": "Triangles",
+      "kind": "content",
+      "question": "A and D lie on the same side of BC. AB = 6 cm, AC = 9 cm, BC = 5 cm, BD = 9 cm and CD = 6 cm. Then:",
+      "options": {
+        "A": "△ABC ≅ △DCB by SAS",
+        "B": "△ABC ≅ △BCD by SSS",
+        "C": "△ABC ≅ △DCB by SSS",
+        "D": "△ABC ≅ △DBC by SSS"
+      },
+      "answer": "C",
+      "explanation": "AB = DC, BC = CB and AC = DB, so A matches D, B matches C and C matches B."
+    },
+    {
+      "id": "ctet26m-036",
+      "section": "MATH",
+      "topic": "Methods of Teaching",
+      "kind": "pedagogy",
+      "question": "In the project method of teaching mathematics, learners mainly:",
+      "options": {
+        "A": "Discover ideas by doing a real task",
+        "B": "Work without any active role",
+        "C": "Listen while the teacher deduces rules",
+        "D": "Memorise formulas before a test"
+      },
+      "answer": "A",
+      "explanation": "The project method rests on learning by doing, with the learner as a discoverer."
+    },
+    {
+      "id": "ctet26m-037",
+      "section": "MATH",
+      "topic": "Methods of Teaching",
+      "kind": "pedagogy",
+      "question": "Which task is interdisciplinary?",
+      "options": {
+        "A": "Count the lines of symmetry of a regular hexagon",
+        "B": "Make a rangoli, mark its lines of symmetry and write about the festival it belongs to",
+        "C": "Draw the mirror image of a triangle",
+        "D": "Find the lines of symmetry of a square"
+      },
+      "answer": "B",
+      "explanation": "It joins mathematics with art and language; the others stay within geometry."
+    },
+    {
+      "id": "ctet26m-038",
+      "section": "MATH",
+      "topic": "Divisibility",
+      "kind": "content",
+      "question": "Which number is NOT divisible by 72?",
+      "options": {
+        "A": "52,416",
+        "B": "45,288",
+        "C": "61,254",
+        "D": "31,536"
+      },
+      "answer": "C",
+      "explanation": "72 = 8 × 9. The last three digits of 61,254 are 254, which is not divisible by 8."
+    },
+    {
+      "id": "ctet26m-039",
+      "section": "MATH",
+      "topic": "Teaching Aids",
+      "kind": "pedagogy",
+      "question": "Which aid lets students stretch rubber bands to explore the perimeter and area of polygons?",
+      "options": {
+        "A": "Cuisenaire rods",
+        "B": "Number line",
+        "C": "Abacus",
+        "D": "Geoboard"
+      },
+      "answer": "D",
+      "explanation": "A geoboard has pegs in a grid for making shapes with rubber bands."
+    },
+    {
+      "id": "ctet26m-040",
+      "section": "MATH",
+      "topic": "Algebra",
+      "kind": "content",
+      "question": "If a + b = √29, ab = 5 and a > b, then a − b is:",
+      "options": {
+        "A": "9",
+        "B": "7",
+        "C": "3",
+        "D": "√19"
+      },
+      "answer": "C",
+      "explanation": "(a − b)² = (a + b)² − 4ab = 29 − 20 = 9, so a − b = 3."
+    },
+    {
+      "id": "ctet26m-041",
+      "section": "MATH",
+      "topic": "Assessment",
+      "kind": "pedagogy",
+      "question": "Which is a purpose of formative assessment in mathematics?",
+      "options": {
+        "A": "Ranking students at the end of the year",
+        "B": "Giving feedback while learning is going on",
+        "C": "Comparing schools",
+        "D": "Deciding promotion"
+      },
+      "answer": "B",
+      "explanation": "Formative assessment is part of teaching and guides the next step."
+    },
+    {
+      "id": "ctet26m-042",
+      "section": "MATH",
+      "topic": "Data Handling",
+      "kind": "content",
+      "question": "Monthly sales are: Jan 450, Feb 600, Mar 750, Apr 900, May 300. In a pie chart, by how much do the angles for April and January differ?",
+      "options": {
+        "A": "45°",
+        "B": "60°",
+        "C": "54°",
+        "D": "108°"
+      },
+      "answer": "C",
+      "explanation": "Total = 3000. Difference = (900 − 450)/3000 × 360° = 54°."
+    },
+    {
+      "id": "ctet26m-043",
+      "section": "MATH",
+      "topic": "Mensuration",
+      "kind": "content",
+      "question": "An open tank is 12 m long, 10 m wide and 3 m deep. What does it cost to plaster its floor and walls at ₹35 per m²?",
+      "options": {
+        "A": "₹8,820",
+        "B": "₹4,620",
+        "C": "₹13,020",
+        "D": "₹12,600"
+      },
+      "answer": "A",
+      "explanation": "Floor 120 m² + walls 2 × 3 × (12 + 10) = 132 m² gives 252 m². 252 × 35 = ₹8,820."
+    },
+    {
+      "id": "ctet26m-044",
+      "section": "MATH",
+      "topic": "Algebra",
+      "kind": "pedagogy",
+      "question": "Working with patterns prepares students for algebra because patterns:",
+      "options": {
+        "A": "Lead to generalisation",
+        "B": "Replace equations",
+        "C": "Use only numbers",
+        "D": "Need no thinking"
+      },
+      "answer": "A",
+      "explanation": "Describing a pattern for any term is the start of using variables."
+    },
+    {
+      "id": "ctet26m-045",
+      "section": "MATH",
+      "topic": "Compound Interest",
+      "kind": "content",
+      "question": "Rita invests ₹5,000 at 20% p.a. for 1 year, compounded half-yearly. Joy invests ₹6,000 at 10% p.a. for 2 years, compounded yearly. By how much does their interest differ?",
+      "options": {
+        "A": "₹210",
+        "B": "₹160",
+        "C": "₹200",
+        "D": "₹260"
+      },
+      "answer": "A",
+      "explanation": "Rita: 5000 × 1.1² − 5000 = ₹1,050. Joy: 6000 × 1.1² − 6000 = ₹1,260. Difference ₹210."
+    },
+    {
+      "id": "ctet26m-046",
+      "section": "MATH",
+      "topic": "Solid Shapes",
+      "kind": "content",
+      "question": "A square pyramid has x faces, y vertices and z edges. The value of 2x + 3y − z is:",
+      "options": {
+        "A": "15",
+        "B": "17",
+        "C": "18",
+        "D": "20"
+      },
+      "answer": "B",
+      "explanation": "x = 5, y = 5, z = 8, so 10 + 15 − 8 = 17."
+    },
+    {
+      "id": "ctet26m-047",
+      "section": "MATH",
+      "topic": "Nature of Mathematics",
+      "kind": "pedagogy",
+      "question": "To prove that √3 is irrational, we usually begin by assuming it is rational. This method is called:",
+      "options": {
+        "A": "Proof by example",
+        "B": "Direct proof",
+        "C": "Proof by contradiction",
+        "D": "Proof by induction"
+      },
+      "answer": "C",
+      "explanation": "We assume the opposite and reach an impossibility."
+    },
+    {
+      "id": "ctet26m-048",
+      "section": "MATH",
+      "topic": "Mensuration",
+      "kind": "content",
+      "question": "A cylinder is twice as tall as its radius and its base area is 154 cm². Its capacity is: (π = 22/7)",
+      "options": {
+        "A": "1.078 litres",
+        "B": "21.56 litres",
+        "C": "4.312 litres",
+        "D": "2.156 litres"
+      },
+      "answer": "D",
+      "explanation": "πr² = 154 gives r = 7 and h = 14. Volume = 154 × 14 = 2156 cm³ = 2.156 litres."
+    },
+    {
+      "id": "ctet26m-049",
+      "section": "MATH",
+      "topic": "Integers",
+      "kind": "pedagogy",
+      "question": "Asked to write −45, 12, −8, 0, 30 in ascending order, a student writes −8, −45, 0, 12, 30. The student most likely:",
+      "options": {
+        "A": "Has mixed up ascending and descending order",
+        "B": "Thinks −45 is greater than −8 because 45 is greater than 8",
+        "C": "Cannot order positive numbers",
+        "D": "Does not know that 0 is a number"
+      },
+      "answer": "B",
+      "explanation": "Only the negatives are misplaced, so the student is comparing their sizes and ignoring the sign."
+    },
+    {
+      "id": "ctet26m-050",
+      "section": "MATH",
+      "topic": "Number System",
+      "kind": "content",
+      "question": "Which everyday measurement is based on 60?",
+      "options": {
+        "A": "Rupees and paise",
+        "B": "Kilograms and grams",
+        "C": "Metres and centimetres",
+        "D": "Minutes and seconds"
+      },
+      "answer": "D",
+      "explanation": "Time uses the sexagesimal (base 60) system; the others use powers of ten."
+    },
+    {
+      "id": "ctet26m-051",
+      "section": "MATH",
+      "topic": "Circles",
+      "kind": "content",
+      "question": "Two circular fields have perimeters 10π m and 24π m. A third circular field has an area equal to their sum. Its radius is:",
+      "options": {
+        "A": "17 m",
+        "B": "13 m",
+        "C": "7 m",
+        "D": "12 m"
+      },
+      "answer": "B",
+      "explanation": "Radii are 5 and 12. R² = 25 + 144 = 169, so R = 13 m."
+    },
+    {
+      "id": "ctet26m-052",
+      "section": "MATH",
+      "topic": "Triangles",
+      "kind": "content",
+      "question": "Which lengths (in cm) form a right triangle?",
+      "options": {
+        "A": "8, 15, 16",
+        "B": "7, 20, 24",
+        "C": "10, 20, 25",
+        "D": "9, 40, 41"
+      },
+      "answer": "D",
+      "explanation": "9² + 40² = 81 + 1600 = 1681 = 41²."
+    },
+    {
+      "id": "ctet26m-053",
+      "section": "MATH",
+      "topic": "Square Roots",
+      "kind": "content",
+      "question": "The value of √[(75 × 8) ÷ (27 × 50)] is:",
+      "options": {
+        "A": "4/9",
+        "B": "2/3",
+        "C": "3/4",
+        "D": "3/2"
+      },
+      "answer": "B",
+      "explanation": "(600)/(1350) = 4/9, and its square root is 2/3."
+    },
+    {
+      "id": "ctet26m-054",
+      "section": "MATH",
+      "topic": "Profit and Loss",
+      "kind": "content",
+      "question": "A shopkeeper loses 10% by selling article A for ₹450 and gains 20% by selling B for ₹720. If both are sold together for ₹1,320, the gain is:",
+      "options": {
+        "A": "10%",
+        "B": "15%",
+        "C": "20%",
+        "D": "22%"
+      },
+      "answer": "C",
+      "explanation": "Cost prices are ₹500 and ₹600, total ₹1,100. Gain = 220/1100 = 20%."
+    },
+    {
+      "id": "ctet26m-055",
+      "section": "MATH",
+      "topic": "Methods of Teaching",
+      "kind": "pedagogy",
+      "question": "A teacher takes students to a market while teaching discount. The best reason is that students:",
+      "options": {
+        "A": "Get a break from mathematics",
+        "B": "Can skip the textbook exercises",
+        "C": "See how discount is used and discuss it with real sellers",
+        "D": "Must go on one trip every term"
+      },
+      "answer": "C",
+      "explanation": "A real context gives the concept meaning and invites discussion."
+    },
+    {
+      "id": "ctet26m-056",
+      "section": "MATH",
+      "topic": "Exponents",
+      "kind": "content",
+      "question": "The value of (2⁵ × 3⁴) ÷ 6³ is:",
+      "options": {
+        "A": "18",
+        "B": "6",
+        "C": "12",
+        "D": "36"
+      },
+      "answer": "C",
+      "explanation": "6³ = 2³ × 3³, so the result is 2² × 3 = 12."
+    },
+    {
+      "id": "ctet26m-057",
+      "section": "MATH",
+      "topic": "Lines and Angles",
+      "kind": "content",
+      "question": "(3x − 5)° and (2x + 10)° are supplementary. The value of (4x − 20)° is:",
+      "options": {
+        "A": "160°",
+        "B": "100°",
+        "C": "120°",
+        "D": "140°"
+      },
+      "answer": "C",
+      "explanation": "5x + 5 = 180 gives x = 35, so 4x − 20 = 120."
+    },
+    {
+      "id": "ctet26m-058",
+      "section": "MATH",
+      "topic": "Quadrilaterals",
+      "kind": "content",
+      "question": "In quadrilateral PQRS, PQ ∥ SR and PQ = SR. If ∠Q = 65°, then:",
+      "options": {
+        "A": "∠P = 115° and ∠S = 115°",
+        "B": "∠P = 115° and ∠S = 65°",
+        "C": "∠R = 65° and ∠S = 115°",
+        "D": "∠P = 65° and ∠R = 65°"
+      },
+      "answer": "B",
+      "explanation": "PQRS is a parallelogram: opposite angles are equal (∠S = ∠Q) and adjacent angles add to 180°."
+    },
+    {
+      "id": "ctet26m-059",
+      "section": "MATH",
+      "topic": "Data Handling",
+      "kind": "content",
+      "question": "The numbers 12, 18, 25, a, a + 4, 40, 45, 52 are in ascending order with median 30. Their mean is:",
+      "options": {
+        "A": "32",
+        "B": "31.5",
+        "C": "31",
+        "D": "30"
+      },
+      "answer": "B",
+      "explanation": "(2a + 4)/2 = 30 gives a = 28. The sum is 252, and 252 ÷ 8 = 31.5."
+    },
+    {
+      "id": "ctet26m-060",
+      "section": "MATH",
+      "topic": "Linear Equations",
+      "kind": "content",
+      "question": "If 4(2x + 3) − 3(x − 2) = 2x + 30, then 2x − 3 is:",
+      "options": {
+        "A": "5",
+        "B": "11",
+        "C": "4",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "5x + 18 = 2x + 30 gives x = 4, so 2x − 3 = 5."
+    },
+    {
+      "id": "ctet26m-061",
+      "section": "SCI",
+      "topic": "Acids and Bases",
+      "kind": "content",
+      "question": "What happens when red litmus and phenolphthalein are used to test soap solution?",
+      "options": {
+        "A": "Neither changes",
+        "B": "Red litmus turns blue and phenolphthalein stays colourless",
+        "C": "Red litmus turns blue and phenolphthalein turns pink",
+        "D": "Red litmus stays red and phenolphthalein turns pink"
+      },
+      "answer": "C",
+      "explanation": "Soap solution is basic: it turns red litmus blue and phenolphthalein pink."
+    },
+    {
+      "id": "ctet26m-062",
+      "section": "SCI",
+      "topic": "Metals",
+      "kind": "content",
+      "question": "Metal P displaces iron from FeSO₄ but not zinc from ZnSO₄. Q displaces copper from CuSO₄ but not iron. R cannot displace copper. S displaces zinc. The order of reactivity is:",
+      "options": {
+        "A": "R < Q < P < S",
+        "B": "S < P < Q < R",
+        "C": "R < P < Q < S",
+        "D": "Q < R < P < S"
+      },
+      "answer": "A",
+      "explanation": "R is below copper, Q lies between copper and iron, P between iron and zinc, and S is above zinc."
+    },
+    {
+      "id": "ctet26m-063",
+      "section": "SCI",
+      "topic": "Science Teaching",
+      "kind": "pedagogy",
+      "question": "Which will contribute LEAST to a science teacher's professional growth?",
+      "options": {
+        "A": "Building simple models as a hobby",
+        "B": "Visiting a science museum",
+        "C": "Meeting teachers from nearby schools",
+        "D": "Dictating the same textbook notes every year"
+      },
+      "answer": "D",
+      "explanation": "Growth comes from new experiences and exchange, not from repeating textbook content."
+    },
+    {
+      "id": "ctet26m-064",
+      "section": "SCI",
+      "topic": "Human Body",
+      "kind": "content",
+      "question": "Which pair of hormone and deficiency disease is WRONG?",
+      "options": {
+        "A": "Growth hormone – dwarfism",
+        "B": "Insulin – goitre",
+        "C": "Thyroxine – goitre",
+        "D": "Insulin – diabetes"
+      },
+      "answer": "B",
+      "explanation": "Goitre is linked to thyroxine and iodine; a lack of insulin causes diabetes."
+    },
+    {
+      "id": "ctet26m-065",
+      "section": "SCI",
+      "topic": "Separation of Substances",
+      "kind": "content",
+      "question": "Which mixture CANNOT be separated by crystallisation?",
+      "options": {
+        "A": "Alum with impurities",
+        "B": "Impure copper sulphate",
+        "C": "Sea salt with impurities",
+        "D": "Ethanol and water"
+      },
+      "answer": "D",
+      "explanation": "Crystallisation gives pure solids from a solution. Two miscible liquids need distillation."
+    },
+    {
+      "id": "ctet26m-066",
+      "section": "SCI",
+      "topic": "Process Skills",
+      "kind": "pedagogy",
+      "question": "A ball of clay sinks, but the same clay shaped like a boat floats. The teacher asks, \"Why might this be, and what could make the boat sink?\" Which skill is she building?",
+      "options": {
+        "A": "Measuring",
+        "B": "Hypothesising",
+        "C": "Recording",
+        "D": "Classifying"
+      },
+      "answer": "B",
+      "explanation": "Students are asked to suggest a possible explanation that can be tested."
+    },
+    {
+      "id": "ctet26m-067",
+      "section": "SCI",
+      "topic": "Nature of Science",
+      "kind": "pedagogy",
+      "question": "Fleming noticed that mould on a forgotten dish had killed the bacteria around it, which led to penicillin. This shows that scientific discovery can be:",
+      "options": {
+        "A": "A matter of opinion",
+        "B": "Done only by large teams",
+        "C": "Accidental but noticed by a prepared mind",
+        "D": "Reached only by fixed steps"
+      },
+      "answer": "C",
+      "explanation": "Chance observations can lead to discoveries: this is serendipity."
+    },
+    {
+      "id": "ctet26m-068",
+      "section": "SCI",
+      "topic": "Heat",
+      "kind": "content",
+      "question": "Asha's temperature is 99.5 °F and Ravi's is 38 °C. Which is correct?",
+      "options": {
+        "A": "Ravi's temperature is higher",
+        "B": "Asha's temperature is higher",
+        "C": "They are equal",
+        "D": "They cannot be compared"
+      },
+      "answer": "A",
+      "explanation": "99.5 °F = (99.5 − 32) × 5/9 = 37.5 °C, which is less than 38 °C."
+    },
+    {
+      "id": "ctet26m-069",
+      "section": "SCI",
+      "topic": "Nature of Science",
+      "kind": "pedagogy",
+      "question": "Which is NOT part of a scientific temper?",
+      "options": {
+        "A": "Asking for evidence",
+        "B": "Trying again after a failed experiment",
+        "C": "Accepting a claim because an elder made it",
+        "D": "Doubting claims of magic cures"
+      },
+      "answer": "C",
+      "explanation": "Scientific temper relies on evidence and questioning, not authority."
+    },
+    {
+      "id": "ctet26m-070",
+      "section": "SCI",
+      "topic": "Force and Motion",
+      "kind": "content",
+      "question": "S1: A particle's momentum can change even if no net work is done on it.\nS2: A net force is needed to change momentum.",
+      "options": {
+        "A": "Both are false",
+        "B": "Only S2 is true",
+        "C": "Both are true",
+        "D": "Only S1 is true"
+      },
+      "answer": "C",
+      "explanation": "In uniform circular motion a force changes the direction of momentum but does no work."
+    },
+    {
+      "id": "ctet26m-071",
+      "section": "SCI",
+      "topic": "Science Teaching",
+      "kind": "pedagogy",
+      "question": "Which task is LEAST useful for showing how science and society are related?",
+      "options": {
+        "A": "Memorising the definitions of SI units",
+        "B": "Debating the use of nuclear energy",
+        "C": "A poster on vaccines and public health",
+        "D": "Surveying plastic waste in the neighbourhood"
+      },
+      "answer": "A",
+      "explanation": "Learning definitions by heart does not connect science with people's lives."
+    },
+    {
+      "id": "ctet26m-072",
+      "section": "SCI",
+      "topic": "Electricity",
+      "kind": "content",
+      "question": "Four wires of the same metal are connected one at a time to the same cell. Which gives the LEAST heat per second?",
+      "options": {
+        "A": "5 cm long, 4 mm² in cross-section",
+        "B": "10 cm long, 4 mm² in cross-section",
+        "C": "20 cm long, 2 mm² in cross-section",
+        "D": "10 cm long, 2 mm² in cross-section"
+      },
+      "answer": "C",
+      "explanation": "At a fixed voltage, heat per second = V²/R. The longest, thinnest wire has the highest resistance, so it gives the least."
+    },
+    {
+      "id": "ctet26m-073",
+      "section": "SCI",
+      "topic": "Human Body",
+      "kind": "content",
+      "question": "Assertion: Digestion of food is completed in the small intestine.\nReason: Villi give the small intestine a large surface for absorbing food.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "B",
+      "explanation": "Both are true, but villi help absorption; digestion is completed by enzymes and bile."
+    },
+    {
+      "id": "ctet26m-074",
+      "section": "SCI",
+      "topic": "Nature of Science",
+      "kind": "pedagogy",
+      "question": "Calling a scientist \"open-minded\" means that he or she:",
+      "options": {
+        "A": "Shares data with the press",
+        "B": "Never repeats an experiment",
+        "C": "Agrees with everyone",
+        "D": "Is ready to consider ideas that challenge their own"
+      },
+      "answer": "D",
+      "explanation": "Open-mindedness is willingness to weigh evidence against one's own view."
+    },
+    {
+      "id": "ctet26m-075",
+      "section": "SCI",
+      "topic": "Animals",
+      "kind": "content",
+      "question": "Which animal and mode of feeding do NOT match?",
+      "options": {
+        "A": "Mosquito – biting and chewing",
+        "B": "Hummingbird – sucking",
+        "C": "Cockroach – biting and chewing",
+        "D": "Housefly – sponging"
+      },
+      "answer": "A",
+      "explanation": "A mosquito feeds by piercing and sucking."
+    },
+    {
+      "id": "ctet26m-076",
+      "section": "SCI",
+      "topic": "Chemistry in Daily Life",
+      "kind": "content",
+      "question": "Which name and formula do NOT match?",
+      "options": {
+        "A": "Plaster of Paris – CaSO₄·½H₂O",
+        "B": "Bleaching powder – CaOCl₂",
+        "C": "Quicklime – CaO",
+        "D": "Washing soda – NaHCO₃"
+      },
+      "answer": "D",
+      "explanation": "NaHCO₃ is baking soda; washing soda is Na₂CO₃·10H₂O."
+    },
+    {
+      "id": "ctet26m-077",
+      "section": "SCI",
+      "topic": "Science Teaching",
+      "kind": "pedagogy",
+      "question": "A teacher heats a can with a little water, seals it and cools it. The can crumples. She says nothing and waits. Her main aim is to:",
+      "options": {
+        "A": "Save time in the lesson",
+        "B": "Prove that experiments are dangerous",
+        "C": "Test their memory of the textbook",
+        "D": "Get students to ask questions and build explanations"
+      },
+      "answer": "D",
+      "explanation": "A surprising event prompts students to question and explain what they saw."
+    },
+    {
+      "id": "ctet26m-078",
+      "section": "SCI",
+      "topic": "Microorganisms",
+      "kind": "content",
+      "question": "Assertion: Warm sugar water is added to yeast when making bread dough.\nReason: Yeast feeds on sugar and gives out carbon dioxide, which makes the dough rise.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "A",
+      "explanation": "The sugar is food for yeast, and the gas it produces puffs up the dough."
+    },
+    {
+      "id": "ctet26m-079",
+      "section": "SCI",
+      "topic": "Nature of Science",
+      "kind": "pedagogy",
+      "question": "People once held that the Sun went round the Earth; observations later overturned this. It shows that scientific knowledge is:",
+      "options": {
+        "A": "Based on majority belief",
+        "B": "Unrelated to observation",
+        "C": "Fixed once accepted",
+        "D": "Open to change with new evidence"
+      },
+      "answer": "D",
+      "explanation": "Science is tentative: ideas are revised when evidence demands it."
+    },
+    {
+      "id": "ctet26m-080",
+      "section": "SCI",
+      "topic": "Science Teaching",
+      "kind": "pedagogy",
+      "question": "A student believes heavier things always fall faster. What would best challenge this idea?",
+      "options": {
+        "A": "Show a photograph of Galileo",
+        "B": "Drop a flat sheet of paper and an identical sheet crumpled into a ball",
+        "C": "Tell the student the idea is wrong",
+        "D": "Ask the student to copy the law from the book"
+      },
+      "answer": "B",
+      "explanation": "The two sheets weigh the same but fall differently, so weight cannot be the reason; air resistance is."
+    },
+    {
+      "id": "ctet26m-081",
+      "section": "SCI",
+      "topic": "Reproduction",
+      "kind": "content",
+      "question": "Bread mould, moss and fern can all reproduce by:",
+      "options": {
+        "A": "Layering",
+        "B": "Spores",
+        "C": "Budding",
+        "D": "Seeds"
+      },
+      "answer": "B",
+      "explanation": "All three form spores that spread and grow into new individuals."
+    },
+    {
+      "id": "ctet26m-082",
+      "section": "SCI",
+      "topic": "Metals",
+      "kind": "content",
+      "question": "Which metal does not react with cold or hot water but reacts with steam?",
+      "options": {
+        "A": "Sodium",
+        "B": "Iron",
+        "C": "Copper",
+        "D": "Magnesium"
+      },
+      "answer": "B",
+      "explanation": "Sodium reacts with cold water, magnesium with hot water, and copper not even with steam."
+    },
+    {
+      "id": "ctet26m-083",
+      "section": "SCI",
+      "topic": "Microorganisms",
+      "kind": "content",
+      "question": "Which pair is matched correctly?",
+      "options": {
+        "A": "Virus – cholera",
+        "B": "Fungus – dengue",
+        "C": "Protozoan – malaria",
+        "D": "Bacterium – AIDS"
+      },
+      "answer": "C",
+      "explanation": "Malaria is caused by Plasmodium, a protozoan. Cholera is bacterial; AIDS and dengue are viral."
+    },
+    {
+      "id": "ctet26m-084",
+      "section": "SCI",
+      "topic": "Waste Water",
+      "kind": "content",
+      "question": "Why is treated waste water often chlorinated before it is released?",
+      "options": {
+        "A": "To kill harmful microbes",
+        "B": "To remove nitrates and phosphates",
+        "C": "To skim off grease",
+        "D": "To remove sand and grit"
+      },
+      "answer": "A",
+      "explanation": "Chlorine disinfects the water; grit and grease are removed physically in earlier steps."
+    },
+    {
+      "id": "ctet26m-085",
+      "section": "SCI",
+      "topic": "Science Teaching",
+      "kind": "pedagogy",
+      "question": "Assertion: Science textbooks should include stories of scientists' lives.\nReason: Such stories show that all scientists follow one fixed method.",
+      "options": {
+        "A": "Both are true, and the reason explains the assertion",
+        "B": "Both are true, but the reason does not explain the assertion",
+        "C": "The assertion is true, but the reason is false",
+        "D": "Both are false"
+      },
+      "answer": "C",
+      "explanation": "The stories humanise science, but they show varied paths; there is no single universal method."
+    },
+    {
+      "id": "ctet26m-086",
+      "section": "SCI",
+      "topic": "Winds and Storms",
+      "kind": "content",
+      "question": "How does a cyclone begin to form over a warm sea?",
+      "options": {
+        "A": "Cool air sinks, leaving low pressure below",
+        "B": "Warm moist air rises, leaving low pressure below",
+        "C": "Cool air rises, leaving high pressure below",
+        "D": "Warm air sinks, leaving low pressure above"
+      },
+      "answer": "B",
+      "explanation": "Warm moist air rises and leaves a low-pressure area, into which more air rushes."
+    },
+    {
+      "id": "ctet26m-087",
+      "section": "SCI",
+      "topic": "Metals",
+      "kind": "content",
+      "question": "How does galvanising protect an iron gate?",
+      "options": {
+        "A": "It turns the iron into steel",
+        "B": "It removes oxygen from the air",
+        "C": "It adds carbon to the iron",
+        "D": "A zinc coating keeps air and moisture from the iron"
+      },
+      "answer": "D",
+      "explanation": "Rusting needs air and water; the zinc layer shuts them out."
+    },
+    {
+      "id": "ctet26m-088",
+      "section": "SCI",
+      "topic": "Light",
+      "kind": "content",
+      "question": "When light passes from air into glass, which quantity stays the same?",
+      "options": {
+        "A": "Frequency",
+        "B": "Both speed and wavelength",
+        "C": "Wavelength",
+        "D": "Speed"
+      },
+      "answer": "A",
+      "explanation": "Frequency is set by the source. Speed and wavelength both fall in glass."
+    },
+    {
+      "id": "ctet26m-089",
+      "section": "SCI",
+      "topic": "Soil",
+      "kind": "content",
+      "question": "Through which soil does water percolate fastest?",
+      "options": {
+        "A": "Loamy soil",
+        "B": "Clayey soil",
+        "C": "All equally",
+        "D": "Sandy soil"
+      },
+      "answer": "D",
+      "explanation": "Sand has large particles with wide gaps, so water passes through quickly."
+    },
+    {
+      "id": "ctet26m-090",
+      "section": "SCI",
+      "topic": "Heat",
+      "kind": "content",
+      "question": "In a box-type solar cooker, the glass sheet mainly:",
+      "options": {
+        "A": "Traps heat inside the box",
+        "B": "Reflects sunlight away",
+        "C": "Absorbs all the sunlight",
+        "D": "Cools the food"
+      },
+      "answer": "A",
+      "explanation": "Glass lets sunlight in but holds back the heat radiation, as in a greenhouse."
+    },
+    {
+      "id": "ctet26m-091",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "question": "What kind of clause is \"which hang above water\" in this sentence?\n\"The nests, which hang above water, are safe from snakes.\"",
+      "options": {
+        "A": "Principal clause",
+        "B": "Adjective clause",
+        "C": "Noun clause",
+        "D": "Adverb clause of place"
+      },
+      "answer": "B",
+      "explanation": "The clause describes the noun \"nests\", so it is an adjective (relative) clause.",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-092",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "question": "Why do weaver birds often choose branches above water?",
+      "options": {
+        "A": "The birds drink while building",
+        "B": "Grass grows faster there",
+        "C": "Enemies find it hard to reach the nests",
+        "D": "Females like to swim"
+      },
+      "answer": "C",
+      "explanation": "The passage says snakes and crows find such nests hard to reach.",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-093",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "question": "What does the male do when the nest is half built?",
+      "options": {
+        "A": "He guards it from crows",
+        "B": "He lays eggs in it",
+        "C": "He lines it with soft material",
+        "D": "He invites females to look at it"
+      },
+      "answer": "D",
+      "explanation": "He stops and flutters his wings to invite females.",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-094",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "question": "What may a male do if no female accepts his nest?",
+      "options": {
+        "A": "Wait for the next monsoon",
+        "B": "Leave it and start again",
+        "C": "Finish the tunnel alone",
+        "D": "Join another male's nest"
+      },
+      "answer": "B",
+      "explanation": "The passage says he may abandon the nest and begin another.",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-095",
+      "section": "ENG",
+      "topic": "Grammar",
+      "kind": "content",
+      "question": "What kind of clause is \"When the monsoon begins\" in this sentence?\n\"When the monsoon begins, the male gathers strips of grass.\"",
+      "options": {
+        "A": "Noun clause",
+        "B": "Adverb clause of time",
+        "C": "Adverb clause of purpose",
+        "D": "Adjective clause"
+      },
+      "answer": "B",
+      "explanation": "The clause tells when the action happens.",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-096",
+      "section": "ENG",
+      "topic": "Vocabulary",
+      "kind": "content",
+      "question": "Which word is closest in meaning to \"inspect\"?",
+      "options": {
+        "A": "Examine",
+        "B": "Reject",
+        "C": "Decorate",
+        "D": "Repair"
+      },
+      "answer": "A",
+      "explanation": "To inspect is to look at something carefully.",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-097",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "question": "What helps young males build better nests?",
+      "options": {
+        "A": "Larger beaks",
+        "B": "Help from females",
+        "C": "Practice",
+        "D": "Calmer weather"
+      },
+      "answer": "C",
+      "explanation": "The last sentence says they improve with practice.",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-098",
+      "section": "ENG",
+      "topic": "Vocabulary",
+      "kind": "content",
+      "question": "Which word is most nearly opposite in meaning to \"abandon\"?",
+      "options": {
+        "A": "Break",
+        "B": "Leave",
+        "C": "Keep",
+        "D": "Desert"
+      },
+      "answer": "C",
+      "explanation": "To abandon is to give up or leave; to keep is the opposite.",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-099",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "question": "(i) The male completes the nest before any female sees it.\n(ii) The female lines the inner chamber.",
+      "options": {
+        "A": "Both are correct",
+        "B": "Both are wrong",
+        "C": "Only (i) is correct",
+        "D": "Only (ii) is correct"
+      },
+      "answer": "D",
+      "explanation": "He shows it half built, so (i) is wrong; the passage states (ii).",
+      "passageId": "eng-p1"
+    },
+    {
+      "id": "ctet26m-100",
+      "section": "ENG",
+      "topic": "Poetry",
+      "kind": "content",
+      "question": "\"Its hundred arms reach down to ground.\" Which figure of speech is this?",
+      "options": {
+        "A": "Simile",
+        "B": "Alliteration",
+        "C": "Oxymoron",
+        "D": "Personification"
+      },
+      "answer": "D",
+      "explanation": "The tree is given arms, a human feature.",
+      "passageId": "eng-p2"
+    },
+    {
+      "id": "ctet26m-101",
+      "section": "ENG",
+      "topic": "Poetry",
+      "kind": "content",
+      "question": "Which of these is NOT mentioned in the poem?",
+      "options": {
+        "A": "Boys with kites",
+        "B": "A squirrel",
+        "C": "A grazing cow",
+        "D": "Parrots"
+      },
+      "answer": "C",
+      "explanation": "The poem names a squirrel, parrots, old men and boys, but no cow.",
+      "passageId": "eng-p2"
+    },
+    {
+      "id": "ctet26m-102",
+      "section": "ENG",
+      "topic": "Poetry",
+      "kind": "content",
+      "question": "\"Keeps no score\" suggests that the banyan:",
+      "options": {
+        "A": "Cannot count its leaves",
+        "B": "Loses every game",
+        "C": "Forgets the people",
+        "D": "Gives without counting"
+      },
+      "answer": "D",
+      "explanation": "The tree shelters others and does not keep account of what it gives.",
+      "passageId": "eng-p2"
+    },
+    {
+      "id": "ctet26m-103",
+      "section": "ENG",
+      "topic": "Poetry",
+      "kind": "content",
+      "question": "\"A squirrel stitches branch to bough\" means that the squirrel:",
+      "options": {
+        "A": "Sews leaves together",
+        "B": "Sleeps on a branch",
+        "C": "Breaks small twigs",
+        "D": "Runs to and fro between branches"
+      },
+      "answer": "D",
+      "explanation": "Its quick movement back and forth is compared to a needle stitching.",
+      "passageId": "eng-p2"
+    },
+    {
+      "id": "ctet26m-104",
+      "section": "ENG",
+      "topic": "Poetry",
+      "kind": "content",
+      "question": "The rhyme scheme of the first four lines is:",
+      "options": {
+        "A": "ABBA",
+        "B": "ABAB",
+        "C": "ABCB",
+        "D": "AABB"
+      },
+      "answer": "D",
+      "explanation": "lane/rain and ground/sound rhyme in pairs.",
+      "passageId": "eng-p2"
+    },
+    {
+      "id": "ctet26m-105",
+      "section": "ENG",
+      "topic": "Poetry",
+      "kind": "content",
+      "question": "The main idea of the poem is:",
+      "options": {
+        "A": "The loneliness of old age",
+        "B": "Quiet generosity",
+        "C": "The danger of storms",
+        "D": "The skill of animals"
+      },
+      "answer": "B",
+      "explanation": "The tree asks for nothing and simply shelters others.",
+      "passageId": "eng-p2"
+    },
+    {
+      "id": "ctet26m-106",
+      "section": "ENG",
+      "topic": "Writing",
+      "kind": "pedagogy",
+      "question": "Which of these is personal rather than institutional writing?",
+      "options": {
+        "A": "A notice",
+        "B": "A business letter",
+        "C": "A curriculum vitae",
+        "D": "A diary entry"
+      },
+      "answer": "D",
+      "explanation": "A diary is written for oneself; the others serve formal purposes."
+    },
+    {
+      "id": "ctet26m-107",
+      "section": "ENG",
+      "topic": "Language Acquisition",
+      "kind": "pedagogy",
+      "question": "The innateness hypothesis says that children:",
+      "options": {
+        "A": "Learn language only by drilling",
+        "B": "Begin with no mental ability for language",
+        "C": "Are born with a capacity for language",
+        "D": "Learn only by being rewarded"
+      },
+      "answer": "C",
+      "explanation": "Chomsky argued that humans have an inborn language faculty."
+    },
+    {
+      "id": "ctet26m-108",
+      "section": "ENG",
+      "topic": "Teaching Approaches",
+      "kind": "pedagogy",
+      "question": "A lesson uses a text on water conservation so that learners take in new information through English. This is:",
+      "options": {
+        "A": "Grammar translation",
+        "B": "Form-oriented input",
+        "C": "Content-oriented input",
+        "D": "A pronunciation drill"
+      },
+      "answer": "C",
+      "explanation": "Content-oriented input focuses on information; form-oriented input focuses on grammar, sounds and words."
+    },
+    {
+      "id": "ctet26m-109",
+      "section": "ENG",
+      "topic": "Teaching Approaches",
+      "kind": "pedagogy",
+      "question": "An approach that treats words and chunks such as \"by the way\" as the base of language learning is the:",
+      "options": {
+        "A": "Grammar-translation method",
+        "B": "Lexical approach",
+        "C": "Silent way",
+        "D": "Structural approach"
+      },
+      "answer": "B",
+      "explanation": "The lexical approach puts words and word chunks before grammar rules."
+    },
+    {
+      "id": "ctet26m-110",
+      "section": "ENG",
+      "topic": "Multilingualism",
+      "kind": "pedagogy",
+      "question": "In a multilingual classroom, students' home languages should be:",
+      "options": {
+        "A": "Replaced as early as possible",
+        "B": "Banned during English lessons",
+        "C": "Used as a resource for learning",
+        "D": "Used only at home"
+      },
+      "answer": "C",
+      "explanation": "Multilingual education builds on the languages children already know."
+    },
+    {
+      "id": "ctet26m-111",
+      "section": "ENG",
+      "topic": "Reading Skills",
+      "kind": "pedagogy",
+      "question": "Ravi runs his eyes over a timetable to find when one train leaves. He is:",
+      "options": {
+        "A": "Skimming",
+        "B": "Reading for pleasure",
+        "C": "Reading intensively",
+        "D": "Scanning"
+      },
+      "answer": "D",
+      "explanation": "Scanning looks for a specific detail; skimming gets the general idea."
+    },
+    {
+      "id": "ctet26m-112",
+      "section": "ENG",
+      "topic": "Assessment",
+      "kind": "pedagogy",
+      "question": "A benefit of school-based assessment is that it:",
+      "options": {
+        "A": "Keeps learners out of planning",
+        "B": "Gives teachers and learners more autonomy",
+        "C": "Depends on one final test",
+        "D": "Removes feedback"
+      },
+      "answer": "B",
+      "explanation": "Schools can plan their own assessment and involve learners in it."
+    },
+    {
+      "id": "ctet26m-113",
+      "section": "ENG",
+      "topic": "Teaching Approaches",
+      "kind": "pedagogy",
+      "question": "Learning through real-world cases, rather than a fixed sequence of instruction, reflects:",
+      "options": {
+        "A": "Structuralism",
+        "B": "Audiolingualism",
+        "C": "Constructivism",
+        "D": "Behaviourism"
+      },
+      "answer": "C",
+      "explanation": "Constructivism sees learners building meaning from real contexts."
+    },
+    {
+      "id": "ctet26m-114",
+      "section": "ENG",
+      "topic": "Language Skills",
+      "kind": "pedagogy",
+      "question": "A teacher helps learners use English for greetings, requests and everyday talk. She is developing:",
+      "options": {
+        "A": "Phonetic transcription",
+        "B": "Basic interpersonal communication skills",
+        "C": "Literary criticism",
+        "D": "Cognitive academic language proficiency"
+      },
+      "answer": "B",
+      "explanation": "BICS is everyday social language; CALP is the language of academic study."
+    },
+    {
+      "id": "ctet26m-115",
+      "section": "ENG",
+      "topic": "Listening",
+      "kind": "pedagogy",
+      "question": "Two learners hold different halves of a text and read them out to each other until both have written it all. This is:",
+      "options": {
+        "A": "Mutual dictation",
+        "B": "Transcreation",
+        "C": "Spelling drill",
+        "D": "Choral reading"
+      },
+      "answer": "A",
+      "explanation": "Each partner dictates and writes in turn."
+    },
+    {
+      "id": "ctet26m-116",
+      "section": "ENG",
+      "topic": "Vocabulary",
+      "kind": "pedagogy",
+      "question": "Words a learner understands on hearing or reading, but does not yet use, form the:",
+      "options": {
+        "A": "Productive vocabulary",
+        "B": "Receptive vocabulary",
+        "C": "Technical vocabulary",
+        "D": "Active vocabulary"
+      },
+      "answer": "B",
+      "explanation": "Receptive words are recognised; productive words are used in speech and writing."
+    },
+    {
+      "id": "ctet26m-117",
+      "section": "ENG",
+      "topic": "Grammar",
+      "kind": "pedagogy",
+      "question": "A learner can use the past perfect correctly while telling a story. This shows:",
+      "options": {
+        "A": "Rote knowledge",
+        "B": "Declarative knowledge",
+        "C": "Procedural knowledge",
+        "D": "Only knowledge of rules"
+      },
+      "answer": "C",
+      "explanation": "Procedural knowledge is knowing how to use a form; declarative is knowing about it."
+    },
+    {
+      "id": "ctet26m-118",
+      "section": "ENG",
+      "topic": "Assessment",
+      "kind": "pedagogy",
+      "question": "Each month a teacher studies the common mistakes in students' writing and discusses them without naming anyone. This is:",
+      "options": {
+        "A": "Dictation",
+        "B": "Ranking",
+        "C": "Summative testing",
+        "D": "Error analysis"
+      },
+      "answer": "D",
+      "explanation": "Collecting and reflecting on error patterns helps learners notice and fix them."
+    },
+    {
+      "id": "ctet26m-119",
+      "section": "ENG",
+      "topic": "Literature",
+      "kind": "pedagogy",
+      "question": "Which aim of teaching poetry is LEAST appropriate?",
+      "options": {
+        "A": "Using it only to teach grammar rules",
+        "B": "Exploring meaning",
+        "C": "Exercising imagination",
+        "D": "Enjoying sound and rhythm"
+      },
+      "answer": "A",
+      "explanation": "Poetry is for pleasure, imagination and language play, not mainly grammar."
+    },
+    {
+      "id": "ctet26m-120",
+      "section": "ENG",
+      "topic": "Assessment",
+      "kind": "pedagogy",
+      "question": "Which is assessment FOR learning?",
+      "options": {
+        "A": "Checking progress during lessons to improve teaching",
+        "B": "A final exam for promotion",
+        "C": "A term-end mark list",
+        "D": "A state survey of schools"
+      },
+      "answer": "A",
+      "explanation": "It takes place during learning and is used to improve it."
+    },
+    {
+      "id": "ctet26m-121",
+      "section": "HIN",
+      "topic": "गद्यांश",
+      "kind": "content",
+      "question": "शुरू में पुस्तकालय में लोग क्यों नहीं आते थे?",
+      "options": {
+        "A": "पुस्तकालय बहुत दूर था",
+        "B": "किताबें तालों में बंद रहती थीं",
+        "C": "किताबें बहुत महँगी थीं",
+        "D": "गाँव में कोई पढ़ना नहीं जानता था"
+      },
+      "answer": "B",
+      "explanation": "गद्यांश के अनुसार किताबें अलमारियों में बंद रहती थीं और उन पर धूल जमती थी।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-122",
+      "section": "HIN",
+      "topic": "गद्यांश",
+      "kind": "content",
+      "question": "\"फटी हुई किताब कम-से-कम पढ़ी तो गई होगी\" – इस कथन का आशय है:",
+      "options": {
+        "A": "फटी किताबें सस्ती मिलती हैं",
+        "B": "बच्चों को किताबें नहीं देनी चाहिए",
+        "C": "किताबें फाड़ देनी चाहिए",
+        "D": "किताब का पढ़ा जाना उसके सँभालकर रखे रहने से बेहतर है"
+      },
+      "answer": "D",
+      "explanation": "मीनाक्षी के लिए किताब का उपयोग उसकी सुरक्षा से अधिक महत्वपूर्ण है।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-123",
+      "section": "HIN",
+      "topic": "गद्यांश",
+      "kind": "content",
+      "question": "बच्चों की संख्या तीन से तीस कैसे हुई?",
+      "options": {
+        "A": "इनाम बाँटने से",
+        "B": "रोज़ शाम कहानी पढ़कर सुनाने से",
+        "C": "परीक्षा लेने से",
+        "D": "नई इमारत बनने से"
+      },
+      "answer": "B",
+      "explanation": "मीनाक्षी ने हर शाम एक कहानी ज़ोर से पढ़नी शुरू की, जिससे बच्चे जुड़ते गए।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-124",
+      "section": "HIN",
+      "topic": "गद्यांश",
+      "kind": "content",
+      "question": "पुस्तकालय की सबसे अधिक पढ़ी जाने वाली किताब किसने तैयार की?",
+      "options": {
+        "A": "शहर के एक लेखक ने",
+        "B": "बच्चों ने, बुज़ुर्गों के क़िस्से लिखकर",
+        "C": "सरकार ने",
+        "D": "मीनाक्षी ने अकेले"
+      },
+      "answer": "B",
+      "explanation": "बच्चों ने बुज़ुर्गों के क़िस्से लिखे और हाथ से सिलकर किताब बनाई।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-125",
+      "section": "HIN",
+      "topic": "शब्द-ज्ञान",
+      "kind": "content",
+      "question": "\"अपनापन\" का विलोम शब्द है:",
+      "options": {
+        "A": "अकेलापन",
+        "B": "बचपन",
+        "C": "परायापन",
+        "D": "लड़कपन"
+      },
+      "answer": "C",
+      "explanation": "अपना का विपरीत पराया है, इसलिए अपनापन का विलोम परायापन है।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-126",
+      "section": "HIN",
+      "topic": "शब्द-ज्ञान",
+      "kind": "content",
+      "question": "\"लोगों ने टोका\" में \"टोका\" का अर्थ है:",
+      "options": {
+        "A": "आपत्ति जताई",
+        "B": "प्रशंसा की",
+        "C": "बुलाया",
+        "D": "सहायता की"
+      },
+      "answer": "A",
+      "explanation": "टोकना का अर्थ है बीच में रोककर आपत्ति करना।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-127",
+      "section": "HIN",
+      "topic": "व्याकरण",
+      "kind": "content",
+      "question": "\"पुस्तकालय\" शब्द में कौन-सी संधि है?",
+      "options": {
+        "A": "दीर्घ संधि",
+        "B": "वृद्धि संधि",
+        "C": "यण संधि",
+        "D": "गुण संधि"
+      },
+      "answer": "A",
+      "explanation": "पुस्तक + आलय: अ + आ = आ, यह दीर्घ संधि है।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-128",
+      "section": "HIN",
+      "topic": "व्याकरण",
+      "kind": "content",
+      "question": "\"बच्चों ने हाथ से किताब सिली\" – इस वाक्य में \"हाथ से\" कौन-सा कारक है?",
+      "options": {
+        "A": "करण कारक",
+        "B": "कर्म कारक",
+        "C": "अपादान कारक",
+        "D": "अधिकरण कारक"
+      },
+      "answer": "A",
+      "explanation": "जिस साधन से काम हो, वह करण कारक है। यहाँ हाथ साधन है।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-129",
+      "section": "HIN",
+      "topic": "गद्यांश",
+      "kind": "content",
+      "question": "गद्यांश का सबसे उपयुक्त शीर्षक है:",
+      "options": {
+        "A": "धूल भरी अलमारी",
+        "B": "अपनेपन से बनते पाठक",
+        "C": "गाँव के बुज़ुर्ग",
+        "D": "फटी किताबें"
+      },
+      "answer": "B",
+      "explanation": "पूरे गद्यांश का केंद्रीय भाव है कि पाठक अपनेपन से बनते हैं।",
+      "passageId": "hin-p1"
+    },
+    {
+      "id": "ctet26m-130",
+      "section": "HIN",
+      "topic": "काव्यांश",
+      "kind": "content",
+      "question": "\"धूप ने नाम पुकारा\" में कौन-सा अलंकार है?",
+      "options": {
+        "A": "श्लेष",
+        "B": "उपमा",
+        "C": "मानवीकरण",
+        "D": "यमक"
+      },
+      "answer": "C",
+      "explanation": "धूप को मनुष्य की तरह पुकारते हुए दिखाया गया है, इसलिए मानवीकरण है।",
+      "passageId": "hin-p2"
+    },
+    {
+      "id": "ctet26m-131",
+      "section": "HIN",
+      "topic": "काव्यांश",
+      "kind": "content",
+      "question": "\"भीतर ही तेरा सवेरा है\" – मिट्टी बीज को क्या समझाती है?",
+      "options": {
+        "A": "बीज को सो जाना चाहिए",
+        "B": "आशा और शक्ति अपने भीतर ही होती है",
+        "C": "मिट्टी में सूरज छिपा है",
+        "D": "रात जल्दी समाप्त होगी"
+      },
+      "answer": "B",
+      "explanation": "मिट्टी बीज को धैर्य रखने और अपनी भीतरी शक्ति पर भरोसा करने को कहती है।",
+      "passageId": "hin-p2"
+    },
+    {
+      "id": "ctet26m-132",
+      "section": "HIN",
+      "topic": "काव्यांश",
+      "kind": "content",
+      "question": "\"एक हरी-सी अँगड़ाई\" से कवि का संकेत किसकी ओर है?",
+      "options": {
+        "A": "घास काटने की ओर",
+        "B": "अंकुर के फूटने की ओर",
+        "C": "पत्तों के झड़ने की ओर",
+        "D": "किसान के जागने की ओर"
+      },
+      "answer": "B",
+      "explanation": "बीज से निकलता हरा अंकुर मिट्टी के ढेलों को हटाकर बाहर आता है।",
+      "passageId": "hin-p2"
+    },
+    {
+      "id": "ctet26m-133",
+      "section": "HIN",
+      "topic": "काव्यांश",
+      "kind": "content",
+      "question": "कविता के अनुसार कौन वृक्ष बन पाता है?",
+      "options": {
+        "A": "जो सबसे पहले बोया जाता है",
+        "B": "जो मिट्टी से दूर रहता है",
+        "C": "जिसे सबसे अधिक धूप मिलती है",
+        "D": "जो दबाव में भी नहीं टूटता"
+      },
+      "answer": "D",
+      "explanation": "कविता कहती है कि जो दबकर भी टूट न जाए, वही वृक्ष बन पाता है।",
+      "passageId": "hin-p2"
+    },
+    {
+      "id": "ctet26m-134",
+      "section": "HIN",
+      "topic": "काव्यांश",
+      "kind": "content",
+      "question": "\"झुककर फल देने वाला\" किस गुण का प्रतीक है?",
+      "options": {
+        "A": "कमज़ोरी",
+        "B": "विनम्रता",
+        "C": "आलस्य",
+        "D": "भय"
+      },
+      "answer": "B",
+      "explanation": "फलों से लदा पेड़ झुकता है; यह विनम्रता और उदारता का प्रतीक है।",
+      "passageId": "hin-p2"
+    },
+    {
+      "id": "ctet26m-135",
+      "section": "HIN",
+      "topic": "व्याकरण",
+      "kind": "content",
+      "question": "\"गहरा अँधेरा\" में \"गहरा\" शब्द है:",
+      "options": {
+        "A": "सर्वनाम",
+        "B": "विशेषण",
+        "C": "संज्ञा",
+        "D": "क्रिया"
+      },
+      "answer": "B",
+      "explanation": "\"गहरा\" संज्ञा \"अँधेरा\" की विशेषता बताता है, इसलिए विशेषण है।",
+      "passageId": "hin-p2"
+    },
+    {
+      "id": "ctet26m-136",
+      "section": "HIN",
+      "topic": "भाषा शिक्षण",
+      "kind": "pedagogy",
+      "question": "कक्षा में बच्चे की मातृभाषा को कैसे देखना चाहिए?",
+      "options": {
+        "A": "समय की बर्बादी के रूप में",
+        "B": "सीखने के संसाधन के रूप में",
+        "C": "बाधा के रूप में",
+        "D": "त्रुटि के रूप में"
+      },
+      "answer": "B",
+      "explanation": "मातृभाषा बच्चे के पूर्व ज्ञान का आधार है और नई भाषा सीखने में मदद करती है।"
+    },
+    {
+      "id": "ctet26m-137",
+      "section": "HIN",
+      "topic": "भाषा अर्जन",
+      "kind": "pedagogy",
+      "question": "भाषा अर्जन की प्रक्रिया मुख्यतः होती है:",
+      "options": {
+        "A": "परीक्षा की तैयारी से",
+        "B": "नियम रटने से",
+        "C": "स्वाभाविक परिवेश में, सहज रूप से",
+        "D": "केवल लेखन अभ्यास से"
+      },
+      "answer": "C",
+      "explanation": "अर्जन सहज और अनौपचारिक होता है, जबकि अधिगम सचेत प्रयास से होता है।"
+    },
+    {
+      "id": "ctet26m-138",
+      "section": "HIN",
+      "topic": "आकलन",
+      "kind": "pedagogy",
+      "question": "लिखते समय बच्चों की त्रुटियाँ शिक्षक के लिए क्या हैं?",
+      "options": {
+        "A": "दंड का कारण",
+        "B": "अनदेखा करने योग्य बात",
+        "C": "सीखने की प्रक्रिया समझने का साधन",
+        "D": "बुद्धि की कमी का प्रमाण"
+      },
+      "answer": "C",
+      "explanation": "त्रुटियाँ बताती हैं कि बच्चा कैसे सोच रहा है और उसे कहाँ मदद चाहिए।"
+    },
+    {
+      "id": "ctet26m-139",
+      "section": "HIN",
+      "topic": "पठन",
+      "kind": "pedagogy",
+      "question": "पढ़ने का वास्तविक उद्देश्य है:",
+      "options": {
+        "A": "अर्थ का निर्माण करना",
+        "B": "पाठ को कंठस्थ करना",
+        "C": "शब्दों का शुद्ध उच्चारण मात्र",
+        "D": "तेज़ गति से पढ़ना"
+      },
+      "answer": "A",
+      "explanation": "पढ़ना समझने की प्रक्रिया है, जिसमें पाठक पाठ से अर्थ गढ़ता है।"
+    },
+    {
+      "id": "ctet26m-140",
+      "section": "HIN",
+      "topic": "भाषा अर्जन",
+      "kind": "pedagogy",
+      "question": "बच्चों में भाषा सीखने की जन्मजात क्षमता होती है। यह विचार किसका है?",
+      "options": {
+        "A": "ई. एल. थॉर्नडाइक",
+        "B": "बी. एफ. स्किनर",
+        "C": "नोम चॉम्स्की",
+        "D": "जीन पियाजे"
+      },
+      "answer": "C",
+      "explanation": "चॉम्स्की के अनुसार मनुष्य भाषा अर्जन की क्षमता के साथ जन्म लेता है।"
+    },
+    {
+      "id": "ctet26m-141",
+      "section": "HIN",
+      "topic": "पठन",
+      "kind": "pedagogy",
+      "question": "समाचार-पत्र के लेख का मुख्य भाव जानने के लिए उस पर जल्दी से नज़र डालना कहलाता है:",
+      "options": {
+        "A": "सरसरी पठन",
+        "B": "अनुकरण वाचन",
+        "C": "गहन पठन",
+        "D": "सस्वर वाचन"
+      },
+      "answer": "A",
+      "explanation": "सरसरी पठन (skimming) में पाठक केवल मुख्य विचार पकड़ता है।"
+    },
+    {
+      "id": "ctet26m-142",
+      "section": "HIN",
+      "topic": "भाषा कौशल",
+      "kind": "pedagogy",
+      "question": "ग्रहणात्मक भाषा कौशल कौन-से हैं?",
+      "options": {
+        "A": "पढ़ना और लिखना",
+        "B": "बोलना और लिखना",
+        "C": "सुनना और पढ़ना",
+        "D": "सुनना और बोलना"
+      },
+      "answer": "C",
+      "explanation": "सुनने और पढ़ने में हम भाषा ग्रहण करते हैं; बोलना और लिखना अभिव्यक्ति के कौशल हैं।"
+    },
+    {
+      "id": "ctet26m-143",
+      "section": "HIN",
+      "topic": "साहित्य शिक्षण",
+      "kind": "pedagogy",
+      "question": "कविता शिक्षण का कौन-सा उद्देश्य सबसे कम उपयुक्त है?",
+      "options": {
+        "A": "आनंद लेना",
+        "B": "केवल व्याकरण के नियम सिखाना",
+        "C": "भाव का अनुभव करना",
+        "D": "कल्पना का विकास"
+      },
+      "answer": "B",
+      "explanation": "कविता मुख्यतः आनंद, कल्पना और भाव के लिए है, केवल व्याकरण के लिए नहीं।"
+    },
+    {
+      "id": "ctet26m-144",
+      "section": "HIN",
+      "topic": "आकलन",
+      "kind": "pedagogy",
+      "question": "भाषा में बच्चे की प्रगति को समय के साथ देखने का सबसे अच्छा साधन है:",
+      "options": {
+        "A": "पोर्टफ़ोलियो",
+        "B": "कक्षा में स्थान",
+        "C": "एक वार्षिक परीक्षा",
+        "D": "श्रुतलेख का एक अंक"
+      },
+      "answer": "A",
+      "explanation": "पोर्टफ़ोलियो में अलग-अलग समय के कार्य होते हैं, जिनसे विकास दिखता है।"
+    },
+    {
+      "id": "ctet26m-145",
+      "section": "HIN",
+      "topic": "व्याकरण शिक्षण",
+      "kind": "pedagogy",
+      "question": "व्याकरण सिखाने का सबसे प्रभावी तरीका है:",
+      "options": {
+        "A": "नियमों की सूची लिखवाकर",
+        "B": "परिभाषाएँ रटवाकर",
+        "C": "पाठ और संदर्भ में प्रयोग के द्वारा",
+        "D": "केवल अनुवाद कराकर"
+      },
+      "answer": "C",
+      "explanation": "संदर्भ में भाषा का प्रयोग करते हुए बच्चे नियम स्वयं पहचानते हैं।"
+    },
+    {
+      "id": "ctet26m-146",
+      "section": "HIN",
+      "topic": "बहुभाषिकता",
+      "kind": "pedagogy",
+      "question": "कक्षा में बच्चे अलग-अलग भाषाएँ बोलते हैं। शिक्षक को चाहिए कि वह:",
+      "options": {
+        "A": "केवल मानक हिंदी बोलने दे",
+        "B": "एक ही वस्तु के अलग-अलग भाषाओं के शब्दों पर चर्चा कराए",
+        "C": "बच्चों को भाषा के आधार पर अलग बैठाए",
+        "D": "घर की भाषा पर रोक लगाए"
+      },
+      "answer": "B",
+      "explanation": "भाषाओं की तुलना से भाषिक समझ और आपसी सम्मान बढ़ता है।"
+    },
+    {
+      "id": "ctet26m-147",
+      "section": "HIN",
+      "topic": "लेखन",
+      "kind": "pedagogy",
+      "question": "सृजनात्मक लेखन का सबसे अच्छा उदाहरण है:",
+      "options": {
+        "A": "अपने अनुभव पर कहानी लिखना",
+        "B": "श्यामपट से उतारना",
+        "C": "शब्दार्थ याद करके लिखना",
+        "D": "निबंध की नक़ल करना"
+      },
+      "answer": "A",
+      "explanation": "इसमें बच्चा अपने विचार और कल्पना को अपने शब्दों में व्यक्त करता है।"
+    },
+    {
+      "id": "ctet26m-148",
+      "section": "HIN",
+      "topic": "भाषा कौशल",
+      "kind": "pedagogy",
+      "question": "बच्चों की मौखिक अभिव्यक्ति के विकास के लिए सबसे उपयुक्त गतिविधि है:",
+      "options": {
+        "A": "किसी कहानी का अभिनय और उस पर चर्चा",
+        "B": "सुलेख",
+        "C": "मौन वाचन",
+        "D": "शब्दकोश देखना"
+      },
+      "answer": "A",
+      "explanation": "अभिनय और चर्चा में बच्चों को बोलने के वास्तविक अवसर मिलते हैं।"
+    },
+    {
+      "id": "ctet26m-149",
+      "section": "HIN",
+      "topic": "भाषा नीति",
+      "kind": "pedagogy",
+      "question": "राष्ट्रीय शिक्षा नीति 2020 के अनुसार, जहाँ तक संभव हो, कम-से-कम किस कक्षा तक शिक्षण का माध्यम मातृभाषा या घर की भाषा होना चाहिए?",
+      "options": {
+        "A": "कक्षा 2",
+        "B": "कक्षा 5",
+        "C": "कक्षा 10",
+        "D": "कक्षा 12"
+      },
+      "answer": "B",
+      "explanation": "नीति कम-से-कम कक्षा 5 तक, और हो सके तो कक्षा 8 और आगे तक, मातृभाषा माध्यम की सिफ़ारिश करती है।"
+    },
+    {
+      "id": "ctet26m-150",
+      "section": "HIN",
+      "topic": "आकलन",
+      "kind": "pedagogy",
+      "question": "अधिगम प्रतिफल (Learning Outcomes) का मुख्य उद्देश्य है:",
+      "options": {
+        "A": "गृहकार्य बढ़ाना",
+        "B": "केवल पाठ्यपुस्तक पूरी कराना",
+        "C": "दक्षता आधारित अधिगम को बढ़ावा देना",
+        "D": "बच्चों को क्रम में रखना"
+      },
+      "answer": "C",
+      "explanation": "ये बताते हैं कि बच्चे को क्या कर पाना चाहिए, न कि केवल कितना पढ़ाया गया।"
+    }
+  ]
+}
