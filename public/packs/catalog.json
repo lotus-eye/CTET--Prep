@@ -22,8 +22,8 @@
     },
     {
       "packId": "ctet-2026-03-01-p2-ms-o",
-      "version": 1,
-      "title": "CTET Feb 2026 Paper II (Set O)",
+      "version": 2,
+      "title": "CTET March 2026 Paper II (Set O)",
       "url": "ctet-march-2026-p2-ms-o.json",
       "paper": "II",
       "questionCount": 120,
