@@ -44,7 +44,7 @@ export default function DataScreen() {
       <section className="card">
         <h2>Save your progress</h2>
         <p className="muted small">
-          One file with your answers, mistakes, stars and question packs.{' '}
+          One file with your answers, mistakes and papers.{' '}
           {settings.lastBackupAt > 0
             ? `Last saved ${new Date(settings.lastBackupAt).toLocaleDateString('en-IN', { dateStyle: 'medium' })}.`
             : 'Not saved yet.'}

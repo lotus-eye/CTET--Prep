@@ -44,13 +44,13 @@ export async function importPack(raw: unknown, fileName?: string): Promise<Impor
   if (raw && typeof raw === 'object' && 'schemaVersion' in raw) {
     const v = (raw as { schemaVersion: unknown }).schemaVersion
     if (typeof v === 'number' && v > SCHEMA_VERSION) {
-      return failed(`This pack uses format version ${v}. Update the app to open it.`, fileName)
+      return failed(`This paper uses format version ${v}. Update the app to open it.`, fileName)
     }
   }
 
   const header = packHeaderSchema.safeParse(raw)
   if (!header.success) {
-    return failed(`This is not a CTET pack file: ${describeIssues(header.error)}.`, fileName)
+    return failed(`This is not a CTET paper file: ${describeIssues(header.error)}.`, fileName)
   }
   const pack = header.data
 

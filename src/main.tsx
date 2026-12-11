@@ -7,13 +7,11 @@ import '@fontsource/noto-sans/latin-700.css'
 import './styles.css'
 import App from './App'
 import { ErrorBoundary } from './components/ErrorBoundary'
-import { initCatalog } from './lib/catalog'
-import { addDefaultPack } from './lib/defaultPack'
+import { initPapers } from './lib/catalog'
 import { initPwa } from './lib/pwa'
 
 initPwa()
-initCatalog()
-void addDefaultPack()
+initPapers()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

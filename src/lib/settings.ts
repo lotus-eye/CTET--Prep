@@ -2,19 +2,11 @@ import { useSyncExternalStore } from 'react'
 
 export type TextSize = 'S' | 'M' | 'L' | 'XL'
 export type Theme = 'light' | 'dark' | 'system'
-export type PaperFilter = 'I' | 'II' | 'both'
 
 export interface Settings {
   size: TextSize
   theme: Theme
-  paper: PaperFilter
-  vibrate: boolean
-  catalogUrl: string
   lastBackupAt: number
-  /** Questions to aim for each day. */
-  dailyGoal: number
-  /** Exam date as YYYY-MM-DD, or '' when not set. */
-  examDate: string
   /** How the Mistakes screen groups questions. */
   groupBy: 'section' | 'pack'
 }
@@ -24,12 +16,7 @@ const KEY = 'ctet-ui'
 export const DEFAULT_SETTINGS: Settings = {
   size: 'M',
   theme: 'system',
-  paper: 'both',
-  vibrate: false,
-  catalogUrl: './packs/catalog.json',
   lastBackupAt: 0,
-  dailyGoal: 20,
-  examDate: '',
   groupBy: 'section',
 }
 

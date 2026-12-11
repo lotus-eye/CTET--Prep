@@ -89,7 +89,7 @@ export async function downloadBackup(): Promise<void> {
   updateSettings({ lastBackupAt: Date.now() })
 }
 
-/** Cheap test, so a backup picked on the Packs screen or shared into the app is also recognised. */
+/** Cheap test, so a backup picked as a paper file or shared into the app is also recognised. */
 export function isBackup(text: string): boolean {
   return /"kind"\s*:\s*"ctet-prep-backup"/.test(text.slice(0, 500))
 }
@@ -100,11 +100,11 @@ function mergeProgress(a: ProgressRow, b: ProgressRow): ProgressRow {
   return { ...newer, starred: a.starred || b.starred ? 1 : 0 }
 }
 
-/** Keep only known settings of the right type. The pack address stays this device's own. */
+/** Keep only known settings of the right type. */
 function cleanSettings(s: Partial<Settings>): Partial<Settings> {
   const out: Record<string, unknown> = {}
   for (const [k, def] of Object.entries(DEFAULT_SETTINGS)) {
-    if (k === 'catalogUrl' || k === 'lastBackupAt') continue
+    if (k === 'lastBackupAt') continue
     const v = (s as Record<string, unknown>)[k]
     if (typeof v === typeof def) out[k] = v
   }
@@ -154,15 +154,5 @@ export async function restoreBackup(text: string): Promise<string> {
   const have = new Set((await db.packs.toArray()).map((p) => p.packId))
   const missing = list<{ packId: string; title: string }>(data.packs).filter((p) => !have.has(p.packId))
   const done = `Progress restored: ${progress.filter((p) => p.attempts > 0).length} questions answered.`
-  return missing.length ? `${done} Add these packs to see their questions: ${missing.map((p) => p.title).join(', ')}.` : done
-}
-
-/** A readable list of the questions reported with "Report a problem". */
-export async function reportsText(): Promise<string> {
-  const flags = await db.flags.toArray()
-  const qs = await db.questions.bulkGet(flags.map((f) => f.questionId))
-  const reason = { 'wrong-answer': 'Wrong answer', 'bad-explanation': 'Bad explanation', typo: 'Typo', other: 'Other' }
-  return flags
-    .map((f, i) => [f.questionId, `${reason[f.reason] ?? f.reason}${f.note ? `: ${f.note}` : ''}`, qs[i]?.question].filter(Boolean).join('\n'))
-    .join('\n\n')
+  return missing.length ? `${done} Add these papers to see their questions: ${missing.map((p) => p.title).join(', ')}.` : done
 }

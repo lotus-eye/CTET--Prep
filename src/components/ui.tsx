@@ -1,7 +1,7 @@
 import { useEffect, useRef, type ReactNode } from 'react'
 import { navigate } from '../lib/router'
 import type { ImportReport } from '../lib/importPack'
-import { IconBook, IconBox, IconChart, IconClose, IconGear, IconLeft, IconRedo } from './icons'
+import { IconBook, IconClose, IconGear, IconLeft, IconRedo } from './icons'
 
 export function TopBar({ title, sub, back, right }: { title: string; sub?: string; back?: string; right?: ReactNode }) {
   return (
@@ -21,15 +21,13 @@ export function TopBar({ title, sub, back, right }: { title: string; sub?: strin
 }
 
 const TABS = [
-  { key: 'study', label: 'Study', Icon: IconBook, to: '/' },
+  { key: 'papers', label: 'Papers', Icon: IconBook, to: '/' },
   { key: 'mistakes', label: 'Mistakes', Icon: IconRedo, to: '/mistakes' },
-  { key: 'packs', label: 'Packs', Icon: IconBox, to: '/packs' },
-  { key: 'progress', label: 'Progress', Icon: IconChart, to: '/progress' },
   { key: 'settings', label: 'Settings', Icon: IconGear, to: '/settings' },
 ]
 
-export function TabBar({ active, mistakes, packs }: { active: string; mistakes?: number; packs?: number }) {
-  const badges: Record<string, number | undefined> = { mistakes, packs }
+export function TabBar({ active, mistakes }: { active: string; mistakes?: number }) {
+  const badges: Record<string, number | undefined> = { mistakes }
   return (
     <nav className="tabbar" aria-label="Main">
       {TABS.map(({ key, label, Icon, to }) => (
@@ -89,9 +87,9 @@ export function ProgressBar({ value, label }: { value: number; label?: string })
 }
 
 const REPORT_TITLES: Record<ImportReport['status'], string> = {
-  imported: 'Pack added',
-  updated: 'Pack updated',
-  ignored: 'Already installed',
+  imported: 'Paper added',
+  updated: 'Paper updated',
+  ignored: 'Already here',
   failed: 'Could not add this file',
   restored: 'Progress restored',
 }

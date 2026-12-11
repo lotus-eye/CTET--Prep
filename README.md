@@ -6,14 +6,11 @@ Built as a Progressive Web App with React, TypeScript and Vite. Data is stored i
 
 ## What it does
 
-- **Practice:** one question per screen, with the correct answer and an explanation straight away
-- **Daily practice:** one tap starts a mix of past mistakes and new questions, with a daily goal and streak
-- **Mistakes:** every wrong answer is collected, grouped **by section or by pack**, and can be reviewed or practised. Two right answers in a row move a question to Fixed
-- **Mock test:** choose sections and length, with a clock at one minute per question. Answers stay hidden until the end
-- **Progress:** accuracy by section and by pack, weak topics, the last 7 days and recent sessions
-- **Question packs:** a practice test is built in; more are JSON files, downloaded from a list hosted with the app or added by hand
-- **Backup:** one file holds all progress and packs, and can be moved to another phone
-- Reading passages, stars, text size, dark mode, Paper I / II filter
+- **Papers:** each question paper is one card on the home screen. Practise it, practise one section, or take it as a timed test
+- **Mistakes:** every wrong answer is collected, grouped **by section or by paper**. Two right answers in a row clear a question
+- **New papers appear by themselves** when the app is opened with a connection
+- **Backup:** one file holds all progress and papers, and can be moved to another phone
+- Reading passages, text size, dark mode
 
 ## Install the app
 
@@ -40,10 +37,8 @@ Netlify and Cloudflare Pages also work: build command `npm run build`, output fo
 | To change | Do this | What they see |
 | --- | --- | --- |
 | The app | Push to `main` | "A new version is ready" with a Reload button |
-| Add questions | Put the pack file in `public/packs/` and push | A card offering the new pack on the Study screen |
-| Fix questions | Edit the pack, **raise its `version`**, and push | The same card, offering the new version |
-
-`public/packs/practice-test.json` is added automatically the first time someone opens the app. To change what everyone starts with, replace that file.
+| Add a paper | Put the pack file in `public/packs/` and push | The paper appears on the home screen next time the app is opened |
+| Fix questions | Edit the pack, **raise its `version`**, and push | The paper is updated by itself |
 
 The list of packs (`catalog.json`) is rebuilt automatically. Nobody has to reinstall anything.
 
@@ -107,7 +102,7 @@ A pack is one JSON file. See `public/packs/practice-test.json` for a full exampl
 | `options` | yes | Keys `A`–`E`, 2 to 5 options, shown in key order |
 | `answer` | yes | One of the option keys |
 | `explanation` | yes | One or two sentences on why the answer is right |
-| `topic` | no | Becomes a filter inside the section |
+| `topic` | no | Shown above the question |
 | `passageId` | no | Key into the pack's `passages` |
 | `difficulty`, `tags`, `source` | no | `source` is `{ "exam", "set", "qno" }` for past papers |
 | `image` | no | `data:image/...;base64,...`, under 150 KB |
@@ -135,8 +130,8 @@ npm run lint
 public/packs/          question packs; catalog.json is generated
 src/schema/pack.ts     pack format (Zod)
 src/db/db.ts           database tables (Dexie)
-src/lib/study.ts       sessions, marking, mistakes
-src/lib/catalog.ts     finding and downloading new packs
+src/lib/study.ts       practice, marking, mistakes
+src/lib/catalog.ts     downloading new papers
 src/lib/importPack.ts  adding pack files
 src/lib/backup.ts      save and restore progress
 src/screens/           one file per screen

@@ -1,12 +1,11 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { db } from '../db/db'
-import { IconTrash } from '../components/icons'
-import { ProgressBar, TopBar, pct, plural } from '../components/ui'
+import { TopBar, pct } from '../components/ui'
+import { removePaper } from '../lib/catalog'
 import { navigate } from '../lib/router'
 import { sectionInfo, sortSections } from '../lib/sections'
-import { progressMap, startPackSession, tally, tallyBy } from '../lib/study'
-import { openMistakes } from './MistakesScreen'
+import { progressMap, startPackSession, startPackTest, tally, tallyBy } from '../lib/study'
 
 export default function PackDetail({ packId }: { packId: string }) {
   const [confirm, setConfirm] = useState(false)
@@ -27,87 +26,63 @@ export default function PackDetail({ packId }: { packId: string }) {
   if (data === null) {
     return (
       <main className="screen">
-        <TopBar title="Pack" back="/packs" />
-        <p className="card">This pack is not installed.</p>
+        <TopBar title="Paper" back="/" />
+        <p className="card">This paper is no longer here.</p>
       </main>
     )
   }
 
   const { pack, all } = data
-  const unseen = all.total - all.seen
-  const start = async (which: 'order' | 'unseen' | 'mistakes', section?: string) => {
-    const id = await startPackSession(packId, which, section)
+  const left = all.total - all.seen
+  const open = (id: string | null) => {
     if (id) navigate(`/session/${id}`)
   }
+  const practise = async (section?: string) => open(await startPackSession(packId, section))
 
   return (
     <main className="screen">
-      <TopBar title={pack.title} back="/packs" />
-
-      <section className="card">
-        <p className="muted small">
-          {plural(pack.questionCount, 'question')} · {pack.paper === 'both' ? 'Paper I & II' : `Paper ${pack.paper}`} ·{' '}
-          {pack.source === 'pyq' ? 'Past paper' : 'Practice'} · version {pack.version}
-        </p>
-        {pack.description && <p>{pack.description}</p>}
-        <ProgressBar value={all.total ? all.seen / all.total : 0} label="Pack done" />
-        <div className="row between small">
-          <span>
-            {all.seen} of {all.total} done
-          </span>
-          <b>{all.attempts ? `${pct(all.correct, all.attempts)}% right` : 'Not started'}</b>
-        </div>
-      </section>
+      <TopBar
+        title={pack.title}
+        sub={`${all.seen} of ${all.total} done${all.attempts ? ` · ${pct(all.correct, all.attempts)}% right` : ''}`}
+        back="/"
+      />
 
       <div className="stack">
-        <button className="btn primary big" disabled={!unseen} onClick={() => start('unseen')}>
-          <span>New questions</span>
-          <small>{unseen ? `${unseen} you have not tried` : 'You have tried them all'}</small>
+        <button className="btn primary big" onClick={() => practise()}>
+          <span>{left ? 'Practise' : 'Practise again'}</span>
+          <small>{left && all.seen ? `${left} questions left` : `${all.total} questions`}, answers shown as you go</small>
         </button>
-        <button className="btn big" onClick={() => start('order')}>
-          <span>All questions</span>
-          <small>{all.total}, in the pack's order</small>
+        <button className="btn big" onClick={async () => open(await startPackTest(packId))}>
+          <span>Timed test</span>
+          <small>
+            {all.total} questions in {all.total} minutes, answers at the end
+          </small>
         </button>
-        {all.mistakes > 0 && (
-          <button className="btn big bad" onClick={() => start('mistakes')}>
-            <span>Fix mistakes</span>
-            <small>{plural(all.mistakes, 'question')} you got wrong</small>
-          </button>
-        )}
       </div>
 
-      <h2 className="section-title">Sections in this pack</h2>
+      <h2 className="section-title">Practise one section</h2>
       <div className="list">
         {data.sections.map((s) => (
-          <button key={s.code} className="list-row" onClick={() => start('order', s.code)}>
+          <button key={s.code} className="list-row" onClick={() => practise(s.code)}>
             <span className="row-text">
               {sectionInfo(s.code).name}
               <small className="muted">
                 {s.seen} of {s.total} done{s.attempts ? ` · ${pct(s.correct, s.attempts)}% right` : ''}
               </small>
             </span>
-            {s.mistakes > 0 && <span className="count">{plural(s.mistakes, 'mistake')}</span>}
+            <span className="chev right" aria-hidden="true" />
           </button>
         ))}
       </div>
 
-      {all.mistakes > 0 && (
-        <button className="link-btn" onClick={() => openMistakes('pack', packId)}>
-          See the mistakes in this pack ({all.mistakes})
-        </button>
-      )}
-
       {confirm ? (
         <div className="confirm row">
-          <span className="small">Remove this pack? Your answers are kept in case you add it again.</span>
+          <span className="small">Remove this paper? Your answers are kept.</span>
           <button
             className="btn small-btn danger"
             onClick={async () => {
-              await db.transaction('rw', db.packs, db.questions, async () => {
-                await db.questions.where('packId').equals(packId).delete()
-                await db.packs.delete(packId)
-              })
-              navigate('/packs', true)
+              await removePaper(packId)
+              navigate('/', true)
             }}
           >
             Remove
@@ -118,7 +93,7 @@ export default function PackDetail({ packId }: { packId: string }) {
         </div>
       ) : (
         <button className="link-btn danger" onClick={() => setConfirm(true)}>
-          <IconTrash size={18} /> Remove pack
+          Remove this paper
         </button>
       )}
     </main>

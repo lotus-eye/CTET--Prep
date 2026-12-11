@@ -15,7 +15,7 @@ self.addEventListener('message', (event) => {
 })
 
 // Web Share Target: files shared from WhatsApp/Files arrive here as a POST.
-// Park them in a cache, then open the Packs screen, which imports them.
+// Park them in a cache, then open the home screen, which imports them.
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url)
   if (event.request.method !== 'POST' || !url.pathname.endsWith('/share-target')) return
@@ -36,9 +36,9 @@ self.addEventListener('fetch', (event) => {
           )
         }
       } catch {
-        /* fall through to the Packs screen, which will show nothing imported */
+        /* fall through to the home screen, which will show nothing imported */
       }
-      return Response.redirect(new URL('./#/packs?import=inbox', self.registration.scope).href, 303)
+      return Response.redirect(new URL('./#/?import=inbox', self.registration.scope).href, 303)
     })(),
   )
 })

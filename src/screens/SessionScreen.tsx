@@ -1,12 +1,11 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { db, type FlagRow, type QuestionRow } from '../db/db'
-import { IconCheck, IconClock, IconClose, IconCross, IconFlag, IconGrid, IconLeft, IconRight, IconStar } from '../components/icons'
+import { db, type QuestionRow } from '../db/db'
+import { IconCheck, IconClock, IconClose, IconCross, IconGrid, IconLeft, IconRight } from '../components/icons'
 import { QuestionReview } from '../components/QuestionReview'
 import { ProgressBar, Segmented, Sheet, pct, plural } from '../components/ui'
 import { navigate } from '../lib/router'
 import { sectionInfo } from '../lib/sections'
-import { useSettings } from '../lib/settings'
 import {
   MISTAKE_CLEAR_STREAK,
   createSession,
@@ -15,7 +14,6 @@ import {
   saveTestAnswer,
   setPosition,
   submitTest,
-  toggleStar,
 } from '../lib/study'
 
 export default function SessionScreen({ id }: { id: string }) {
@@ -42,9 +40,9 @@ export default function SessionScreen({ id }: { id: string }) {
   if (session === null) {
     return (
       <main className="screen session">
-        <p className="card">This session no longer exists.</p>
+        <p className="card">This practice no longer exists.</p>
         <button className="btn" onClick={() => navigate('/')}>
-          Back to Study
+          Back to papers
         </button>
       </main>
     )
@@ -55,7 +53,7 @@ export default function SessionScreen({ id }: { id: string }) {
   if (questions.length === 0) {
     return (
       <main className="screen session">
-        <p className="card">The questions in this session were removed with their pack.</p>
+        <p className="card">These questions were removed with their paper.</p>
         <button
           className="btn"
           onClick={async () => {
@@ -63,7 +61,7 @@ export default function SessionScreen({ id }: { id: string }) {
             navigate('/')
           }}
         >
-          Back to Study
+          Back to papers
         </button>
       </main>
     )
@@ -215,6 +213,7 @@ function Clock({ endsAt, onEnd }: { endsAt: number; onEnd: () => void }) {
     </span>
   )
 }
+
 function QuestionView(props: {
   sessionTitle: string
   /** Mock test: choices can change and nothing is revealed until the end. */
@@ -232,10 +231,7 @@ function QuestionView(props: {
   onMove: (delta: number) => void
 }) {
   const { q, chosen, index, total, isTest } = props
-  const settings = useSettings()
   const progress = useLiveQuery(() => db.progress.get(q.id), [q.id])
-  const flag = useLiveQuery(() => db.flags.get(q.id), [q.id])
-  const [flagOpen, setFlagOpen] = useState(false)
   const explRef = useRef<HTMLDivElement>(null)
   const touch = useRef<{ x: number; y: number } | null>(null)
 
@@ -248,7 +244,6 @@ function QuestionView(props: {
 
   const answer = (k: string) => {
     if (revealed) return
-    if (!isTest && k !== q.answer && settings.vibrate) navigator.vibrate?.(40)
     props.onAnswer(k)
   }
 
@@ -299,14 +294,7 @@ function QuestionView(props: {
             {index + 1} / {total} <IconGrid size={16} />
           </b>
         </button>
-        <button
-          className={'icon-btn star' + (progress?.starred ? ' on' : '')}
-          aria-label={progress?.starred ? 'Remove star' : 'Star this question'}
-          aria-pressed={!!progress?.starred}
-          onClick={() => toggleStar(q.id)}
-        >
-          <IconStar filled={!!progress?.starred} />
-        </button>
+        <span className="head-space" />
       </header>
       <ProgressBar value={props.answeredCount / total} label="Session progress" />
 
@@ -321,9 +309,7 @@ function QuestionView(props: {
         </details>
       )}
 
-      <h2 className="q-text">
-        {q.question}
-      </h2>
+      <h2 className="q-text">{q.question}</h2>
       {q.image && <img className="q-image" src={q.image} alt="Figure for this question" />}
 
       <div className="options" role="list">
@@ -373,12 +359,6 @@ function QuestionView(props: {
           {progress && right && progress.wrongCount > 0 && progress.inMistakes === 0 && progress.correctStreak === MISTAKE_CLEAR_STREAK && (
             <p className="muted small">Cleared from Mistakes. Well done!</p>
           )}
-          <div className="explain-actions">
-            <button className="link-btn" onClick={() => setFlagOpen((o) => !o)}>
-              <IconFlag size={18} /> {flag ? 'Flagged' : 'Report a problem'}
-            </button>
-          </div>
-          {flagOpen && <FlagForm questionId={q.id} existing={flag} onDone={() => setFlagOpen(false)} />}
         </div>
       )}
 
@@ -392,57 +372,6 @@ function QuestionView(props: {
         </button>
       </div>
     </main>
-  )
-}
-
-function FlagForm({ questionId, existing, onDone }: { questionId: string; existing?: FlagRow; onDone: () => void }) {
-  const [reason, setReason] = useState<FlagRow['reason']>(existing?.reason ?? 'wrong-answer')
-  const [note, setNote] = useState(existing?.note ?? '')
-  const reasons: { v: FlagRow['reason']; label: string }[] = [
-    { v: 'wrong-answer', label: 'Wrong answer' },
-    { v: 'bad-explanation', label: 'Bad explanation' },
-    { v: 'typo', label: 'Typo' },
-    { v: 'other', label: 'Other' },
-  ]
-  return (
-    <div className="flag-form">
-      <div className="chips">
-        {reasons.map((r) => (
-          <button key={r.v} className={'chip' + (reason === r.v ? ' on' : '')} onClick={() => setReason(r.v)}>
-            {r.label}
-          </button>
-        ))}
-      </div>
-      <textarea
-        placeholder="Optional note (what is wrong?)"
-        value={note}
-        rows={2}
-        onChange={(e) => setNote(e.target.value)}
-      />
-      <div className="row">
-        <button
-          className="btn primary"
-          onClick={async () => {
-            await db.flags.put({ questionId, reason, note: note.trim() || undefined, createdAt: Date.now() })
-            onDone()
-          }}
-        >
-          Save report
-        </button>
-        {existing && (
-          <button
-            className="btn"
-            onClick={async () => {
-              await db.flags.delete(questionId)
-              onDone()
-            }}
-          >
-            Remove
-          </button>
-        )}
-      </div>
-      <p className="muted small">Saved on this phone. Send your reports from Settings so they can be fixed.</p>
-    </div>
   )
 }
 
@@ -544,7 +473,7 @@ function Summary({
           </button>
         )}
         <button className="btn block" onClick={() => navigate('/')}>
-          Back to Study
+          Back to papers
         </button>
       </div>
 

@@ -105,13 +105,6 @@ export async function requestPersistence(): Promise<boolean> {
   return false
 }
 
-export function todayKey(d = new Date()): string {
-  const y = d.getFullYear()
-  const m = String(d.getMonth() + 1).padStart(2, '0')
-  const day = String(d.getDate()).padStart(2, '0')
-  return `${y}-${m}-${day}`
-}
-
 /** Earlier packs had a Hindi section, which the app no longer has. Remove it from devices that still hold it. */
 export async function dropOldLanguageQuestions(): Promise<void> {
   await db.transaction('rw', [db.packs, db.questions], async () => {
