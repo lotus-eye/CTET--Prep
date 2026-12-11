@@ -1,6 +1,16 @@
 {
   "packs": [
     {
+      "packId": "ctet-2026-02-08-p2-ms-j",
+      "version": 1,
+      "title": "CTET Feb 2026 Paper II (Set J)",
+      "url": "ctet-feb-2026-p2-day2-ms-j.json",
+      "paper": "II",
+      "questionCount": 120,
+      "description": "Paper II (Set J), 8 February 2026: Child Development and Pedagogy, Mathematics, Science and English (Language-I), 30 questions each.",
+      "updatedAt": "2026-12-11"
+    },
+    {
       "packId": "ctet-feb-2026-p2-z",
       "version": 2,
       "title": "CTET Feb 2026 Paper II (Set Z)",
@@ -8,6 +18,16 @@
       "paper": "II",
       "questionCount": 120,
       "description": "Paper II (Set Z), 7 February 2026: Child Development and Pedagogy, Mathematics, Science and English (Language-I), 30 questions each.",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "packId": "ctet-2026-03-01-p2-ms-o",
+      "version": 1,
+      "title": "CTET Feb 2026 Paper II (Set O)",
+      "url": "ctet-march-2026-p2-ms-o.json",
+      "paper": "II",
+      "questionCount": 120,
+      "description": "Paper II (Set O), 1 March 2026: Child Development and Pedagogy, Mathematics, Science and English (Language-I), 30 questions each.",
       "updatedAt": "2026-12-11"
     },
     {

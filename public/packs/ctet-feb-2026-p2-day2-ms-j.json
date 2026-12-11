@@ -1,0 +1,1959 @@
+{
+  "schemaVersion": 1,
+  "packId": "ctet-2026-02-08-p2-ms-j",
+  "version": 1,
+  "title": "CTET Feb 2026 Paper II (Set J)",
+  "paper": "II",
+  "source": "pyq",
+  "exam": "CTET",
+  "description": "Paper II (Set J), 8 February 2026: Child Development and Pedagogy, Mathematics, Science and English (Language-I), 30 questions each.",
+  "createdAt": "2026-12-11",
+  "language": "en",
+  "passages": {
+    "eng-p1": {
+      "title": "Passage: Pelicans",
+      "text": "Pelicans are birds. There are more than half a dozen species of pelicans. All of them have the sack for which the birds are best known all over the world. The sack is like a big bag of skin hanging under their bill, or their mouth. These large carnivorous birds use them to catch fish.\n\nMany pelicans fish by swimming in a group. They may form a line or a \"U\" shape and drive fish into shallow water by beating their wings on the surface. When the fish collect in the shallows, the pelicans simply scoop them up. The brown pelican, on the other hand, dives on the fish from above and traps them in its bill. Pelicans do not store fish in their pouch, but simply use it to catch them and then tip it back to drain out water and swallow the fish immediately. The American white pelican can hold some 11.5 litres of water in its bill. Young pelicans feed by sticking their bills into their parents' throats to retrieve food.\n\nAlong with giant pouch, pelicans are large birds with short legs, and they appear rather clumsy on land. Once in water, they are strong swimmers, thanks to their webbed feet. This means that webbing connects all four of their toes, even the back toe.\n\nPelicans are found on many of the world's coastlines and also along lakes and rivers. They travel in flocks. They also breed in groups called colonies, which typically gather on islands. The average life span of pelicans in the wild is about 10 to 25 years and their average body size is about 1.8 metres but when they open their wings their wingspan is around 3 metres. These large birds usually weigh around 13 kg."
+    },
+    "eng-p2": {
+      "title": "Poem: Meadow Surprises",
+      "text": "Meadows have surprises,\nYou can find them if you look;\nWalk softly through the velvet grass,\nAnd listen by the brook.\n\nYou may see a butterfly\nRest upon a buttercup\nAnd unfold its drinking straws\nTo sip the nectar up.\n\nYou may scare a rabbit\nWho is sitting very still;\nThough at first you may not see him,\nWhen he hops you will.\n\nExplore the meadow houses\nThe burrows in the ground,\nA nest beneath tall grasses\nThe ant's amazing mound."
+    }
+  },
+  "questions": [
+    {
+      "id": "ctet-feb-2026-p2-j-001",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Principles of Development",
+      "question": "Assertion (A): If physical development of children is delayed then their social and emotional development gets affected.\nReason (R): There is developmental continuity in the course of children's development.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "A",
+      "explanation": "Domains of development are continuous and interrelated, so a delay in physical development affects social and emotional growth.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 1 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-002",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Piaget",
+      "question": "According to Jean Piaget, cognitive development:",
+      "options": {
+        "A": "is simple addition of new facts and ideas to the existing store of information.",
+        "B": "is dependent upon the development of language capabilities.",
+        "C": "is the process of acquiring the ability to use cultural tools.",
+        "D": "is the process of adaption to the environment by changing one's schemas."
+      },
+      "answer": "D",
+      "explanation": "Piaget viewed cognitive development as adaptation through assimilation and accommodation, which modify a learner's schemas.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 2 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-003",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Learning",
+      "question": "Assertion (A): Teachers should avoid collaborations, group work and interactions among students.\nReason (R): Learning is a passive process and occurs most effectively through memorization and imitation.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "D",
+      "explanation": "Learning is an active, social process strengthened by collaboration and interaction rather than passive memorization.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 3 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-004",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Growth and Development",
+      "question": "Rapid increase in height and weight during adolescence that usually precedes sexual maturity is referred to as:",
+      "options": {
+        "A": "Growth spurt",
+        "B": "Developmental trend",
+        "C": "Menstruation",
+        "D": "Pubescence"
+      },
+      "answer": "A",
+      "explanation": "The sudden, rapid gain in height and weight in early adolescence is termed the growth spurt.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 4 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-005",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Inclusive Education",
+      "question": "Assertion (A): When talking about differences, expressions that put the person ahead of the difference should be used such as using 'the student with disabilities' rather than 'the disabled student'.\nReason (R): The language we use when talking about learners with differing needs shapes the perspective and attitudes.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "A",
+      "explanation": "Person-first language emphasizes the individual rather than the disability, fostering respectful attitudes.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 5 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-006",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Emotion and Cognition",
+      "question": "Assertion (A): Children in middle schools should be encouraged to write about their emotions on a daily/weekly basis and reflect upon them.\nReason (R): Understanding one's emotions is a cognitive process that can lead to action.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "A",
+      "explanation": "Reflecting on emotions engages cognitive processing, helping students regulate their feelings and act constructively.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 6 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-007",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Problem Solving",
+      "question": "Which of the following is not an effective strategy in problem-solving?",
+      "options": {
+        "A": "Recognizing patterns and relationships",
+        "B": "Using logical reasoning to solve problems",
+        "C": "Overlooking relevant information",
+        "D": "Breaking down complex problems into simpler parts"
+      },
+      "answer": "C",
+      "explanation": "Ignoring relevant information obstructs problem-solving, while pattern recognition, logic, and decomposition support it.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 7 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-008",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Piaget",
+      "question": "According to Piaget when children reach the point of being able to generalize and engage in mental trial and error by thinking up hypotheses and testing them in their heads they are in:",
+      "options": {
+        "A": "Sensorimotor stage",
+        "B": "Pre-operational stage",
+        "C": "Concrete operational stage",
+        "D": "Formal operational stage"
+      },
+      "answer": "D",
+      "explanation": "Hypothetico-deductive reasoning and abstract mental testing define Piaget's formal operational stage.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 8 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-009",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Learning",
+      "question": "Students learn efficiently and in meaningful ways when:",
+      "options": {
+        "A": "content is presented to them in the form of incoherent pieces of information.",
+        "B": "focus is on avoiding failure instead of approaching mastery.",
+        "C": "new concept is completely different from previously learned material.",
+        "D": "their responses and subjective experiences are attended and valued."
+      },
+      "answer": "D",
+      "explanation": "Valuing learners' ideas and lived experiences connects new knowledge to prior understanding, making learning meaningful.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 9 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-010",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Kohlberg",
+      "question": "According to Lawrence Kohlberg around which ethics do very young children's moral reasoning revolve?",
+      "options": {
+        "A": "Ethics of egocentrism",
+        "B": "Ethics of care",
+        "C": "Ethics of perspectives of others",
+        "D": "Ethics of laws"
+      },
+      "answer": "A",
+      "explanation": "At Kohlberg's preconventional level, young children's moral reasoning is egocentric, focused on avoiding punishment and serving self-interest.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 10 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-011",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Diversity",
+      "question": "Assertion (A): Diversity and inclusion improve teaching and learning.\nReason (R): Engaging in conversations across differences hinders children's ability to think critically and creatively.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "C",
+      "explanation": "Diversity enriches classroom learning, and interacting across diverse perspectives actually enhances—not hinders—critical and creative thinking.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 11 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-012",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Inclusive Education",
+      "question": "Which of the following are effective teaching strategies to cater to diverse needs of learners in a classroom?\n(a) Differentiated Instruction\n(b) Standardized Curriculum\n(c) Individualized Education Plans",
+      "options": {
+        "A": "(a), (b)",
+        "B": "(b), (c)",
+        "C": "(a), (c)",
+        "D": "(a), (b), (c)"
+      },
+      "answer": "C",
+      "explanation": "Differentiated instruction and individualized education plans address varied learner needs, whereas a rigid standardized curriculum treats everyone identically.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 12 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-013",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Constructivism",
+      "question": "According to constructivist theorists:",
+      "options": {
+        "A": "Children have a natural tendency to 'make sense' of the world.",
+        "B": "Children learn only when extrinsically motivated.",
+        "C": "Children learn best when information is presented to them in a final form.",
+        "D": "Children have a tendency to behave in unruly ways that needs to be corrected."
+      },
+      "answer": "A",
+      "explanation": "Constructivism holds that children are active meaning-makers who naturally construct understanding from experience.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 13 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-014",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Problem Solving",
+      "question": "Two commonly used strategies for effective problem-solving are:",
+      "options": {
+        "A": "Heuristics and algorithms",
+        "B": "Heuristics and functional fixedness",
+        "C": "Algorithms and response set",
+        "D": "Heuristics and response set"
+      },
+      "answer": "A",
+      "explanation": "Algorithms (step-by-step procedures) and heuristics (useful rules of thumb) aid problem-solving, while functional fixedness and response set act as barriers.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 14 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-015",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Vygotsky",
+      "question": "A teacher is designing a lesson plan for a group of students with varying levels of understanding of a topic. According to Vygotsky's theory, which of the following should the teacher consider when designing the lesson?",
+      "options": {
+        "A": "The teacher should ask each student to work individually on the specified problem.",
+        "B": "The teacher should provide all students with the same level of challenge.",
+        "C": "The teacher should consider each student's current level of understanding and provide appropriate support to help them to reach the next level.",
+        "D": "The teacher should only focus on the students who are already at an advanced level of understanding and provide them with more challenging work."
+      },
+      "answer": "C",
+      "explanation": "Vygotsky's Zone of Proximal Development calls for tailoring scaffolding to each student's current level to guide them to the next.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 15 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-016",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Learning Difficulties",
+      "question": "Characteristics such as 'lacking reading fluency', 'reversion of words', 'tendency towards distraction' are typical identifying characteristics of:",
+      "options": {
+        "A": "Dyslexia",
+        "B": "Autism Spectrum Disorder",
+        "C": "Dementia",
+        "D": "Attention Deficit Hyperactivity Disorder"
+      },
+      "answer": "A",
+      "explanation": "Slow or non-fluent reading and word/letter reversals are classic indicators of dyslexia.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 16 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-017",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Motivation",
+      "question": "Students feel more motivated to learn in an environment which ensures:\n(a) Belongingness  (b) Fear  (c) Rejection  (d) Safety",
+      "options": {
+        "A": "(a), (b)",
+        "B": "(a), (d)",
+        "C": "(b), (c)",
+        "D": "(b), (d)"
+      },
+      "answer": "B",
+      "explanation": "Emotional safety and a sense of belonging foster intrinsic motivation, while fear and rejection suppress learning.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 17 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-018",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Progressive Education",
+      "question": "Moving from conservative education towards progressive education requires shift from:",
+      "options": {
+        "A": "formative evaluation to diagnostic evaluation",
+        "B": "integrated curriculum to standardized curriculum",
+        "C": "performance-oriented goals to mastery-oriented goals",
+        "D": "teacher-centered pedagogy to exam-centered pedagogy"
+      },
+      "answer": "C",
+      "explanation": "Progressive education prioritizes deep mastery and understanding over competing for grades or ranks.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 18 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-019",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Metacognition",
+      "question": "When learning new information, which of the following is a helpful strategy for children to use to ensure they understand the content material?\n(a) Rereading the information once\n(b) Asking questions and seeking clarification\n(c) Pretending to understand\n(d) Making up their own meanings for unfamiliar terms",
+      "options": {
+        "A": "(a), (b)",
+        "B": "(a), (c)",
+        "C": "(c), (d)",
+        "D": "(a), (b), (c)"
+      },
+      "answer": "A",
+      "explanation": "Rereading and asking clarifying questions actively check comprehension, whereas pretending to understand or guessing meanings leaves gaps.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 19 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-020",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Motivation",
+      "question": "A teacher should create a classroom culture where students' motivation to learn is primarily focused to:",
+      "options": {
+        "A": "avoid shame of appearing ignorant.",
+        "B": "compete with each other.",
+        "C": "understand and appreciate the process of learning.",
+        "D": "prove their worth to others."
+      },
+      "answer": "C",
+      "explanation": "A mastery-oriented classroom encourages learners to value the learning process itself rather than social comparison.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 20 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-021",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Gender",
+      "question": "Assertion (A): Male characters in stories and books are often presented as strong and adventurous while female characters are shown as warm and sensitive.\nReason (R): Schools and curriculum influence gender-role identity as they are powerful agents of secondary socialization.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "A",
+      "explanation": "Stereotyped textbook portrayals shape gender roles because schools and curricula act as major agents of secondary socialization.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 21 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-022",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Learning Difficulties",
+      "question": "Assertion (A): Children who are struggling with dyslexia have trouble in phonological processing that makes it hard to decode words.\nReason (R): All children benefit from being encouraged in their areas of interest and ability.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "B",
+      "explanation": "Both statements are independently true, but encouraging interests does not explain why phonological processing is difficult in dyslexia.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 22 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-023",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Socialisation",
+      "question": "What is the role of peers in the socialization process?",
+      "options": {
+        "A": "Peers have no major influence on socialization.",
+        "B": "Peers have a minor influence on socialization compared to parents and other adults in all stages of development.",
+        "C": "Peers are the primary agents of socialization for children.",
+        "D": "Peers have a greater influence on socialization during adolescence than during early childhood."
+      },
+      "answer": "D",
+      "explanation": "While family is the primary agent in early childhood, peer influence increases substantially during adolescence.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 23 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-024",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Learning",
+      "question": "Which of the following statements about learning is not correct?",
+      "options": {
+        "A": "Learners construct knowledge that makes sense to them.",
+        "B": "New learning depends on current understanding.",
+        "C": "Social interaction hinders learning.",
+        "D": "The most meaningful learning occurs within real-world tasks."
+      },
+      "answer": "C",
+      "explanation": "Social interaction supports and deepens learning rather than hindering it.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 24 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-025",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Constructivism",
+      "question": "As per constructivist approaches of learning, learning is facilitated when:",
+      "options": {
+        "A": "Activities are interactive and collaborative.",
+        "B": "Content is disconnected and eccentric.",
+        "C": "Pedagogy is teacher-centric and culturally indifferent.",
+        "D": "Tasks are incoherent and disorderly."
+      },
+      "answer": "A",
+      "explanation": "Constructivist classrooms rely on interactive, collaborative activities so learners can actively build understanding.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 25 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-026",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Heredity and Environment",
+      "question": "Assertion (A): Though height and body build are primarily inherited characteristics, good nutrition and exercise also make a difference.\nReason (R): Heredity and environment interact in their effects on development.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "A",
+      "explanation": "Physical traits result from the interplay between genetic potential (heredity) and environmental factors such as nutrition and exercise.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 26 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-027",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Inclusive Education",
+      "question": "In an inclusive classroom, adaptations should be made in:\n(a) Learning goals\n(b) Teaching-learning strategies\n(c) Provisioning of support\n(d) Assessment",
+      "options": {
+        "A": "(a), (b), (d)",
+        "B": "(a), (c), (d)",
+        "C": "(b), (c), (d)",
+        "D": "(a), (b), (c), (d)"
+      },
+      "answer": "D",
+      "explanation": "True inclusion adapts all components of education—goals, instruction, support systems, and assessment—to meet learner needs.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 27 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-028",
+      "section": "CDP",
+      "kind": "content",
+      "topic": "Inclusive Education",
+      "question": "Which of the following does not come under the category of sensory impairments?",
+      "options": {
+        "A": "colour blindness",
+        "B": "dysgraphia",
+        "C": "hard of hearing",
+        "D": "partial loss of vision"
+      },
+      "answer": "B",
+      "explanation": "Dysgraphia is a specific learning disability affecting writing, whereas the others involve visual or auditory sensory impairments.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 28 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-029",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Assessment",
+      "question": "National Education Policy (NEP) 2020 emphasizes on transforming assessment by:",
+      "options": {
+        "A": "devaluing socio-cultural context of students",
+        "B": "executing summative form of assessment",
+        "C": "incorporating self-assessment and peer-assessment",
+        "D": "practicing unitary notion of intelligence"
+      },
+      "answer": "C",
+      "explanation": "NEP 2020 recommends a 360-degree holistic progress card that integrates self-assessment and peer-assessment alongside teacher feedback.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 29 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-030",
+      "section": "CDP",
+      "kind": "pedagogy",
+      "topic": "Vygotsky",
+      "question": "Following Lev Vygotsky's ideas, a teacher decided to give hints and cues to the students who were stuck on a given problem and let the students try to solve that problem again. By doing so, teacher is practicing the concept of",
+      "options": {
+        "A": "Assimilation",
+        "B": "Collective monologue",
+        "C": "Functional Fixedness",
+        "D": "Scaffolding"
+      },
+      "answer": "D",
+      "explanation": "Providing temporary hints and cues to help a stuck learner progress independently is scaffolding.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 30 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-031",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Rational Numbers",
+      "question": "The product of two rational numbers is −40/3. If one of them is −5/2 and the reciprocal of the other is x, then what is the value of (8x + 2¼)?",
+      "options": {
+        "A": "4½",
+        "B": "4¾",
+        "C": "3½",
+        "D": "3¾"
+      },
+      "answer": "D",
+      "explanation": "Other number = (−40/3) ÷ (−5/2) = 16/3, so x = 3/16. Thus 8(3/16) + 9/4 = 3/2 + 9/4 = 15/4 = 3¾.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 31 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-032",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Factorisation",
+      "question": "One of the factors of 4x² + 9y² + 12xy − 5(2x + 3y) − 14 is:",
+      "options": {
+        "A": "2x + 3y + 14",
+        "B": "2x + 3y − 2",
+        "C": "2x + 3y − 7",
+        "D": "2x + 3y + 7"
+      },
+      "answer": "C",
+      "explanation": "Put u = 2x + 3y. Then u² − 5u − 14 = (u − 7)(u + 2), so 2x + 3y − 7 is a factor.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 32 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-033",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Assessment",
+      "question": "Tests which provide information about the relative performance of members of a specific group of students are called:",
+      "options": {
+        "A": "Norm referenced tests",
+        "B": "Criterion referenced tests",
+        "C": "Achievement tests",
+        "D": "Diagnostic tests"
+      },
+      "answer": "A",
+      "explanation": "Norm-referenced tests rank and compare a student's performance relative to other members of a group.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 33 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-034",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Number System",
+      "question": "Which of the following statement(s) is/are true?\n(a) A number never exceeds its square.\n(b) All negative numbers exceed their cubes.\n(c) A number never exceeds its cube.\n(d) The square root of a prime number is not a rational number.",
+      "options": {
+        "A": "(a) and (b)",
+        "B": "(b) and (c)",
+        "C": "(b) only",
+        "D": "(d) only"
+      },
+      "answer": "D",
+      "explanation": "The square root of any prime is irrational. Statements (a), (b), and (c) fail for fractions like ½ or −½.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 34 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-035",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Triangles",
+      "question": "A and D are two points lying on the same side of line segment BC, such that AB = 5 cm, AC = 8 cm, BC = 4 cm, BD = 8 cm and CD = 5 cm. Then,",
+      "options": {
+        "A": "△ABC ≅ △DBC, by SAS",
+        "B": "△ABC ≅ △DCB, by SAS",
+        "C": "△ABC ≅ △DBC, by SSS",
+        "D": "△ABC ≅ △DCB, by SSS"
+      },
+      "answer": "D",
+      "explanation": "AB = DC = 5 cm, BC = CB = 4 cm, and AC = DB = 8 cm, so △ABC ≅ △DCB by the SSS criterion.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 35 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-036",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Methods of Teaching",
+      "question": "Which of the following statements related to project method in teaching of mathematics are correct?\n(a) It is a method based on learning by doing.\n(b) It is a method in which the role of the learner is minimum.\n(c) It is a method which turns the learners into a discoverer.\n(d) It is always based on deduction.",
+      "options": {
+        "A": "(a) and (b)",
+        "B": "(b) and (c)",
+        "C": "(c) and (d)",
+        "D": "(a) and (c)"
+      },
+      "answer": "D",
+      "explanation": "The project method relies on active learning by doing and encourages learners to discover mathematical ideas themselves.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 36 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-037",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Methods of Teaching",
+      "question": "Which of the following problems is inter-disciplinary in nature?",
+      "options": {
+        "A": "Draw the mirror image of a given figure.",
+        "B": "How many lines of symmetry are there in a given figure.",
+        "C": "Write your name and draw the lines of symmetry in each alphabet wherever possible.",
+        "D": "Draw the lines of symmetry in a given geometrical figure."
+      },
+      "answer": "C",
+      "explanation": "Drawing lines of symmetry in letters of one's name integrates geometry with language.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 37 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-038",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Divisibility",
+      "question": "Which of the following numbers is not divisible by 72?",
+      "options": {
+        "A": "95112",
+        "B": "95142",
+        "C": "88848",
+        "D": "88704"
+      },
+      "answer": "B",
+      "explanation": "72 = 8 × 9. The last three digits of 95142 are 142, which is not divisible by 8 (and its digit sum is 21, not divisible by 9).",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 38 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-039",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Teaching Aids",
+      "question": "Which of the following is an effective teaching-learning material to introduce basic concepts such as shapes, perimeter, area and characteristics of polygons?",
+      "options": {
+        "A": "Geoboard",
+        "B": "Hanoi Tower",
+        "C": "Cuisenaire rods",
+        "D": "Tangrams"
+      },
+      "answer": "A",
+      "explanation": "A geoboard allows students to form polygons with rubber bands and directly explore their properties, perimeter, and area.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 39 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-040",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Algebra",
+      "question": "If a + b = 17/6 and ab = 2, then what is the value of (a − b), where a > b?",
+      "options": {
+        "A": "1/3",
+        "B": "2/3",
+        "C": "1/6",
+        "D": "1/12"
+      },
+      "answer": "C",
+      "explanation": "(a − b)² = (a + b)² − 4ab = 289/36 − 8 = 1/36, so a − b = 1/6.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 40 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-041",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Assessment",
+      "question": "Which among the following is/are the purpose of formative assessment?\n(a) Making assessment a part of teaching.\n(b) Ranking and placement of children.\n(c) Providing feedback to the children.",
+      "options": {
+        "A": "(a) and (b)",
+        "B": "(b) and (c)",
+        "C": "Only (c)",
+        "D": "(a) and (c)"
+      },
+      "answer": "D",
+      "explanation": "Formative assessment is embedded in teaching to provide ongoing feedback, not to rank students.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 41 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-042",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Data Handling",
+      "question": "A pie chart is constructed for the number of computers sold: January 500, February 700, March 840, April 750, May 890, June 820. What will be the difference between the central angles of the sectors representing March and January?",
+      "options": {
+        "A": "27.2°",
+        "B": "28°",
+        "C": "28.8°",
+        "D": "29°"
+      },
+      "answer": "A",
+      "explanation": "Total = 4500. Difference = (840 − 500)/4500 × 360° = 340/4500 × 360° = 27.2°.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 42 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-043",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Mensuration",
+      "question": "A swimming pool is 20 m in length, 15 m in breadth and 4 m in depth. What is the cost of plastering its floor and walls at ₹42 per m²?",
+      "options": {
+        "A": "₹24,276",
+        "B": "₹24,360",
+        "C": "₹24,780",
+        "D": "₹25,200"
+      },
+      "answer": "B",
+      "explanation": "Area = floor (20 × 15 = 300) + walls [2 × 4 × (20 + 15) = 280] = 580 m². Cost = 580 × 42 = ₹24,360.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 43 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-044",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Algebra",
+      "question": "\"Developing an understanding about patterns is considered essential for teaching algebra.\" Which of the following represents the correct reason for the given statement?",
+      "options": {
+        "A": "Patterns are comparatively easier",
+        "B": "Patterns have a lot of real-life application unlike algebra",
+        "C": "Patterns are associated with generalization",
+        "D": "Making patterns enhances creative mindset"
+      },
+      "answer": "C",
+      "explanation": "Generalizing rules from patterns forms the conceptual bridge to algebraic variables and expressions.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 44 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-045",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Compound Interest",
+      "question": "Rajiv invested a sum of ₹7,000 at 20% p.a. for 1½ years, compounded half-yearly, and his friend Amit invested a sum of ₹8,000 at 10% p.a. for 2 years, compounded annually. What is the difference between the interest received by Rajiv and Amit, at maturity?",
+      "options": {
+        "A": "₹637",
+        "B": "₹632",
+        "C": "₹638",
+        "D": "₹634"
+      },
+      "answer": "A",
+      "explanation": "Rajiv's CI = 7000(1.1³ − 1) = ₹2,317. Amit's CI = 8000(1.1² − 1) = ₹1,680. Difference = ₹2,317 − ₹1,680 = ₹637.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 45 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-046",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Solid Shapes",
+      "question": "If x, y and z are respectively the number of faces, vertices and edges of a triangular pyramid, then:",
+      "options": {
+        "A": "2x + 3y − 2z = 8",
+        "B": "3x + 2y − 3z = 4",
+        "C": "2x + 2z − 3y = 6",
+        "D": "3x + 3y − 2z = 6"
+      },
+      "answer": "A",
+      "explanation": "A triangular pyramid has x = 4 faces, y = 4 vertices, and z = 6 edges, so 2(4) + 3(4) − 2(6) = 8 + 12 − 12 = 8.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 46 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-047",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Nature of Mathematics",
+      "question": "Which among the following is the most appropriate 'Method of Proof' for proving √2 is an irrational number?",
+      "options": {
+        "A": "Direct Proof",
+        "B": "Contrapositive",
+        "C": "Contradiction",
+        "D": "Induction"
+      },
+      "answer": "C",
+      "explanation": "The standard proof assumes √2 is rational and derives a contradiction regarding common factors.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 47 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-048",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Mensuration",
+      "question": "The height of a cylinder is three times the radius of its base. If the area of the base is 616 cm², then what is the capacity (in litres) of the cylinder? (Use π = 22/7)",
+      "options": {
+        "A": "12.936",
+        "B": "25.872",
+        "C": "17.248",
+        "D": "34.496"
+      },
+      "answer": "B",
+      "explanation": "πr² = 616 gives r = 14 cm and h = 42 cm. Volume = 616 × 42 = 25,872 cm³ = 25.872 litres.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 48 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-049",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Integers",
+      "question": "A student was asked to arrange the following numbers in descending order: −20, −150, 0, 23, 46. The student wrote: −150, −20, 0, 23, 46. Which of the following is most appropriate for the response of the student?",
+      "options": {
+        "A": "The student has written the numbers in correct order.",
+        "B": "The student has understood the concept of arranging integers but has done a mistake by arranging them in increasing order.",
+        "C": "The student does not know the concept of integers.",
+        "D": "The student needs to recall the rules of addition of integers."
+      },
+      "answer": "B",
+      "explanation": "The integers are accurately ordered from smallest to largest (ascending), showing the student understands integer order but reversed descending/ascending.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 49 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-050",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Number System",
+      "question": "On which numeration system are clocks based?",
+      "options": {
+        "A": "Sexagesimal System",
+        "B": "Decimal System",
+        "C": "Hexadecimal System",
+        "D": "Binary System"
+      },
+      "answer": "A",
+      "explanation": "Clocks use base 60 (60 seconds in a minute, 60 minutes in an hour), which is the sexagesimal system.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 50 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-051",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Circles",
+      "question": "The perimeters of two circular fields C₁ and C₂ are 40π m and 96π m, respectively. What is the radius of the third circular field C₃ whose area is equal to the sum of the areas of C₁ and C₂?",
+      "options": {
+        "A": "68 m",
+        "B": "51 m",
+        "C": "52 m",
+        "D": "53 m"
+      },
+      "answer": "C",
+      "explanation": "Radii are 20 m and 48 m. R² = 20² + 48² = 400 + 2304 = 2704, so R = 52 m.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 51 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-052",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Triangles",
+      "question": "Which of the following measurements (in cm) can be the sides of a right triangle?",
+      "options": {
+        "A": "14, 50, 48",
+        "B": "12, 20, 18",
+        "C": "16, 30, 32",
+        "D": "12, 50, 44"
+      },
+      "answer": "A",
+      "explanation": "14² + 48² = 196 + 2304 = 2500 = 50², satisfying the Pythagoras theorem.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 52 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-053",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Square Roots",
+      "question": "The value of (√5043 × √50) / (√32 × √1323) is:",
+      "options": {
+        "A": "205/42",
+        "B": "205/84",
+        "C": "215/42",
+        "D": "215/84"
+      },
+      "answer": "B",
+      "explanation": "Simplifying inside the roots: √[(1681 × 3 × 25 × 2) / (16 × 2 × 441 × 3)] = (41 × 5) / (4 × 21) = 205/84.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 53 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-054",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Profit and Loss",
+      "question": "Renu loses 15% by selling an article A for ₹382.50 and gains 12% by selling article B for ₹616. If she sells both articles for ₹1,180, then her percentage gain is:",
+      "options": {
+        "A": "16.5%",
+        "B": "17%",
+        "C": "17.5%",
+        "D": "18%"
+      },
+      "answer": "D",
+      "explanation": "Cost prices are 382.50/0.85 = ₹450 and 616/1.12 = ₹550 (total ₹1,000). Selling for ₹1,180 yields a 180/1000 = 18% gain.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 54 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-055",
+      "section": "MATH",
+      "kind": "pedagogy",
+      "topic": "Methods of Teaching",
+      "question": "\"While teaching the concept of 'Discount on items' a teacher can plan a trip to a local market.\" The most appropriate reason for this is:",
+      "options": {
+        "A": "It would provide opportunity to the students to formally learn the mathematical concepts.",
+        "B": "It would provide opportunity to students to see different advertisements related to 'sales' and to discuss with shopkeepers how to calculate it.",
+        "C": "It would be a time for enjoyment for both teacher and students.",
+        "D": "It is mandatory to have such type of field trip as suggested by National Curriculum Framework 2005."
+      },
+      "answer": "B",
+      "explanation": "Observing real sale advertisements and discussing discount calculations with shopkeepers connects mathematics to everyday life.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 55 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-056",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Exponents",
+      "question": "If x/y = (−1/3)⁻³ ÷ (2/3)⁻⁴, then the value of (x/y + y/x)⁻¹ × (y/x)⁻¹ is:",
+      "options": {
+        "A": "165/48",
+        "B": "155/3",
+        "C": "145/9",
+        "D": "265/9"
+      },
+      "answer": "C",
+      "explanation": "Official key: Z (All/Bonus). Evaluating x/y = (−27) ÷ (81/16) = −16/3 gives a result not matching the printed options, so marks were awarded to all candidates.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 56 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-057",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Lines and Angles",
+      "question": "If (2x − 10°) and (3x − 50°) are complementary angles, then the value of (4x + 40°) is:",
+      "options": {
+        "A": "120°",
+        "B": "150°",
+        "C": "160°",
+        "D": "180°"
+      },
+      "answer": "C",
+      "explanation": "(2x − 10°) + (3x − 50°) = 90° gives 5x = 150°, so x = 30° and 4x + 40° = 160°.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 57 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-058",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Quadrilaterals",
+      "question": "In a quadrilateral ABCD, if AB ∥ DC, ∠B = 70° and AB = CD, then:",
+      "options": {
+        "A": "∠A = 70°, ∠C = 70°",
+        "B": "∠A = 70°, ∠D = 110°",
+        "C": "∠C = 70°, ∠D = 110°",
+        "D": "∠A = 110°, ∠C = 110°"
+      },
+      "answer": "D",
+      "explanation": "Since one pair of opposite sides is equal and parallel, ABCD is a parallelogram; adjacent angles to ∠B = 70° are ∠A = 110° and ∠C = 110°.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 58 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-059",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Data Handling",
+      "question": "The following observations have been written in ascending order: 28, 31, 47, 51, a, a + 3, 71, 74, 78, 90. If the median of the data is 61.5, then the mean of the data is:",
+      "options": {
+        "A": "58.1",
+        "B": "58.4",
+        "C": "59.2",
+        "D": "59.3"
+      },
+      "answer": "D",
+      "explanation": "(a + a + 3)/2 = 61.5 gives a = 60 and a + 3 = 63. The sum of all 10 values is 593, so the mean is 59.3.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 59 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-060",
+      "section": "MATH",
+      "kind": "content",
+      "topic": "Linear Equations",
+      "question": "If 5(3x + 4) − 8(6x + 7) = 9x − 8, then what is the value of (3x + 4)?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "C",
+      "explanation": "15x + 20 − 48x − 56 = 9x − 8 gives −42x = 28, so x = −2/3 and 3x + 4 = −2 + 4 = 2.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 60 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-061",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Acids and Bases",
+      "question": "Four test tubes A (glucose solution), B (turmeric solution), C (detergent solution), and D (pure water) are tested with blue litmus, red litmus, and phenolphthalein:\n(i) A: blue litmus remains blue, red turns blue, phenolphthalein turns pink\n(ii) B: blue litmus turns red, red remains red, phenolphthalein colourless\n(iii) C: blue litmus remains blue, red turns blue, phenolphthalein turns pink\n(iv) D: blue litmus remains blue, red turns blue, phenolphthalein colourless",
+      "options": {
+        "A": "(i) and (ii) are correct.",
+        "B": "(ii) and (iii) are correct.",
+        "C": "(i) and (iii) are correct.",
+        "D": "(ii) and (iv) are correct."
+      },
+      "answer": "C",
+      "explanation": "Official key: Z (All/Bonus). Detergent solution (C) is basic so (iii) is correct, while glucose and pure water are neutral; because no option lists only (iii), marks were awarded to all.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 61 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-062",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Metals",
+      "question": "Samples of 4 metals A, B, C and D were added to salt solutions separately:\n- A: No change with FeSO₄, green deposit with CuSO₄\n- B: Grey deposit with FeSO₄, brown deposit with CuSO₄, no change with ZnSO₄\n- C: No change with CuSO₄\n- D: Brown deposit with FeSO₄, white coating on metal with ZnSO₄\nWhat is the order of reactivities of these metals?",
+      "options": {
+        "A": "C < A < B < D",
+        "B": "A < C < B < D",
+        "C": "D < B < A < C",
+        "D": "C < A < D < B"
+      },
+      "answer": "A",
+      "explanation": "C is less reactive than Cu; A displaces Cu but not Fe; B displaces Fe but not Zn; D displaces Zn. Hence C < A < B < D.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 62 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-063",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Science Teaching",
+      "question": "Which of the following will NOT contribute to professional development of science teachers?",
+      "options": {
+        "A": "Cultivation of hobbies in areas related to science such as robotics and electronics.",
+        "B": "Regular meetings with teachers from neighbouring schools.",
+        "C": "Regular reading of science content given in science textbooks.",
+        "D": "Visits to planetariums, industries and science museums."
+      },
+      "answer": "C",
+      "explanation": "Professional growth requires broadening horizons through peer collaboration, hobbies, and visits—not merely rereading school textbooks.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 63 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-064",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Human Body",
+      "question": "Match the hormones in Column A with their deficiency disease in Column B:\n(a) Adrenal hormone — (i) Dwarfism\n(b) Growth hormone — (ii) Goitre\n(c) Thyroxine — (iii) Diabetes\n(d) Insulin — (iv) Salt imbalance",
+      "options": {
+        "A": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+        "B": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+        "C": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+        "D": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+      },
+      "answer": "C",
+      "explanation": "Adrenal hormone regulates salt balance, growth hormone prevents dwarfism, thyroxine prevents goitre, and insulin prevents diabetes.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 64 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-065",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Separation of Substances",
+      "question": "Which of the following cannot be separated by Crystallization?",
+      "options": {
+        "A": "Harvesting salt from impure sample",
+        "B": "Separation of Alum from impure sample",
+        "C": "Mixture of Zinc chloride and Lead (II) chloride",
+        "D": "Solution of methyl alcohol and potassium permanganate"
+      },
+      "answer": "D",
+      "explanation": "Potassium permanganate is a strong oxidizing agent that reacts chemically with methyl alcohol, so they cannot be separated by simple crystallization.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 65 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-066",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Process Skills",
+      "question": "A teacher is doing an activity on density. Students observe that a steel spoon sinks in water but a steel bowl floats. She asks students, 'why do you think the bowl did not sink? What will make it sink?' Which of the following process skills is the teacher trying to develop among her learners?",
+      "options": {
+        "A": "Hypothesizing",
+        "B": "Observing",
+        "C": "Experimenting",
+        "D": "Inferring"
+      },
+      "answer": "A",
+      "explanation": "Asking students to propose testable explanations for why the bowl floats and what would make it sink builds hypothesizing.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 66 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-067",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Nature of Science",
+      "question": "French scientist Henri Becquerel left a phosphorescent crystal on a photographic plate in a dark drawer during a stormy day in 1896 and later noticed the plate was 'fogged' even without sunlight. What does this illustrate about science?",
+      "options": {
+        "A": "Scientific discovery can be serendipitous.",
+        "B": "Science is a solitary pursuit.",
+        "C": "Scientific knowledge is tentative.",
+        "D": "Science is procedural more than creative."
+      },
+      "answer": "A",
+      "explanation": "Becquerel's accidental discovery of radioactivity shows how chance observations (serendipity) can lead to major scientific breakthroughs.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 67 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-068",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Heat",
+      "question": "Sana and Priya measure their body temperature using thermometers. Sana recorded her body temperature to be 98.6°F while Priya recorded hers to be 38.4°C. Which of the following statements is true?",
+      "options": {
+        "A": "Body temperature of Sana is more than that of Priya.",
+        "B": "Body temperature of Priya is more than that of Sana.",
+        "C": "Both Sana and Priya have same body temperature.",
+        "D": "Both Sana and Priya are suffering from fever."
+      },
+      "answer": "B",
+      "explanation": "98.6°F equals 37°C, which is lower than Priya's 38.4°C.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 68 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-069",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Nature of Science",
+      "question": "Which of the following attributes would you associate with 'Scientific temper'?\n(A) Perseverance in carrying out scientific investigations.\n(B) Creativity in coming up with big problems to be investigated and breaking them down into smaller 'solvable' parts.\n(C) Scepticism towards non-scientific beliefs.\n(D) Commitment towards cultural preservation.",
+      "options": {
+        "A": "(A), (B) and (D)",
+        "B": "(A), (B) and (C)",
+        "C": "(A), (C) and (D)",
+        "D": "(A), (B), (C) and (D)"
+      },
+      "answer": "B",
+      "explanation": "Scientific temper involves perseverance, creative inquiry, and healthy scepticism toward unverified claims.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 69 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-070",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Force and Motion",
+      "question": "Consider the two statements S₁ and S₂:\nS₁: Non-zero work has to be done on a moving particle to change its momentum.\nS₂: To change momentum of a particle, a non-zero net force should act on it.",
+      "options": {
+        "A": "S₁ is true but S₂ is false.",
+        "B": "S₁ is false but S₂ is true.",
+        "C": "Both S₁ and S₂ are true.",
+        "D": "Both S₁ and S₂ are false."
+      },
+      "answer": "B",
+      "explanation": "In uniform circular motion, centripetal force changes momentum's direction while doing zero work; hence S₁ is false and S₂ is true.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 70 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-071",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Science Teaching",
+      "question": "Which of the following tasks would be least suitable for developing an understanding of the relationship of science with society among learners?",
+      "options": {
+        "A": "Debate on nuclear energy",
+        "B": "Group project on latest developments in science and technology",
+        "C": "Concept map on sources of energy",
+        "D": "Poster competition on contribution of Indian scientists to the World"
+      },
+      "answer": "C",
+      "explanation": "A concept map on energy sources focuses primarily on classifying scientific content rather than exploring societal impact.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 71 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-072",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Electricity",
+      "question": "The free ends of an electric circuit comprising a cell and switch are connected one by one to wires A, B, C and D:\n- A: length 10 cm, area 10 × 10⁻⁸ m²\n- B: length 10 cm, area 8 × 10⁻⁸ m²\n- C: length 12 cm, area 6 × 10⁻⁸ m²\n- D: length 5 cm, area 10 × 10⁻⁸ m²\nWhich of these wires would produce the least amount of heat?",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "C",
+      "explanation": "For a fixed cell voltage V, heat produced is V²t/R. Wire C is longest and thinnest, giving the highest resistance R and thus the least heat.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 72 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-073",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Human Body",
+      "question": "Assertion (A): Small intestine is the site of complete digestion of food.\nReasoning (R): Villi have a large surface area which helps the small intestine in absorption of food.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct reasoning for (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct reasoning for (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "A",
+      "explanation": "Digestion is completed in the small intestine and villi maximize surface area for absorbing digested nutrients (official key: A).",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 73 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-074",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Nature of Science",
+      "question": "While discussing about nature of Science in his class, a teacher makes the following remark: 'A scientist is open-minded'. What does this remark highlight about scientists?",
+      "options": {
+        "A": "They constantly come up with new ideas.",
+        "B": "They also consider ideas which go against their own ideas.",
+        "C": "They openly share their ideas with everyone.",
+        "D": "They do not agree with the views of other scientists."
+      },
+      "answer": "B",
+      "explanation": "Open-mindedness means remaining willing to evaluate evidence and perspectives that challenge one's own hypotheses.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 74 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-075",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Animals",
+      "question": "Match the animal with its mode of feeding:\n(a) Housefly — (i) Biting and chewing\n(b) Humming bird — (ii) Sucking\n(c) Cockroach — (iii) Sponging\n(d) Infants — (iv) Suckling",
+      "options": {
+        "A": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+        "B": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+        "C": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+        "D": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+      },
+      "answer": "B",
+      "explanation": "Houseflies feed by sponging, hummingbirds by sucking nectar, cockroaches by biting and chewing, and human infants by suckling.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 75 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-076",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Chemistry in Daily Life",
+      "question": "Which of the following is a mismatched set?",
+      "options": {
+        "A": "Plaster of Paris — CaSO₄·½H₂O — Used in coating walls",
+        "B": "Gypsum — CaSO₄·2H₂O — Used in Dentistry",
+        "C": "Bleaching powder — CaOCl₂ — Used in Laundry",
+        "D": "Slaked lime — CaO — Used for lowering the acidity of soil"
+      },
+      "answer": "D",
+      "explanation": "CaO is quicklime; slaked lime is calcium hydroxide, Ca(OH)₂.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 76 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-077",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Science Teaching",
+      "question": "In a science class, Mr. Sumit filled a glass with water, covered it with a thick paper sheet, and carefully inverted it. Learners were surprised that the paper stuck and water did not spill, offering various guesses. What was the objective of doing this task?\n(A) Help learners to understand that experiments are the principal route to scientific knowledge.\n(B) Encourage learners to construct explanations based on their observations.\n(C) Encourage learners to ask questions.",
+      "options": {
+        "A": "(A) and (B)",
+        "B": "(B) and (C)",
+        "C": "(C) and (A)",
+        "D": "(A), (B) and (C)"
+      },
+      "answer": "D",
+      "explanation": "A discrepant demonstration sparks curiosity and questions, prompts observation-based explanations, and shows the central role of experimentation.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 77 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-078",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Microorganisms",
+      "question": "Assertion (A): While preparing a dough for bread, baking powder is added along with yeast to facilitate fermentation.\nReasoning (R): Baking powder acts as food for yeast.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct reasoning for (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct reasoning for (A).",
+        "C": "(A) is false but (R) is true.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "D",
+      "explanation": "Sugar (not baking powder) is added as food for yeast during bread fermentation, so both statements are false.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 78 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-079",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Nature of Science",
+      "question": "'There was a belief that all living beings on earth were created by God. However, Darwin and Wallace came up with the idea that life forms evolved on the earth from previously existing forms of life.' What does the above excerpt illustrate about the nature of Science?",
+      "options": {
+        "A": "Science is value neutral.",
+        "B": "Science progresses by following the scientific method.",
+        "C": "Science is tentative.",
+        "D": "Science is interdisciplinary."
+      },
+      "answer": "C",
+      "explanation": "Replacing older ideas with new evidence-based explanations illustrates that scientific knowledge is tentative and open to revision.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 79 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-080",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Science Teaching",
+      "question": "A student has an alternative conception that air contracts on heating. Which of the following strategies would you adopt to challenge this alternative conception?",
+      "options": {
+        "A": "Explain the difference between conduction and convection to illustrate that air is a poor conductor of heat.",
+        "B": "Ask students to do an activity which involves filling a plastic bottle to half of its capacity with very hot water, capping tightly and keeping it aside for few minutes. Ask students to note down the observations.",
+        "C": "Ask students to refer to the textbook for examples from daily life where air expands on heating.",
+        "D": "Ask the students to attach a deflated balloon to the mouth of a bottle containing air and place the bottle in water bath containing boiling water and note down the observations."
+      },
+      "answer": "D",
+      "explanation": "Watching the deflated balloon inflate when the air inside the bottle is heated directly disproves the misconception through observation.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 80 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-081",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Reproduction",
+      "question": "Which method of reproduction is common to fungus, moss and fern?",
+      "options": {
+        "A": "Budding",
+        "B": "Fragmentation",
+        "C": "Spore formation",
+        "D": "Regeneration"
+      },
+      "answer": "C",
+      "explanation": "Fungi, mosses, and ferns all reproduce asexually by producing spores.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 81 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-082",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Metals",
+      "question": "Identify the metals A, B and C on the basis of their reaction with water:\nA — reacts violently with cold water\nB — reacts with steam only\nC — does not react with water",
+      "options": {
+        "A": "Potassium, Iron, Copper",
+        "B": "Sodium, Copper, Aluminium",
+        "C": "Calcium, Zinc, Iron",
+        "D": "Magnesium, Aluminium, Silver"
+      },
+      "answer": "A",
+      "explanation": "Potassium reacts violently with cold water, iron reacts only with steam, and copper does not react with water at all.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 82 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-083",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Microorganisms",
+      "question": "Match the organism in Column A with its action in Column B:\n(a) Yeast — (i) Causing cholera\n(b) Protozoan — (ii) Causing AIDS\n(c) Bacteria — (iii) Producing antibodies\n(d) Virus — (iv) Baking of bread / (v) Causing malaria",
+      "options": {
+        "A": "(a)-(iv), (b)-(v), (c)-(i), (d)-(ii)",
+        "B": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(v)",
+        "C": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(v)",
+        "D": "(a)-(i), (b)-(v), (c)-(iii), (d)-(ii)"
+      },
+      "answer": "A",
+      "explanation": "Yeast is used in baking bread, protozoans cause malaria, bacteria cause cholera, and viruses cause AIDS.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 83 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-084",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Waste Water",
+      "question": "Which of the following is not done during the process of treatment of waste water?",
+      "options": {
+        "A": "Sludge is scraped out and skimmer removes the grease.",
+        "B": "Waste water enters a grit and sand removal tank.",
+        "C": "Inorganic impurities such as nitrates and phosphates are removed by chlorination.",
+        "D": "Sand, grit and pebbles are made to settle by decreasing the speed of waste water."
+      },
+      "answer": "C",
+      "explanation": "Chlorination disinfects water by killing microbes; it does not remove inorganic impurities like nitrates and phosphates.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 84 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-085",
+      "section": "SCI",
+      "kind": "pedagogy",
+      "topic": "Science Teaching",
+      "question": "Assertion (A): Science textbooks should include biographies of scientists.\nReasoning (R): Narrating biographies of great scientists inspires students to learn how scientists make discoveries by following a universal scientific method.",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct reasoning for (A).",
+        "B": "Both (A) and (R) are true but (R) is not the correct reasoning for (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "Both (A) and (R) are false."
+      },
+      "answer": "C",
+      "explanation": "Biographies humanize science, but there is no single universal step-by-step scientific method followed by all scientists.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 85 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-086",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Winds and Storms",
+      "question": "Which of the following statements is true regarding cyclones?",
+      "options": {
+        "A": "Warm air rises and low pressure is created.",
+        "B": "Cool air rises and low pressure is created.",
+        "C": "Warm air rises and high pressure is created.",
+        "D": "Cool air rises and high pressure is created."
+      },
+      "answer": "A",
+      "explanation": "Warm, moist air rises over warm ocean waters, creating a low-pressure centre into which surrounding air rushes.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 86 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-087",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Physical and Chemical Changes",
+      "question": "Read the following processes:\nProcess A: Galvanization to prevent rusting.\nProcess B: Electroplating of copper.",
+      "options": {
+        "A": "Process A is a physical change and B is a chemical change.",
+        "B": "Process A is a chemical change and B is a physical change.",
+        "C": "Both the processes A and B are physical changes.",
+        "D": "Both the processes A and B are chemical changes."
+      },
+      "answer": "A",
+      "explanation": "Hot-dip galvanization coats iron with zinc without forming a new substance (physical change), whereas electroplating uses an electrochemical reaction (chemical change).",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 87 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-088",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Light",
+      "question": "A ray of light travels from an optically denser medium to an optically rarer medium. What will be the change in the frequency of light?",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease",
+        "C": "No Change",
+        "D": "First increase and then decrease"
+      },
+      "answer": "C",
+      "explanation": "Frequency depends only on the light source and remains unchanged when light moves from one medium to another.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 88 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-089",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Soil",
+      "question": "Choose the correct statements from the given set of statements:\n(A) Clayey soil contains sand and silt.\n(B) Percolation of water is faster in loamy soil than clayey soil.\n(C) Sandy soil has a greater proportion of big particles.\n(D) Loamy soil contains humus.",
+      "options": {
+        "A": "(A) and (B)",
+        "B": "(B) and (C)",
+        "C": "(C) and (D)",
+        "D": "(A) and (D)"
+      },
+      "answer": "B",
+      "explanation": "Official key: Z (All/Bonus). Statements (B), (C), and (D) are all correct, making both B and C valid; hence CBSE awarded marks to all.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 89 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-090",
+      "section": "SCI",
+      "kind": "content",
+      "topic": "Heat",
+      "question": "Which of the following parts of the solar cooker is responsible for greenhouse effect?",
+      "options": {
+        "A": "Mirror",
+        "B": "Outer cover of the solar cooker",
+        "C": "Glass sheet",
+        "D": "Black coloured coating inside the box"
+      },
+      "answer": "C",
+      "explanation": "The glass sheet lets solar radiation enter while trapping infrared heat radiation inside the cooker.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 90 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-091",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Grammar",
+      "passageId": "eng-p1",
+      "question": "Identify the clause of the underlined part of the sentence:\nChemical pesticides, *which damage the eggs of pelicans*, devastate the sea birds.",
+      "options": {
+        "A": "Adverb clause",
+        "B": "Adjective clause",
+        "C": "Noun clause",
+        "D": "Principal clause"
+      },
+      "answer": "B",
+      "explanation": "The relative clause 'which damage the eggs of pelicans' modifies the noun 'Chemical pesticides', making it an adjective clause.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 91 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-092",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Reading Comprehension",
+      "passageId": "eng-p1",
+      "question": "How does the brown pelican catch the fish?",
+      "options": {
+        "A": "By diving on the fish from above.",
+        "B": "By storing the fish in their pouch.",
+        "C": "By beating their wings.",
+        "D": "By cornering the fish into low waters."
+      },
+      "answer": "A",
+      "explanation": "The passage states: 'The brown pelican, on the other hand, dives on the fish from above and traps them in its bill.'",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 92 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-093",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Reading Comprehension",
+      "passageId": "eng-p1",
+      "question": "Pelicans beat their wings over water also to",
+      "options": {
+        "A": "dive on the fish",
+        "B": "push the fish towards the shallow water",
+        "C": "help their short legs",
+        "D": "swallow the fish"
+      },
+      "answer": "B",
+      "explanation": "The passage explains they 'drive fish into shallow water by beating their wings on the surface.'",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 93 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-094",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Reading Comprehension",
+      "passageId": "eng-p1",
+      "question": "Pelicans usually live near",
+      "options": {
+        "A": "cities",
+        "B": "in North America",
+        "C": "water bodies",
+        "D": "in colonies"
+      },
+      "answer": "C",
+      "explanation": "The passage notes they are found along coastlines, lakes, and rivers—all water bodies.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 94 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-095",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Grammar",
+      "passageId": "eng-p1",
+      "question": "Identify the clause in the underlined part of the sentence:\n*When the fish collect in the shallows*, the pelicans simply scoop them up.",
+      "options": {
+        "A": "Adverb clause of manner",
+        "B": "Adverb clause of purpose",
+        "C": "Adverb clause of place",
+        "D": "Adverb clause of time"
+      },
+      "answer": "D",
+      "explanation": "Introduced by 'When', the clause specifies the time of the action, making it an adverb clause of time.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 95 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-096",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Vocabulary",
+      "passageId": "eng-p1",
+      "question": "Which one of the following words is most similar in meaning to the word, 'splendid'?",
+      "options": {
+        "A": "huge",
+        "B": "high",
+        "C": "magnificent",
+        "D": "ordinary"
+      },
+      "answer": "C",
+      "explanation": "'Splendid' means impressive or grand, which is closest in meaning to 'magnificent'.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 96 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-097",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Reading Comprehension",
+      "passageId": "eng-p1",
+      "question": "Pelicans' webbed feet make them",
+      "options": {
+        "A": "have their toes tied.",
+        "B": "look awkward on land.",
+        "C": "powerful swimmers.",
+        "D": "look large with short legs."
+      },
+      "answer": "C",
+      "explanation": "The passage says: 'Once in water, they are strong swimmers, thanks to their webbed feet.'",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 97 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-098",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Vocabulary",
+      "passageId": "eng-p1",
+      "question": "Which one of the following words is most opposite in meaning to the word, 'retrieve'?",
+      "options": {
+        "A": "recover",
+        "B": "rectify",
+        "C": "remedy",
+        "D": "abandon"
+      },
+      "answer": "D",
+      "explanation": "'Retrieve' means to get back or recover, so its opposite is 'abandon'.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 98 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-099",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Reading Comprehension",
+      "passageId": "eng-p1",
+      "question": "Study the following statements:\n(A) The baby pelicans pick their food from their parents' pouches.\n(B) The fish are kept in the pouches and eaten when the pelicans feel hungry.",
+      "options": {
+        "A": "(A) is right and (B) is wrong.",
+        "B": "(B) is right and (A) is wrong.",
+        "C": "Both (A) and (B) are right.",
+        "D": "Both (A) and (B) are wrong."
+      },
+      "answer": "D",
+      "explanation": "The passage says young pelicans take food from their parents' throats (not pouches) and pelicans do not store fish in their pouches.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 99 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-100",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Poetry",
+      "passageId": "eng-p2",
+      "question": "'A butterfly unfolding its drinking straws'. Which figure of speech is used in the above line?",
+      "options": {
+        "A": "alliteration",
+        "B": "simile",
+        "C": "metaphor",
+        "D": "imagery"
+      },
+      "answer": "C",
+      "explanation": "The butterfly's proboscis is directly called 'drinking straws' without using 'like' or 'as', which is a metaphor.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 100 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-101",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Poetry",
+      "passageId": "eng-p2",
+      "question": "Which surprises do the meadows not hold for us?",
+      "options": {
+        "A": "softness of the grass",
+        "B": "soft murmur of the stream",
+        "C": "hopping of a frog out of the brook",
+        "D": "a butterfly feeding on nectar"
+      },
+      "answer": "C",
+      "explanation": "The poem mentions velvet grass, a brook, a butterfly, and a hopping rabbit, but no frog.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 101 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-102",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Poetry",
+      "passageId": "eng-p2",
+      "question": "According to the poem, which of the following kinds of house is NOT found in the meadows?",
+      "options": {
+        "A": "burrows",
+        "B": "ant's mound",
+        "C": "nest",
+        "D": "stable"
+      },
+      "answer": "D",
+      "explanation": "The final stanza lists burrows, a nest, and the ant's mound, but not a stable.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 102 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-103",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Poetry",
+      "passageId": "eng-p2",
+      "question": "What does the poet mean by 'velvet grass'?",
+      "options": {
+        "A": "the carpet of velvet",
+        "B": "grass shining like velvet",
+        "C": "grass as soft as velvet",
+        "D": "grass made of velvet thread"
+      },
+      "answer": "C",
+      "explanation": "'Velvet grass' describes grass that feels as soft as velvet underfoot.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 103 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-104",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Poetry",
+      "passageId": "eng-p2",
+      "question": "Study the following statements:\n(A) The rabbit is hiding in a burrow.\n(B) The buttercup is tempting a butterfly.",
+      "options": {
+        "A": "(A) is right and (B) is wrong.",
+        "B": "(B) is right and (A) is wrong.",
+        "C": "Both (A) and (B) are right.",
+        "D": "Both (A) and (B) are wrong."
+      },
+      "answer": "B",
+      "explanation": "The poem says the rabbit is sitting still in the open (not hiding in a burrow), while the butterfly rests on the buttercup to sip its nectar.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 104 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-105",
+      "section": "ENG",
+      "kind": "content",
+      "topic": "Poetry",
+      "passageId": "eng-p2",
+      "question": "How will you find a rabbit?",
+      "options": {
+        "A": "When he is in his burrow",
+        "B": "When he is sitting still",
+        "C": "When he hops",
+        "D": "When he is sleeping"
+      },
+      "answer": "C",
+      "explanation": "The poem states: 'Though at first you may not see him, / When he hops you will.'",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 105 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-106",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Writing",
+      "question": "Which one of the following does not come under institutional writing?",
+      "options": {
+        "A": "Notes of Condolence",
+        "B": "Business letter",
+        "C": "Curriculum Vitae",
+        "D": "Reviews"
+      },
+      "answer": "A",
+      "explanation": "Notes of condolence are personal correspondence, whereas business letters, CVs, and formal reviews serve institutional or public functions.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 106 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-107",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Language Acquisition",
+      "question": "What is the innateness hypothesis in language acquisition and language learning?",
+      "options": {
+        "A": "It rejects the idea that all languages have grammars and all children learn them in their own way.",
+        "B": "It believes that all human beings can learn languages through physical drilling and conditioning.",
+        "C": "It believes that all human beings possess language knowledge at birth.",
+        "D": "It believes that language is learned as a result of habit formation."
+      },
+      "answer": "C",
+      "explanation": "Chomsky's innateness hypothesis proposes that humans are born with an innate biological capacity (Universal Grammar) for language.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 107 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-108",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Teaching Approaches",
+      "question": "What does 'content-oriented language inputs' refer to?",
+      "options": {
+        "A": "language input, which focuses on how language is used",
+        "B": "presentation of the inputs and its processes",
+        "C": "language inputs that focus on information",
+        "D": "vocabulary, pronunciation, grammar, etc."
+      },
+      "answer": "C",
+      "explanation": "Content-oriented input focuses on conveying information or meaning, whereas form-oriented input focuses on grammar, vocabulary, and pronunciation.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 108 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-109",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Teaching Approaches",
+      "question": "Which approach to language teaching advocates words and word chunks as the foundation for language learning?",
+      "options": {
+        "A": "Task based language learning",
+        "B": "Communicative approach",
+        "C": "Lexical approach",
+        "D": "Grammar translation method"
+      },
+      "answer": "C",
+      "explanation": "The lexical approach emphasizes vocabulary, collocations, and multi-word chunks as the building blocks of language.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 109 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-110",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Multilingualism",
+      "question": "Which of the following is NOT the aim of multilingualism in school education?",
+      "options": {
+        "A": "Making use of the languages of learners for teaching-learning in school.",
+        "B": "Learning of the mother tongue as a language and as medium of learning, as far as possible.",
+        "C": "Learning of mother tongue, Hindi and English under three language formula.",
+        "D": "All children begin their schooling with their mother tongue and move on to add many (at least two more) languages."
+      },
+      "answer": "C",
+      "explanation": "The three-language formula does not mandate Hindi and English specifically for every state; it promotes flexibility with mother tongue plus two additional languages.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 110 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-111",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Reading Skills",
+      "question": "Vani is reading an article in order to get a general overview of the text. What is her reading known as?",
+      "options": {
+        "A": "Drawing Inference",
+        "B": "Scanning",
+        "C": "Skimming",
+        "D": "Critical reading"
+      },
+      "answer": "C",
+      "explanation": "Skimming is reading quickly to grasp the overall gist or general overview of a text.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 111 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-112",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Assessment",
+      "question": "Select two appropriate statements to promote school-based assessment:\n(a) It helps in the promotion of autonomy among both learners and teachers.\n(b) It gives scope for the school to plan on their own.\n(c) It takes away the examination board's power.\n(d) It does not involve learner as an active participant in the processes of planning the assessment.",
+      "options": {
+        "A": "(a) and (b)",
+        "B": "(b) and (c)",
+        "C": "(c) and (d)",
+        "D": "(d) and (a)"
+      },
+      "answer": "A",
+      "explanation": "School-based assessment empowers schools, teachers, and learners with greater autonomy and flexibility in planning assessments.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 112 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-113",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Teaching Approaches",
+      "question": "Which educational philosophy advocates the following?\nLearning environments such as real-world settings or case-based learning are used instead of predetermined sequences of instruction.",
+      "options": {
+        "A": "Nativism",
+        "B": "Constructivism",
+        "C": "Audiolingualism",
+        "D": "Cognitivism"
+      },
+      "answer": "B",
+      "explanation": "Constructivism emphasizes authentic, real-world contexts and case-based exploration over rigid, predetermined instruction.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 113 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-114",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Language Learning",
+      "question": "Rahul, a learner of class VI while learning a new grammatical form is able to connect what he has already learned. Which of the following strategies comes from this?",
+      "options": {
+        "A": "Heuristic strategies",
+        "B": "Cognitive strategies",
+        "C": "Metacognitive strategies",
+        "D": "Both cognitive and metacognitive strategies"
+      },
+      "answer": "B",
+      "explanation": "Linking new grammatical forms directly to prior knowledge to process and internalize them is a cognitive strategy.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 114 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-115",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Listening",
+      "question": "A teacher of class VII reads out a short text of seven sentences. Then she asks her learners to listen to it carefully and recreate the text nearer to it, not exactly the same text. What is this strategy known as?",
+      "options": {
+        "A": "Schema creation",
+        "B": "Top-down strategy",
+        "C": "Bottom-up strategy",
+        "D": "Paragraph dictation"
+      },
+      "answer": "D",
+      "explanation": "Listening to a short passage and reconstructing its meaning in one's own words (rather than verbatim) is paragraph dictation (dictogloss).",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 115 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-116",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Curriculum",
+      "question": "Which of the following is true in terms of the objectives of Learning Outcomes?\n(a) promote competency-based learning rather than content focused learning.\n(b) enable learners to master the language skills necessary to become creative users of language.\n(c) master the content and be able to apply it later.\n(d) enable learners to learn to use language for specific purposes.",
+      "options": {
+        "A": "(c) alone is true",
+        "B": "(b) and (c) are true",
+        "C": "(d) and (c) are true",
+        "D": "(a) and (d) are true"
+      },
+      "answer": "D",
+      "explanation": "Learning outcomes focus on competency-based education and purposeful use of language rather than mere content mastery.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 116 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-117",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Grammar",
+      "question": "Which of the following statements best describes 'procedural knowledge' in the context of learning grammar?",
+      "options": {
+        "A": "knowing about the form.",
+        "B": "knowing what a grammatical form is and using it.",
+        "C": "learning the rules of grammar and reproduce it later.",
+        "D": "Understanding how a grammatical form works from a grammar book."
+      },
+      "answer": "B",
+      "explanation": "Procedural knowledge refers to knowing how to actively use a grammatical structure in communication, not just reciting rules.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 117 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-118",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Language Skills",
+      "question": "Mrs. Usha Rani, a teacher of English at the Government High School, supports her learners to speak the English language by making them use the language for day-to-day purposes and by teaching them formulaic usages. What does she attempt to develop in her learners?",
+      "options": {
+        "A": "Communication Skills",
+        "B": "Interpersonal Skills",
+        "C": "Cognitive Academic Language Proficiency",
+        "D": "Basic Interpersonal Communication Skills"
+      },
+      "answer": "D",
+      "explanation": "Everyday conversational fluency and social expressions constitute Basic Interpersonal Communication Skills (BICS).",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 118 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-119",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Assessment",
+      "question": "A teacher collects a particular pattern of errors of learners of class VII and discusses them once a month to make her learners aware of their errors. She does not reveal who committed those errors. She also asks her learners to reflect on their errors. What is this practice known as?",
+      "options": {
+        "A": "Study and engagement with grammar",
+        "B": "Teaching grammar",
+        "C": "Providing feedback",
+        "D": "Error analysis"
+      },
+      "answer": "D",
+      "explanation": "Official key: F (both C and D accepted). Collecting and reflecting on recurring error patterns is error analysis and serves as constructive feedback.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 119 }
+    },
+    {
+      "id": "ctet-feb-2026-p2-j-120",
+      "section": "ENG",
+      "kind": "pedagogy",
+      "topic": "Vocabulary",
+      "question": "Words that we recognise when we hear or see them are known as:",
+      "options": {
+        "A": "Lexis",
+        "B": "Productive vocabulary",
+        "C": "Receptive vocabulary",
+        "D": "Engaging vocabulary"
+      },
+      "answer": "C",
+      "explanation": "Receptive vocabulary comprises words understood while listening or reading, whereas productive vocabulary covers words used in speaking and writing.",
+      "source": { "exam": "CTET Feb 2026", "set": "J", "qno": 120 }
+    }
+  ]
+}
