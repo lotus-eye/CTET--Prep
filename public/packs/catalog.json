@@ -1,6 +1,16 @@
 {
   "packs": [
     {
+      "packId": "ctet-feb-2026-p2-z",
+      "version": 2,
+      "title": "CTET Feb 2026 Paper II (Set Z)",
+      "url": "ctet-feb-2026-p2-z.json",
+      "paper": "II",
+      "questionCount": 120,
+      "description": "Paper II (Set Z), 7 February 2026: Child Development and Pedagogy, Mathematics, Science and English (Language-I), 30 questions each.",
+      "updatedAt": "2026-12-11"
+    },
+    {
       "packId": "ctet-feb-2026-p2-model",
       "version": 2,
       "title": "Practice Test",
