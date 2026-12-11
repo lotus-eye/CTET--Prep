@@ -4,16 +4,16 @@ import '@fontsource/noto-sans/latin-400.css'
 import '@fontsource/noto-sans/latin-500.css'
 import '@fontsource/noto-sans/latin-600.css'
 import '@fontsource/noto-sans/latin-700.css'
-import '@fontsource/noto-sans-devanagari/devanagari-400.css'
-import '@fontsource/noto-sans-devanagari/devanagari-600.css'
 import './styles.css'
 import App from './App'
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { initCatalog } from './lib/catalog'
+import { addDefaultPack } from './lib/defaultPack'
 import { initPwa } from './lib/pwa'
 
 initPwa()
 initCatalog()
+void addDefaultPack()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

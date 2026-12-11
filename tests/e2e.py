@@ -13,12 +13,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOTS = os.path.join(ROOT, "tests", "screenshots") + "/"
 os.makedirs(SHOTS, exist_ok=True)
 FIX = os.path.join(ROOT, "tests", "fixtures") + "/"
-sample = json.load(open(os.path.join(ROOT, "public", "packs", "sample-pack.json"), encoding="utf-8"))
+sample = json.load(open(FIX + "sample-pack.json", encoding="utf-8"))
 ANS = {}
 for q in sample["questions"]:
     ANS[q["question"]] = q["answer"]
-    if q.get("hi", {}).get("question"):
-        ANS[q["hi"]["question"]] = q["answer"]
 
 results = []
 errors = []
@@ -83,9 +81,31 @@ with sync_playwright() as p:
         user_agent="Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36",
     )
     # The test offers only the sample pack, whatever else is published.
-    with open(os.path.join(ROOT, "public", "packs", "catalog.json"), encoding="utf-8") as f:
-        listed = [p for p in json.load(f)["packs"] if p["url"] == "sample-pack.json"]
+    listed = [{"packId": sample["packId"], "version": sample["version"], "title": sample["title"], "url": "sample-pack.json", "paper": "both", "questionCount": len(sample["questions"])}]
     ctx.route("**/packs/catalog.json*", lambda r: r.fulfill(json={"packs": listed}))
+    ctx.route("**/packs/sample-pack.json*", lambda r: r.fulfill(json=sample))
+    # 0. A new person gets the built-in practice test without doing anything.
+    fresh = browser.new_context(viewport={"width": 360, "height": 760})
+    p0 = fresh.new_page()
+    p0.goto(BASE)
+    expect(p0.locator(".section-card")).to_have_count(4)
+    check("practice test is ready on first launch", "120 questions" in p0.locator(".topbar p").inner_text())
+    check("nothing is offered for download", p0.locator(".new-packs").count() == 0)
+    p0.locator(".tab", has_text="Packs").click()
+    p0.locator("button.pack", has_text="Practice Test").click()
+    p0.get_by_role("button", name="Remove pack").click()
+    p0.get_by_role("button", name="Remove", exact=True).click()
+    expect(p0.locator(".topbar h1")).to_have_text("Packs")
+    expect(p0.locator("button.pack")).to_have_count(0)
+    p0.goto(BASE)
+    p0.reload()
+    expect(p0.get_by_role("heading", name="Welcome")).to_be_visible()
+    p0.wait_for_timeout(1000)
+    check("a removed practice test stays removed", p0.locator(".section-card").count() == 0)
+    fresh.close()
+
+    # The rest runs on the sample pack, as if the built-in one had been removed.
+    ctx.add_init_script("localStorage.setItem('ctet-default-pack', '1')")
     page = ctx.new_page()
     page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
     page.on("pageerror", lambda e: errors.append(str(e)))
@@ -104,8 +124,8 @@ with sync_playwright() as p:
 
     # 2. Load sample pack
     page.get_by_role("button", name=re.compile(r"Get \d+ question pack")).click()
-    expect(page.locator(".section-card")).to_have_count(7)
-    check("sample pack imports 35 questions in 7 sections", "35 questions" in page.locator(".topbar p").inner_text())
+    expect(page.locator(".section-card")).to_have_count(6)
+    check("sample pack imports 30 questions in 6 sections", "30 questions" in page.locator(".topbar p").inner_text())
     shot(page, "02-home-sections")
     shot(page, "02b-home-full", full=True)
 
@@ -199,13 +219,13 @@ with sync_playwright() as p:
     check("broken pack: 2 good imported, 3 skipped", "2 questions" in txt and "3 questions skipped" in txt, txt.replace("\n", " | ")[:300])
     check("skip reasons are specific", "answer 'E' is not one of the options" in txt and "duplicate id" in txt and "explanation is missing" in txt)
     shot(page, "10-import-report")
-    page.set_input_files("[data-testid=file-input]", os.path.join(ROOT, "public", "packs", "sample-pack.json"))
+    page.set_input_files("[data-testid=file-input]", FIX + "sample-pack.json")
     expect(page.locator(".report").first).to_contain_text("Already installed")
     check("same version is ignored", True)
     page.set_input_files("[data-testid=file-input]", FIX + "sample-pack-v2.json")
     expect(page.locator(".report").first).to_contain_text("sample-pack-v2.json")
     t = page.locator(".report").first.inner_text()
-    check("v2 updates pack: 34 updated, 1 removed", "34 updated" in t and "1 removed" in t, t.replace("\n", " | "))
+    check("v2 updates pack: 29 updated, 1 removed", "29 updated" in t and "1 removed" in t, t.replace("\n", " | "))
 
     # progress survives the update
     tab(page, "Progress")
@@ -234,17 +254,8 @@ with sync_playwright() as p:
     expect(page.get_by_text('Added "Shared mini pack"')).to_be_visible()
     check("file shared to the app via share target is imported", True, status)
 
-    # 11. Hindi toggle on CDP question (practise sample pack in order)
-    page.locator("button.pack", has_text="Sample pack").click()
-    page.get_by_role("button", name=re.compile("^All questions")).click()
-    expect(page.get_by_role("button", name="हिंदी")).to_be_visible()
-    page.get_by_role("button", name="हिंदी").click()
-    check("Hindi toggle shows Hindi question", "पियाजे" in page.locator(".q-text").inner_text())
-    click_option(page, "D")
-    shot(page, "13-hindi-toggle")
-    close(page)
-
-    # 12. English passage + Hindi section
+    # 11. English passage
+    tab(page, "Study")
     page.locator(".section-card", has_text="English").click()
     page.get_by_role("radio", name=re.compile("Content")).click()
     page.get_by_role("button", name=re.compile("New questions")).click()
@@ -252,11 +263,6 @@ with sync_playwright() as p:
     vis = page.evaluate("() => { const r = document.querySelector('.q-text').getBoundingClientRect(); return r.top < innerHeight - 80 }")
     check("English question shows its passage and the question stays on screen", vis)
     shot(page, "14-passage")
-    close(page)
-    page.locator(".section-card", has_text="Hindi").click()
-    page.get_by_role("button", name=re.compile("New questions")).click()
-    click_option(page, current_answer(page))
-    shot(page, "15-hindi-section")
     close(page)
 
     # 13. XL text: nothing overflows on a 360px screen
@@ -329,7 +335,7 @@ with sync_playwright() as p:
     page.goto(BASE)
     page.reload()
     expect(page.locator(".section-card").first).to_be_visible(timeout=8000)
-    check("app opens offline with data", page.locator(".section-card").count() >= 7)
+    check("app opens offline with data", page.locator(".section-card").count() >= 6)
     page.locator(".section-card", has_text="Science").click()
     page.get_by_role("button", name=re.compile("All questions")).click()
     expect(page.locator(".q-text")).to_be_visible()

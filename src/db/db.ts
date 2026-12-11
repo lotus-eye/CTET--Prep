@@ -111,3 +111,17 @@ export function todayKey(d = new Date()): string {
   const day = String(d.getDate()).padStart(2, '0')
   return `${y}-${m}-${day}`
 }
+
+/** Earlier packs had a Hindi section, which the app no longer has. Remove it from devices that still hold it. */
+export async function dropOldLanguageQuestions(): Promise<void> {
+  await db.transaction('rw', [db.packs, db.questions], async () => {
+    const old = await db.questions.where('section').equals('HIN').toArray()
+    if (old.length === 0) return
+    await db.questions.bulkDelete(old.map((q) => q.id))
+    for (const packId of new Set(old.map((q) => q.packId))) {
+      const left = await db.questions.where('packId').equals(packId).count()
+      if (left) await db.packs.update(packId, { questionCount: left })
+      else await db.packs.delete(packId)
+    }
+  }).catch((e) => console.warn('Could not remove old questions', e))
+}

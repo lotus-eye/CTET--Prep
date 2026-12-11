@@ -96,13 +96,6 @@ export default function SettingsScreen() {
           ]}
         />
         <label className="toggle">
-          <span>
-            <b>Show Hindi first</b>
-            <small className="muted">When a question has a Hindi version</small>
-          </span>
-          <input type="checkbox" checked={s.hindi} onChange={(e) => updateSettings({ hindi: e.target.checked })} />
-        </label>
-        <label className="toggle">
           <b>Vibrate on a wrong answer</b>
           <input type="checkbox" checked={s.vibrate} onChange={(e) => updateSettings({ vibrate: e.target.checked })} />
         </label>

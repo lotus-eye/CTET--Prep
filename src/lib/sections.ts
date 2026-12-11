@@ -12,8 +12,7 @@ export const SECTIONS: SectionInfo[] = [
   { code: 'MATH', name: 'Mathematics', short: 'Maths', papers: 'Paper I & II' },
   { code: 'EVS', name: 'Environmental Studies', short: 'EVS', papers: 'Paper I' },
   { code: 'SST', name: 'Social Studies', short: 'Social St.', papers: 'Paper II' },
-  { code: 'ENG', name: 'English (Language)', short: 'English', papers: 'Paper I & II' },
-  { code: 'HIN', name: 'Hindi (Language)', short: 'Hindi', papers: 'Paper I & II' },
+  { code: 'ENG', name: 'English', short: 'English', papers: 'Paper I & II' },
 ]
 
 export function sectionInfo(code: string): SectionInfo {

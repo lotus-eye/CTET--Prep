@@ -43,13 +43,6 @@ export const questionSchema = z
       .max(200_000, 'image is too large (keep under 150 KB)')
       .optional(),
     passageId: z.string().optional(),
-    hi: z
-      .object({
-        question: z.string().optional(),
-        options: z.record(optionKey, z.string()).optional(),
-        explanation: z.string().optional(),
-      })
-      .optional(),
   })
   .superRefine((q, ctx) => {
     if (!(q.answer in q.options)) {
@@ -60,7 +53,6 @@ export const questionSchema = z
 export const passageSchema = z.object({
   title: z.string().optional(),
   text: nonEmpty,
-  hi: z.object({ title: z.string().optional(), text: z.string() }).optional(),
 })
 
 export const packHeaderSchema = z.object({

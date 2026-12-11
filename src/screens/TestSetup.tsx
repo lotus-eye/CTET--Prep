@@ -10,8 +10,8 @@ type Size = '15' | '30' | '60' | '150'
 
 /** Sections ticked to begin with. Other sections can still be added. */
 const PAPER_SECTIONS = {
-  I: ['CDP', 'MATH', 'EVS', 'ENG', 'HIN'],
-  II: ['CDP', 'MATH', 'SCI', 'ENG', 'HIN'],
+  I: ['CDP', 'MATH', 'EVS', 'ENG'],
+  II: ['CDP', 'MATH', 'SCI', 'ENG'],
 }
 
 export default function TestSetup() {

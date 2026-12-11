@@ -57,20 +57,6 @@
           "text": {
             "type": "string",
             "minLength": 1
-          },
-          "hi": {
-            "type": "object",
-            "properties": {
-              "title": {
-                "type": "string"
-              },
-              "text": {
-                "type": "string"
-              }
-            },
-            "required": [
-              "text"
-            ]
           }
         },
         "required": [
@@ -161,27 +147,6 @@
           },
           "passageId": {
             "type": "string"
-          },
-          "hi": {
-            "type": "object",
-            "properties": {
-              "question": {
-                "type": "string"
-              },
-              "options": {
-                "type": "object",
-                "propertyNames": {
-                  "type": "string",
-                  "pattern": "^[A-E]$"
-                },
-                "additionalProperties": {
-                  "type": "string"
-                }
-              },
-              "explanation": {
-                "type": "string"
-              }
-            }
           }
         },
         "required": [

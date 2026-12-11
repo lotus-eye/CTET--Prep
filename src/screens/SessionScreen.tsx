@@ -233,18 +233,12 @@ function QuestionView(props: {
 }) {
   const { q, chosen, index, total, isTest } = props
   const settings = useSettings()
-  const hasHindi = !!q.hi?.question
-  const [lang, setLang] = useState<'en' | 'hi'>(hasHindi && settings.hindi ? 'hi' : 'en')
   const progress = useLiveQuery(() => db.progress.get(q.id), [q.id])
   const flag = useLiveQuery(() => db.flags.get(q.id), [q.id])
   const [flagOpen, setFlagOpen] = useState(false)
   const explRef = useRef<HTMLDivElement>(null)
   const touch = useRef<{ x: number; y: number } | null>(null)
 
-  const hi = lang === 'hi' ? q.hi : undefined
-  const questionText = hi?.question || q.question
-  const optionText = (k: string) => hi?.options?.[k] || q.options[k]
-  const explanation = hi?.explanation || q.explanation
   const keys = Object.keys(q.options).sort()
   const answered = !!chosen
   const revealed = answered && !isTest
@@ -318,22 +312,17 @@ function QuestionView(props: {
 
       <div className="q-meta">
         <span>{meta.join(' · ')}</span>
-        {hasHindi && (
-          <button className="lang-btn" onClick={() => setLang(lang === 'en' ? 'hi' : 'en')}>
-            {lang === 'en' ? 'हिंदी' : 'English'}
-          </button>
-        )}
       </div>
 
       {q.passage && (
         <details className="passage" open={passageOpenByDefault}>
-          <summary>{(lang === 'hi' && q.passage.hi?.title) || q.passage.title || 'Read the passage'}</summary>
-          <div className="passage-text">{(lang === 'hi' && q.passage.hi?.text) || q.passage.text}</div>
+          <summary>{q.passage.title || 'Read the passage'}</summary>
+          <div className="passage-text">{q.passage.text}</div>
         </details>
       )}
 
-      <h2 className="q-text" lang={lang}>
-        {questionText}
+      <h2 className="q-text">
+        {q.question}
       </h2>
       {q.image && <img className="q-image" src={q.image} alt="Figure for this question" />}
 
@@ -348,12 +337,11 @@ function QuestionView(props: {
               onClick={() => answer(k)}
               aria-disabled={revealed}
               aria-pressed={isTest ? k === chosen : undefined}
-              lang={lang}
             >
               <span className="opt-key" aria-hidden="true">
                 {state === 'correct' ? <IconCheck size={18} /> : state === 'wrong' ? <IconCross size={18} /> : k}
               </span>
-              <span className="opt-text">{optionText(k)}</span>
+              <span className="opt-text">{q.options[k]}</span>
               {state === 'correct' && <span className="sr-only"> (correct answer)</span>}
               {state === 'wrong' && <span className="sr-only"> (your answer, wrong)</span>}
             </button>
@@ -374,11 +362,11 @@ function QuestionView(props: {
               </>
             )}
           </p>
-          <p className="answer-line" lang={lang}>
-            <b>Answer {q.answer}:</b> {optionText(q.answer)}
+          <p className="answer-line">
+            <b>Answer {q.answer}:</b> {q.options[q.answer]}
           </p>
-          <p className="expl-text" lang={lang}>
-            {explanation}
+          <p className="expl-text">
+            {q.explanation}
           </p>
 
           {progress && !right && <p className="muted small">Added to Mistakes. Get it right twice in a row to clear it.</p>}

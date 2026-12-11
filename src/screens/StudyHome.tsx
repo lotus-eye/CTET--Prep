@@ -4,6 +4,7 @@ import { db, todayKey } from '../db/db'
 import { IconClock, IconClose, IconDownload, IconFlame, IconPlay, IconRedo, IconStar, IconUpload } from '../components/icons'
 import { ProgressBar, ReportCard, Segmented, TopBar, pct, plural } from '../components/ui'
 import { downloadPack, isPostponed, postpone, useCatalog, usePendingPacks, type CatalogEntry } from '../lib/catalog'
+import { isAddingDefaultPack, subscribeDefaultPack } from '../lib/defaultPack'
 import type { ImportReport } from '../lib/importPack'
 import { navigate } from '../lib/router'
 import { sectionInfo, sortSections } from '../lib/sections'
@@ -34,6 +35,7 @@ export default function StudyHome() {
   const pending = usePendingPacks()
   const [reports, setReports] = useState<ImportReport[]>([])
   const [busy, setBusy] = useState(false)
+  const adding = useSyncExternalStore(subscribeDefaultPack, isAddingDefaultPack)
   const installable = useSyncExternalStore(subscribeInstall, canInstall)
 
   const data = useLiveQuery(async () => {
@@ -100,7 +102,12 @@ export default function StudyHome() {
         <ReportCard key={i} r={r} onClose={() => setReports((old) => old.filter((_, j) => j !== i))} />
       ))}
 
-      {data.packCount === 0 ? (
+      {adding && data.packCount === 0 ? (
+        <section className="card welcome" role="status">
+          <h2>Welcome</h2>
+          <p>Adding your practice test…</p>
+        </section>
+      ) : data.packCount === 0 ? (
         <section className="card welcome">
           <h2>Welcome</h2>
           <p>Which paper are you taking?</p>
@@ -134,6 +141,7 @@ export default function StudyHome() {
           </button>
         </section>
       ) : (
+        !adding &&
         offered.length > 0 && (
           <section className="card new-packs">
             <div>

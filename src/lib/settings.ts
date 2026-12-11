@@ -8,7 +8,6 @@ export interface Settings {
   size: TextSize
   theme: Theme
   paper: PaperFilter
-  hindi: boolean
   vibrate: boolean
   catalogUrl: string
   lastBackupAt: number
@@ -26,7 +25,6 @@ export const DEFAULT_SETTINGS: Settings = {
   size: 'M',
   theme: 'system',
   paper: 'both',
-  hindi: false,
   vibrate: false,
   catalogUrl: './packs/catalog.json',
   lastBackupAt: 0,

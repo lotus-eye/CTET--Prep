@@ -5,7 +5,7 @@
  "title": "Sample pack: 5 questions per section",
  "paper": "both",
  "source": "practice",
- "description": "Original practice questions covering CDP, Science, Maths, EVS, Social Studies, English and Hindi.",
+ "description": "Original practice questions covering CDP, Science, Maths, EVS, Social Studies and English.",
  "createdAt": "2026-12-11",
  "language": "en",
  "passages": {
@@ -29,17 +29,7 @@
    },
    "answer": "D",
    "explanation": "The formal operational stage begins around 11–12 years. Children can now think abstractly, reason about hypotheses and use logic beyond concrete objects.",
-   "difficulty": 1,
-   "hi": {
-    "question": "पियाजे के अनुसार, लगभग 11 वर्ष की आयु से बच्चे संज्ञानात्मक विकास की किस अवस्था में होते हैं?",
-    "options": {
-     "A": "संवेदी-गामक",
-     "B": "पूर्व-संक्रियात्मक",
-     "C": "मूर्त संक्रियात्मक",
-     "D": "औपचारिक संक्रियात्मक"
-    },
-    "explanation": "औपचारिक संक्रियात्मक अवस्था लगभग 11–12 वर्ष से शुरू होती है। इसमें बच्चे अमूर्त रूप से सोचने और परिकल्पनाओं पर तर्क करने लगते हैं।"
-   }
+   "difficulty": 1
   },
   {
    "id": "sample-cdp-002",
@@ -123,17 +113,7 @@
    "tags": [
     "cell",
     "photosynthesis"
-   ],
-   "hi": {
-    "question": "पत्ती की कोशिका में प्रकाश-संश्लेषण कौन-सा कोशिकांग करता है?",
-    "options": {
-     "A": "माइटोकॉन्ड्रिया",
-     "B": "हरितलवक (क्लोरोप्लास्ट)",
-     "C": "केंद्रक",
-     "D": "रिक्तिका"
-    },
-    "explanation": "हरितलवक में पर्णहरित (क्लोरोफिल) होता है, जो प्रकाश ऊर्जा ग्रहण करके कार्बन डाइऑक्साइड और जल से ग्लूकोज़ बनाता है।"
-   }
+   ]
   },
   {
    "id": "sample-sci-002",
@@ -344,22 +324,6 @@
    "difficulty": 1
   },
   {
-   "id": "sample-evs-005",
-   "section": "EVS",
-   "topic": "Pedagogy of EVS",
-   "kind": "pedagogy",
-   "question": "In Classes 3 to 5, EVS as a subject integrates concepts from:",
-   "options": {
-    "A": "Science and Mathematics",
-    "B": "Science, Social Science and Environmental Education",
-    "C": "Language and Social Science",
-    "D": "Science only"
-   },
-   "answer": "B",
-   "explanation": "Following NCF 2005, primary EVS integrates science, social science and environmental education into one subject built around the child's surroundings.",
-   "difficulty": 1
-  },
-  {
    "id": "sample-sst-001",
    "section": "SST",
    "topic": "Social and Political Life",
@@ -522,70 +486,6 @@
    "answer": "B",
    "explanation": "Predicting keeps learners actively engaged with meaning, which builds reading comprehension and thinking skills.",
    "difficulty": 1
-  },
-  {
-   "id": "sample-hin-001",
-   "section": "HIN",
-   "topic": "शब्द-ज्ञान",
-   "kind": "content",
-   "question": "'सूर्य' का पर्यायवाची शब्द कौन-सा है?",
-   "options": {
-    "A": "चंद्रमा",
-    "B": "दिनकर",
-    "C": "आकाश",
-    "D": "पवन"
-   },
-   "answer": "B",
-   "explanation": "'दिनकर' का अर्थ है दिन करने वाला, अर्थात् सूर्य। सूर्य के अन्य पर्यायवाची हैं: रवि, भानु, दिवाकर।",
-   "difficulty": 1
-  },
-  {
-   "id": "sample-hin-002",
-   "section": "HIN",
-   "topic": "शब्द-ज्ञान",
-   "kind": "content",
-   "question": "'सुंदर' का विलोम शब्द है:",
-   "options": {
-    "A": "सुरूप",
-    "B": "कुरूप",
-    "C": "मनोहर",
-    "D": "सुघड़"
-   },
-   "answer": "B",
-   "explanation": "'सुंदर' का विपरीत अर्थ 'कुरूप' है। सुरूप, मनोहर और सुघड़ सुंदर के समान अर्थ वाले शब्द हैं।",
-   "difficulty": 1
-  },
-  {
-   "id": "sample-hin-003",
-   "section": "HIN",
-   "topic": "व्याकरण",
-   "kind": "content",
-   "question": "'राम ने फल खाया।' इस वाक्य में क्रिया कौन-सी है?",
-   "options": {
-    "A": "राम",
-    "B": "फल",
-    "C": "खाया",
-    "D": "ने"
-   },
-   "answer": "C",
-   "explanation": "जिस शब्द से किसी काम के करने या होने का बोध हो, उसे क्रिया कहते हैं। यहाँ 'खाया' काम को बताता है।",
-   "difficulty": 1
-  },
-  {
-   "id": "sample-hin-004",
-   "section": "HIN",
-   "topic": "व्याकरण",
-   "kind": "content",
-   "question": "'यथाशक्ति' में कौन-सा समास है?",
-   "options": {
-    "A": "द्वंद्व",
-    "B": "तत्पुरुष",
-    "C": "अव्ययीभाव",
-    "D": "बहुव्रीहि"
-   },
-   "answer": "C",
-   "explanation": "'यथाशक्ति' का अर्थ है 'शक्ति के अनुसार'। इसका पहला पद 'यथा' अव्यय है और वही प्रधान है, इसलिए यह अव्ययीभाव समास है।",
-   "difficulty": 2
   }
  ]
 }

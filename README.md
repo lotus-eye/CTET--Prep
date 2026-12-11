@@ -11,9 +11,9 @@ Built as a Progressive Web App with React, TypeScript and Vite. Data is stored i
 - **Mistakes:** every wrong answer is collected, grouped **by section or by pack**, and can be reviewed or practised. Two right answers in a row move a question to Fixed
 - **Mock test:** choose sections and length, with a clock at one minute per question. Answers stay hidden until the end
 - **Progress:** accuracy by section and by pack, weak topics, the last 7 days and recent sessions
-- **Question packs:** JSON files, downloaded from a list hosted with the app or added by hand
+- **Question packs:** a practice test is built in; more are JSON files, downloaded from a list hosted with the app or added by hand
 - **Backup:** one file holds all progress and packs, and can be moved to another phone
-- Hindi versions of questions, reading passages, stars, text size, dark mode, Paper I / II filter
+- Reading passages, stars, text size, dark mode, Paper I / II filter
 
 ## Install the app
 
@@ -43,6 +43,8 @@ Netlify and Cloudflare Pages also work: build command `npm run build`, output fo
 | Add questions | Put the pack file in `public/packs/` and push | A card offering the new pack on the Study screen |
 | Fix questions | Edit the pack, **raise its `version`**, and push | The same card, offering the new version |
 
+`public/packs/practice-test.json` is added automatically the first time someone opens the app. To change what everyone starts with, replace that file.
+
 The list of packs (`catalog.json`) is rebuilt automatically. Nobody has to reinstall anything.
 
 **Progress carries over.** Answers are stored on each device, separately from the app's files, so updating never clears them. To keep it that way:
@@ -55,7 +57,7 @@ To move to another phone: **Settings → Backup and new phone**, save a file, th
 
 ## Question packs
 
-A pack is one JSON file. See `public/packs/sample-pack.json` for a full example; `src/schema/pack.schema.json` gives autocomplete in editors.
+A pack is one JSON file. See `public/packs/practice-test.json` for a full example; `src/schema/pack.schema.json` gives autocomplete in editors.
 
 ```json
 {
@@ -99,7 +101,7 @@ A pack is one JSON file. See `public/packs/sample-pack.json` for a full example;
 | Field | Required | Notes |
 | --- | --- | --- |
 | `id` | yes | Unique across all packs and never changed. Use `<packId>-<number>` |
-| `section` | yes | `CDP`, `MATH`, `SCI`, `SST`, `EVS`, `ENG`, `HIN`, or another upper-case code |
+| `section` | yes | `CDP`, `MATH`, `SCI`, `SST`, `EVS`, `ENG`, or another upper-case code |
 | `kind` | yes | `"content"` or `"pedagogy"` |
 | `question` | yes | Plain text. `\n` for a line break; Unicode for maths (x², ½, √, π, °) |
 | `options` | yes | Keys `A`–`E`, 2 to 5 options, shown in key order |
@@ -107,7 +109,6 @@ A pack is one JSON file. See `public/packs/sample-pack.json` for a full example;
 | `explanation` | yes | One or two sentences on why the answer is right |
 | `topic` | no | Becomes a filter inside the section |
 | `passageId` | no | Key into the pack's `passages` |
-| `hi` | no | Hindi version: `{ "question", "options", "explanation" }` |
 | `difficulty`, `tags`, `source` | no | `source` is `{ "exam", "set", "qno" }` for past papers |
 | `image` | no | `data:image/...;base64,...`, under 150 KB |
 
