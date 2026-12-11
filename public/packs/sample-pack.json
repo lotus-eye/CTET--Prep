@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "packId": "sample-all-sections",
+  "version": 1,
+  "title": "Sample pack: 5 questions per section",
+  "paper": "both",
+  "source": "practice",
+  "description": "Original practice questions covering CDP, Science, Maths, EVS, Social Studies, English and Hindi.",
+  "createdAt": "2026-12-11",
+  "language": "en",
+  "passages": {
+    "eng-p1": {
+      "title": "Passage: The clay pots",
+      "text": "Every June, before the first rain, my grandmother would sweep the courtyard and set out clay pots in a neat row. She said the first rain of the year was the cleanest, and she did not want to waste a drop. As children, we laughed at her.\n\nThen, one summer, the well in our village ran dry. While others waited for the water tanker, my grandmother's pots, filled again and again by the rain, kept our small household going for days. Since then, I have never laughed at people who quietly prepare for what others ignore."
+    }
+  },
+  "questions": [
+    {
+      "id": "sample-cdp-001",
+      "section": "CDP",
+      "topic": "Theories of Development",
+      "kind": "content",
+      "question": "According to Piaget, children from about 11 years of age are in which stage of cognitive development?",
+      "options": {
+        "A": "Sensorimotor",
+        "B": "Pre-operational",
+        "C": "Concrete operational",
+        "D": "Formal operational"
+      },
+      "answer": "D",
+      "explanation": "The formal operational stage begins around 11–12 years. Children can now think abstractly, reason about hypotheses and use logic beyond concrete objects.",
+      "optionNotes": {
+        "C": "Concrete operational (about 7–11 years) is logical thinking tied to concrete, real objects."
+      },
+      "difficulty": 1,
+      "hi": {
+        "question": "पियाजे के अनुसार, लगभग 11 वर्ष की आयु से बच्चे संज्ञानात्मक विकास की किस अवस्था में होते हैं?",
+        "options": {
+          "A": "संवेदी-गामक",
+          "B": "पूर्व-संक्रियात्मक",
+          "C": "मूर्त संक्रियात्मक",
+          "D": "औपचारिक संक्रियात्मक"
+        },
+        "explanation": "औपचारिक संक्रियात्मक अवस्था लगभग 11–12 वर्ष से शुरू होती है। इसमें बच्चे अमूर्त रूप से सोचने और परिकल्पनाओं पर तर्क करने लगते हैं।"
+      }
+    },
+    {
+      "id": "sample-cdp-002",
+      "section": "CDP",
+      "topic": "Theories of Development",
+      "kind": "content",
+      "question": "The gap between what a learner can do alone and what the learner can do with guidance from a more skilled person is called:",
+      "options": {
+        "A": "Scaffolding",
+        "B": "Zone of Proximal Development",
+        "C": "Assimilation",
+        "D": "Equilibration"
+      },
+      "answer": "B",
+      "explanation": "Vygotsky called this gap the Zone of Proximal Development (ZPD). Teaching is most effective when it targets this zone.",
+      "optionNotes": {
+        "A": "Scaffolding is the support given inside the ZPD, not the gap itself.",
+        "C": "Assimilation is Piaget's term for fitting new information into existing schemas."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-cdp-003",
+      "section": "CDP",
+      "topic": "Moral Development",
+      "kind": "content",
+      "question": "A child says, \"Stealing is wrong because you will get punished.\" According to Kohlberg, this reasoning belongs to which level?",
+      "options": {
+        "A": "Pre-conventional",
+        "B": "Conventional",
+        "C": "Post-conventional",
+        "D": "Formal operational"
+      },
+      "answer": "A",
+      "explanation": "At the pre-conventional level, right and wrong are judged by consequences to oneself, such as punishment or reward.",
+      "optionNotes": {
+        "B": "Conventional reasoning is about rules, approval of others and social order.",
+        "D": "Formal operational is a Piaget stage, not a Kohlberg level."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-cdp-004",
+      "section": "CDP",
+      "topic": "Assessment",
+      "kind": "pedagogy",
+      "question": "The main purpose of formative assessment is to:",
+      "options": {
+        "A": "Rank students at the end of the year",
+        "B": "Monitor learning during teaching and give feedback to improve it",
+        "C": "Decide which students pass or fail",
+        "D": "Compare schools with each other"
+      },
+      "answer": "B",
+      "explanation": "Formative assessment is assessment for learning: it happens during teaching and helps both teacher and learner adjust.",
+      "optionNotes": {
+        "A": "Ranking at the end of a term is a use of summative assessment."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-cdp-005",
+      "section": "CDP",
+      "topic": "Individual Differences",
+      "kind": "pedagogy",
+      "question": "A student learns best by moving, acting things out and handling objects. In Gardner's theory, this student shows strength in which intelligence?",
+      "options": {
+        "A": "Linguistic",
+        "B": "Bodily-kinesthetic",
+        "C": "Intrapersonal",
+        "D": "Naturalist"
+      },
+      "answer": "B",
+      "explanation": "Bodily-kinesthetic intelligence is the ability to use the body skilfully and learn through movement and touch.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-sci-001",
+      "section": "SCI",
+      "topic": "The World of the Living",
+      "kind": "content",
+      "question": "Which cell organelle carries out photosynthesis in a leaf cell?",
+      "options": {
+        "A": "Mitochondrion",
+        "B": "Chloroplast",
+        "C": "Nucleus",
+        "D": "Vacuole"
+      },
+      "answer": "B",
+      "explanation": "Chloroplasts contain chlorophyll, which traps light energy to make glucose from carbon dioxide and water.",
+      "optionNotes": {
+        "A": "Mitochondria release energy from food during respiration; they do not make food."
+      },
+      "difficulty": 1,
+      "tags": ["cell", "photosynthesis"],
+      "hi": {
+        "question": "पत्ती की कोशिका में प्रकाश-संश्लेषण कौन-सा कोशिकांग करता है?",
+        "options": {
+          "A": "माइटोकॉन्ड्रिया",
+          "B": "हरितलवक (क्लोरोप्लास्ट)",
+          "C": "केंद्रक",
+          "D": "रिक्तिका"
+        },
+        "explanation": "हरितलवक में पर्णहरित (क्लोरोफिल) होता है, जो प्रकाश ऊर्जा ग्रहण करके कार्बन डाइऑक्साइड और जल से ग्लूकोज़ बनाता है।"
+      }
+    },
+    {
+      "id": "sample-sci-002",
+      "section": "SCI",
+      "topic": "Pedagogy of Science",
+      "kind": "pedagogy",
+      "question": "A Class 7 teacher wants students to see that leaves give off water vapour. Which activity suits this best?",
+      "options": {
+        "A": "Dictate the definition of transpiration",
+        "B": "Tie a polythene bag over a leafy twig of a potted plant and observe it after a few hours",
+        "C": "Show a labelled chart of a leaf",
+        "D": "Ask students to read the chapter at home"
+      },
+      "answer": "B",
+      "explanation": "Students see droplets form inside the bag themselves. Hands-on observation and inquiry is the approach CTET science pedagogy favours.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-sci-003",
+      "section": "SCI",
+      "topic": "Materials",
+      "kind": "content",
+      "question": "Which of the following non-metals is a good conductor of electricity?",
+      "options": {
+        "A": "Sulphur",
+        "B": "Graphite",
+        "C": "Iodine",
+        "D": "Phosphorus"
+      },
+      "answer": "B",
+      "explanation": "Graphite, a form of carbon, has free-moving electrons between its layers, so it conducts electricity. That is why it is used in electrodes.",
+      "optionNotes": {
+        "C": "Iodine is lustrous like a metal but does not conduct electricity well."
+      },
+      "difficulty": 2
+    },
+    {
+      "id": "sample-sci-004",
+      "section": "SCI",
+      "topic": "Food",
+      "kind": "content",
+      "question": "Bleeding gums and slow healing of wounds are signs of the deficiency of which vitamin?",
+      "options": {
+        "A": "Vitamin A",
+        "B": "Vitamin B1",
+        "C": "Vitamin C",
+        "D": "Vitamin D"
+      },
+      "answer": "C",
+      "explanation": "Lack of vitamin C causes scurvy, whose signs include bleeding gums and slow wound healing. Citrus fruits and amla are rich sources.",
+      "optionNotes": {
+        "A": "Vitamin A deficiency causes night blindness.",
+        "B": "Vitamin B1 deficiency causes beri-beri.",
+        "D": "Vitamin D deficiency causes rickets."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-sci-005",
+      "section": "SCI",
+      "topic": "Pedagogy of Science",
+      "kind": "pedagogy",
+      "question": "A student believes that plants take their food directly from the soil. What should the teacher do first?",
+      "options": {
+        "A": "Tell the student the correct answer and move on",
+        "B": "Ask the student to explain the idea, then plan an activity with the class to test it",
+        "C": "Give the student extra homework on photosynthesis",
+        "D": "Ignore it, as the idea will correct itself with time"
+      },
+      "answer": "B",
+      "explanation": "In a constructivist classroom the teacher first brings out the learner's existing idea and then helps the learner test it, so the new concept replaces the old one through evidence.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-math-001",
+      "section": "MATH",
+      "topic": "Number System",
+      "kind": "content",
+      "question": "What is the LCM of 12, 18 and 30?",
+      "options": {
+        "A": "60",
+        "B": "90",
+        "C": "180",
+        "D": "360"
+      },
+      "answer": "C",
+      "explanation": "12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. Take the highest power of each prime: 2² × 3² × 5 = 180.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-math-002",
+      "section": "MATH",
+      "topic": "Algebra",
+      "kind": "content",
+      "question": "If 3x − 7 = 11, what is the value of x?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "18"
+      },
+      "answer": "B",
+      "explanation": "Add 7 to both sides: 3x = 18. Divide by 3: x = 6.",
+      "optionNotes": {
+        "D": "18 is the value of 3x, not x."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-math-003",
+      "section": "MATH",
+      "topic": "Mensuration",
+      "kind": "content",
+      "question": "What is the area of a circle of radius 7 cm? (Take π = 22/7)",
+      "options": {
+        "A": "44 cm²",
+        "B": "154 cm²",
+        "C": "308 cm²",
+        "D": "616 cm²"
+      },
+      "answer": "B",
+      "explanation": "Area = πr² = 22/7 × 7 × 7 = 154 cm².",
+      "optionNotes": {
+        "A": "44 cm is the circumference (2πr), not the area."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-math-004",
+      "section": "MATH",
+      "topic": "Geometry",
+      "kind": "content",
+      "question": "What is the sum of the interior angles of a hexagon?",
+      "options": {
+        "A": "540°",
+        "B": "720°",
+        "C": "900°",
+        "D": "1080°"
+      },
+      "answer": "B",
+      "explanation": "Sum of interior angles = (n − 2) × 180°. For a hexagon, n = 6, so (6 − 2) × 180° = 720°.",
+      "optionNotes": {
+        "A": "540° is the sum for a pentagon (n = 5)."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-math-005",
+      "section": "MATH",
+      "topic": "Pedagogy of Mathematics",
+      "kind": "pedagogy",
+      "question": "A student writes 1/2 + 1/3 = 2/5. What is the most suitable way for the teacher to help?",
+      "options": {
+        "A": "Make the student repeat the rule \"take the LCM\" many times",
+        "B": "Use fraction strips or area models to show why the parts must be the same size before adding",
+        "C": "Give the student more difficult sums",
+        "D": "Mark the answer wrong without comment"
+      },
+      "answer": "B",
+      "explanation": "The error shows the student adds numerators and denominators separately without understanding fractions. Concrete models build that understanding; error analysis guides the remedy.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-evs-001",
+      "section": "EVS",
+      "topic": "Animals",
+      "kind": "content",
+      "question": "Which bird weaves a hanging nest out of grass and leaves?",
+      "options": {
+        "A": "Crow",
+        "B": "Weaver bird",
+        "C": "Koel",
+        "D": "Pigeon"
+      },
+      "answer": "B",
+      "explanation": "The weaver bird (baya) knots and weaves strips of grass into a hanging nest, often over water.",
+      "optionNotes": {
+        "C": "The koel does not build a nest; it lays its eggs in a crow's nest."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-evs-002",
+      "section": "EVS",
+      "topic": "Food",
+      "kind": "content",
+      "question": "Which part of the potato plant do we eat?",
+      "options": {
+        "A": "Root",
+        "B": "Stem",
+        "C": "Leaf",
+        "D": "Fruit"
+      },
+      "answer": "B",
+      "explanation": "A potato is a tuber, a swollen underground stem that stores food. Its 'eyes' are buds, which roots never have.",
+      "optionNotes": {
+        "A": "Carrot and radish are roots; potato is not, because it has buds (eyes)."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-evs-003",
+      "section": "EVS",
+      "topic": "Water",
+      "kind": "content",
+      "question": "Stepwells (baolis) in Rajasthan and Gujarat were built mainly to:",
+      "options": {
+        "A": "Grow fish for food",
+        "B": "Collect and store water for dry months",
+        "C": "Keep animals cool in summer",
+        "D": "Hold religious fairs"
+      },
+      "answer": "B",
+      "explanation": "Stepwells collected rainwater and groundwater so people could reach water through the long dry season.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-evs-004",
+      "section": "EVS",
+      "topic": "Family and Friends",
+      "kind": "content",
+      "question": "The Kalbelia dance is a folk dance of which state?",
+      "options": {
+        "A": "Gujarat",
+        "B": "Rajasthan",
+        "C": "Punjab",
+        "D": "Assam"
+      },
+      "answer": "B",
+      "explanation": "Kalbelia is performed by the Kalbelia community of Rajasthan, traditionally snake charmers.",
+      "optionNotes": {
+        "C": "Bhangra and Giddha are folk dances of Punjab.",
+        "D": "Bihu is the folk dance of Assam."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-evs-005",
+      "section": "EVS",
+      "topic": "Pedagogy of EVS",
+      "kind": "pedagogy",
+      "question": "In Classes 3 to 5, EVS as a subject integrates concepts from:",
+      "options": {
+        "A": "Science and Mathematics",
+        "B": "Science, Social Science and Environmental Education",
+        "C": "Language and Social Science",
+        "D": "Science only"
+      },
+      "answer": "B",
+      "explanation": "Following NCF 2005, primary EVS integrates science, social science and environmental education into one subject built around the child's surroundings.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-sst-001",
+      "section": "SST",
+      "topic": "Social and Political Life",
+      "kind": "content",
+      "question": "Which Article of the Constitution of India abolishes untouchability?",
+      "options": {
+        "A": "Article 14",
+        "B": "Article 17",
+        "C": "Article 21",
+        "D": "Article 32"
+      },
+      "answer": "B",
+      "explanation": "Article 17 abolishes untouchability and forbids its practice in any form.",
+      "optionNotes": {
+        "A": "Article 14 guarantees equality before the law.",
+        "C": "Article 21 protects life and personal liberty.",
+        "D": "Article 32 is the right to constitutional remedies."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-sst-002",
+      "section": "SST",
+      "topic": "Geography",
+      "kind": "content",
+      "question": "The Tropic of Cancer does NOT pass through which of these states?",
+      "options": {
+        "A": "Rajasthan",
+        "B": "Odisha",
+        "C": "Tripura",
+        "D": "Jharkhand"
+      },
+      "answer": "B",
+      "explanation": "The Tropic of Cancer passes through Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Odisha lies south of it.",
+      "difficulty": 2
+    },
+    {
+      "id": "sample-sst-003",
+      "section": "SST",
+      "topic": "History",
+      "kind": "content",
+      "question": "In which year was the Battle of Plassey fought?",
+      "options": {
+        "A": "1757",
+        "B": "1764",
+        "C": "1857",
+        "D": "1761"
+      },
+      "answer": "A",
+      "explanation": "In 1757 Robert Clive's East India Company forces defeated Siraj-ud-Daulah, the Nawab of Bengal, at Plassey.",
+      "optionNotes": {
+        "B": "1764 is the Battle of Buxar.",
+        "D": "1761 is the Third Battle of Panipat."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-sst-004",
+      "section": "SST",
+      "topic": "Geography",
+      "kind": "content",
+      "question": "The ozone layer lies in which layer of the atmosphere?",
+      "options": {
+        "A": "Troposphere",
+        "B": "Stratosphere",
+        "C": "Mesosphere",
+        "D": "Thermosphere"
+      },
+      "answer": "B",
+      "explanation": "The ozone layer is in the stratosphere and absorbs most of the Sun's harmful ultraviolet rays.",
+      "optionNotes": {
+        "A": "The troposphere is the lowest layer, where weather happens."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-sst-005",
+      "section": "SST",
+      "topic": "Pedagogy of Social Science",
+      "kind": "pedagogy",
+      "question": "Which is the most suitable way to teach Class 6 students how the local panchayat works?",
+      "options": {
+        "A": "Ask students to memorise the chapter",
+        "B": "Organise a visit to the panchayat office or invite a ward member for students to interview",
+        "C": "Dictate notes on the panchayat's functions",
+        "D": "Show only the diagrams in the textbook"
+      },
+      "answer": "B",
+      "explanation": "Linking the topic to real people and places in the students' own surroundings makes learning active and meaningful, as NCF 2005 recommends.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-eng-001",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "passageId": "eng-p1",
+      "question": "Why did the grandmother set out clay pots every June?",
+      "options": {
+        "A": "To decorate the courtyard",
+        "B": "To collect the first rain of the year",
+        "C": "To sell them in the market",
+        "D": "To store grain"
+      },
+      "answer": "B",
+      "explanation": "The passage says she believed the first rain was the cleanest and did not want to waste a drop.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-eng-002",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "passageId": "eng-p1",
+      "question": "What happened in the village one summer?",
+      "options": {
+        "A": "There was a flood",
+        "B": "The well ran dry",
+        "C": "A new well was dug",
+        "D": "The grandmother left the village"
+      },
+      "answer": "B",
+      "explanation": "The second paragraph begins: one summer, the well in the village ran dry.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-eng-003",
+      "section": "ENG",
+      "topic": "Grammar",
+      "kind": "content",
+      "passageId": "eng-p1",
+      "question": "In the last sentence, the word 'quietly' is a/an:",
+      "options": {
+        "A": "Noun",
+        "B": "Adjective",
+        "C": "Adverb",
+        "D": "Verb"
+      },
+      "answer": "C",
+      "explanation": "'Quietly' tells us how people prepare, so it describes the verb 'prepare'. Words that modify verbs are adverbs.",
+      "optionNotes": {
+        "B": "'Quiet' is the adjective; adding -ly makes the adverb."
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-eng-004",
+      "section": "ENG",
+      "topic": "Reading Comprehension",
+      "kind": "content",
+      "passageId": "eng-p1",
+      "question": "What lesson does the narrator learn?",
+      "options": {
+        "A": "Rainwater is always unsafe to drink",
+        "B": "Preparing ahead is wise, even when others laugh at it",
+        "C": "Water tankers are the best source of water",
+        "D": "Children should not help their grandparents"
+      },
+      "answer": "B",
+      "explanation": "The narrator stops laughing at people who quietly prepare for what others ignore, because the grandmother's preparation saved the family.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-eng-005",
+      "section": "ENG",
+      "topic": "Pedagogy of Language",
+      "kind": "pedagogy",
+      "question": "A teacher reads part of a story aloud and stops to ask learners what they think will happen next. This mainly develops:",
+      "options": {
+        "A": "Spelling accuracy",
+        "B": "Prediction and comprehension skills",
+        "C": "Handwriting",
+        "D": "Rote memorisation"
+      },
+      "answer": "B",
+      "explanation": "Predicting keeps learners actively engaged with meaning, which builds reading comprehension and thinking skills.",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-hin-001",
+      "section": "HIN",
+      "topic": "शब्द-ज्ञान",
+      "kind": "content",
+      "question": "'सूर्य' का पर्यायवाची शब्द कौन-सा है?",
+      "options": {
+        "A": "चंद्रमा",
+        "B": "दिनकर",
+        "C": "आकाश",
+        "D": "पवन"
+      },
+      "answer": "B",
+      "explanation": "'दिनकर' का अर्थ है दिन करने वाला, अर्थात् सूर्य। सूर्य के अन्य पर्यायवाची हैं: रवि, भानु, दिवाकर।",
+      "optionNotes": {
+        "A": "चंद्रमा के पर्यायवाची हैं: शशि, इंदु, राकेश।"
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-hin-002",
+      "section": "HIN",
+      "topic": "शब्द-ज्ञान",
+      "kind": "content",
+      "question": "'सुंदर' का विलोम शब्द है:",
+      "options": {
+        "A": "सुरूप",
+        "B": "कुरूप",
+        "C": "मनोहर",
+        "D": "सुघड़"
+      },
+      "answer": "B",
+      "explanation": "'सुंदर' का विपरीत अर्थ 'कुरूप' है। सुरूप, मनोहर और सुघड़ सुंदर के समान अर्थ वाले शब्द हैं।",
+      "difficulty": 1
+    },
+    {
+      "id": "sample-hin-003",
+      "section": "HIN",
+      "topic": "व्याकरण",
+      "kind": "content",
+      "question": "'राम ने फल खाया।' इस वाक्य में क्रिया कौन-सी है?",
+      "options": {
+        "A": "राम",
+        "B": "फल",
+        "C": "खाया",
+        "D": "ने"
+      },
+      "answer": "C",
+      "explanation": "जिस शब्द से किसी काम के करने या होने का बोध हो, उसे क्रिया कहते हैं। यहाँ 'खाया' काम को बताता है।",
+      "optionNotes": {
+        "A": "'राम' कर्ता है।",
+        "B": "'फल' कर्म है।",
+        "D": "'ने' कर्ता कारक का चिह्न (परसर्ग) है।"
+      },
+      "difficulty": 1
+    },
+    {
+      "id": "sample-hin-004",
+      "section": "HIN",
+      "topic": "व्याकरण",
+      "kind": "content",
+      "question": "'यथाशक्ति' में कौन-सा समास है?",
+      "options": {
+        "A": "द्वंद्व",
+        "B": "तत्पुरुष",
+        "C": "अव्ययीभाव",
+        "D": "बहुव्रीहि"
+      },
+      "answer": "C",
+      "explanation": "'यथाशक्ति' का अर्थ है 'शक्ति के अनुसार'। इसका पहला पद 'यथा' अव्यय है और वही प्रधान है, इसलिए यह अव्ययीभाव समास है।",
+      "difficulty": 2
+    },
+    {
+      "id": "sample-hin-005",
+      "section": "HIN",
+      "topic": "भाषा शिक्षणशास्त्र",
+      "kind": "pedagogy",
+      "question": "बच्चों के भाषा सीखने का सबसे प्रभावी तरीका क्या है?",
+      "options": {
+        "A": "व्याकरण के नियम रटना",
+        "B": "स्वाभाविक संदर्भों में भाषा का प्रयोग करना",
+        "C": "केवल श्रुतलेख लिखना",
+        "D": "पाठ्यपुस्तक के प्रश्नों के उत्तर याद करना"
+      },
+      "answer": "B",
+      "explanation": "भाषा सबसे अच्छी तरह तब सीखी जाती है जब बच्चे उसे बातचीत, कहानी और खेल जैसे वास्तविक और अर्थपूर्ण संदर्भों में प्रयोग करते हैं।",
+      "difficulty": 1
+    }
+  ]
+}

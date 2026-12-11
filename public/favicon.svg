@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F766E"/>
+  <g transform="translate(256 236)">
+    <path d="M-150 -96 C-100 -118 -40 -112 -6 -84 L-6 104 C-40 78 -100 72 -150 92 Z" fill="#FFFFFF"/>
+    <path d="M150 -96 C100 -118 40 -112 6 -84 L6 104 C40 78 100 72 150 92 Z" fill="#E6F2F0"/>
+    <path d="M38 -2 L72 34 L128 -38" fill="none" stroke="#0F766E" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-120 -50 H-40 M-120 -10 H-40 M-120 30 H-60" stroke="#0F766E" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <text x="256" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="76" fill="#FFFFFF" letter-spacing="6">CTET</text>
+</svg>

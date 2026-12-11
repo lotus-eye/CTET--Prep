@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "packId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,79}$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "paper": {
+      "type": "string",
+      "enum": [
+        "I",
+        "II",
+        "both"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exam": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "createdAt": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "passages": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hi": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "text"
+            ]
+          }
+        },
+        "required": [
+          "text"
+        ]
+      }
+    },
+    "questions": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,119}$"
+          },
+          "section": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]{1,11}$"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "content",
+              "pedagogy"
+            ]
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "options": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string",
+              "pattern": "^[A-E]$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "answer": {
+            "type": "string",
+            "pattern": "^[A-E]$"
+          },
+          "explanation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "optionNotes": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string",
+              "pattern": "^[A-E]$"
+            },
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "topic": {
+            "type": "string",
+            "minLength": 1
+          },
+          "difficulty": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "exam": {
+                "type": "string"
+              },
+              "set": {
+                "type": "string"
+              },
+              "qno": {
+                "type": [
+                  "number",
+                  "string"
+                ]
+              }
+            }
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "image": {
+            "type": "string",
+            "maxLength": 200000,
+            "pattern": "^data:image\\/(png|jpe?g|webp|gif|svg\\+xml);base64,"
+          },
+          "passageId": {
+            "type": "string"
+          },
+          "hi": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string"
+              },
+              "options": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string",
+                  "pattern": "^[A-E]$"
+                },
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "explanation": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "required": [
+          "id",
+          "section",
+          "kind",
+          "question",
+          "options",
+          "answer",
+          "explanation"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "packId",
+    "version",
+    "title",
+    "paper",
+    "source",
+    "questions"
+  ],
+  "title": "CTET question pack (schema v1)"
+}

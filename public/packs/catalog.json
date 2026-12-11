@@ -1,0 +1,12 @@
+{
+  "packs": [
+    {
+      "packId": "sample-all-sections",
+      "version": 1,
+      "title": "Sample pack: 5 questions per section",
+      "url": "sample-pack.json",
+      "questionCount": 35,
+      "updatedAt": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+ "schemaVersion": 1,
+ "packId": "broken-test",
+ "version": 1,
+ "title": "Broken test pack",
+ "paper": "II",
+ "source": "practice",
+ "questions": [
+  {
+   "id": "bt-1",
+   "section": "SCI",
+   "topic": "The World of the Living",
+   "kind": "content",
+   "question": "Which cell organelle carries out photosynthesis in a leaf cell?",
+   "options": {
+    "A": "Mitochondrion",
+    "B": "Chloroplast",
+    "C": "Nucleus",
+    "D": "Vacuole"
+   },
+   "answer": "B",
+   "explanation": "Chloroplasts contain chlorophyll, which traps light energy to make glucose from carbon dioxide and water.",
+   "optionNotes": {
+    "A": "Mitochondria release energy from food during respiration; they do not make food."
+   },
+   "difficulty": 1,
+   "tags": [
+    "cell",
+    "photosynthesis"
+   ],
+   "hi": {
+    "question": "पत्ती की कोशिका में प्रकाश-संश्लेषण कौन-सा कोशिकांग करता है?",
+    "options": {
+     "A": "माइटोकॉन्ड्रिया",
+     "B": "हरितलवक (क्लोरोप्लास्ट)",
+     "C": "केंद्रक",
+     "D": "रिक्तिका"
+    },
+    "explanation": "हरितलवक में पर्णहरित (क्लोरोफिल) होता है, जो प्रकाश ऊर्जा ग्रहण करके कार्बन डाइऑक्साइड और जल से ग्लूकोज़ बनाता है।"
+   }
+  },
+  {
+   "id": "bt-2",
+   "section": "SCI",
+   "kind": "content",
+   "question": "Q with bad answer",
+   "options": {
+    "A": "x",
+    "B": "y",
+    "C": "z",
+    "D": "w"
+   },
+   "answer": "E",
+   "explanation": "e"
+  },
+  {
+   "id": "bt-3",
+   "section": "SCI",
+   "kind": "content",
+   "question": "Q missing explanation",
+   "options": {
+    "A": "x",
+    "B": "y"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bt-1",
+   "section": "SCI",
+   "topic": "Pedagogy of Science",
+   "kind": "pedagogy",
+   "question": "A Class 7 teacher wants students to see that leaves give off water vapour. Which activity suits this best?",
+   "options": {
+    "A": "Dictate the definition of transpiration",
+    "B": "Tie a polythene bag over a leafy twig of a potted plant and observe it after a few hours",
+    "C": "Show a labelled chart of a leaf",
+    "D": "Ask students to read the chapter at home"
+   },
+   "answer": "B",
+   "explanation": "Students see droplets form inside the bag themselves. Hands-on observation and inquiry is the approach CTET science pedagogy favours.",
+   "difficulty": 1
+  },
+  {
+   "id": "bt-5",
+   "section": "SCI",
+   "topic": "Materials",
+   "kind": "content",
+   "question": "Which of the following non-metals is a good conductor of electricity?",
+   "options": {
+    "A": "Sulphur",
+    "B": "Graphite",
+    "C": "Iodine",
+    "D": "Phosphorus"
+   },
+   "answer": "B",
+   "explanation": "Graphite, a form of carbon, has free-moving electrons between its layers, so it conducts electricity. That is why it is used in electrodes.",
+   "optionNotes": {
+    "C": "Iodine is lustrous like a metal but does not conduct electricity well."
+   },
+   "difficulty": 2
+  }
+ ]
+}

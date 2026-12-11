@@ -1,0 +1,45 @@
+{
+ "schemaVersion": 1,
+ "packId": "shared-mini",
+ "version": 1,
+ "title": "Shared mini pack",
+ "paper": "II",
+ "source": "practice",
+ "questions": [
+  {
+   "id": "shared-1",
+   "section": "MATH",
+   "topic": "Number System",
+   "kind": "content",
+   "question": "What is the LCM of 12, 18 and 30?",
+   "options": {
+    "A": "60",
+    "B": "90",
+    "C": "180",
+    "D": "360"
+   },
+   "answer": "C",
+   "explanation": "12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. Take the highest power of each prime: 2² × 3² × 5 = 180.",
+   "difficulty": 1
+  },
+  {
+   "id": "shared-2",
+   "section": "MATH",
+   "topic": "Algebra",
+   "kind": "content",
+   "question": "If 3x − 7 = 11, what is the value of x?",
+   "options": {
+    "A": "4",
+    "B": "6",
+    "C": "8",
+    "D": "18"
+   },
+   "answer": "B",
+   "explanation": "Add 7 to both sides: 3x = 18. Divide by 3: x = 6.",
+   "optionNotes": {
+    "D": "18 is the value of 3x, not x."
+   },
+   "difficulty": 1
+  }
+ ]
+}
